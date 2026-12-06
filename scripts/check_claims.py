@@ -35,7 +35,7 @@ print("web-like crops", len(web), "in", web.species.nunique(), "categories, othe
 print("photo groups", json.load(open("results/photo_group_counts.json")))
 asp = [max(Image.open(f"dataset/{s}/{f}").size) / min(Image.open(f"dataset/{s}/{f}").size) for s, f in zip(man.species, man.filename)]
 print(f"aspect median {np.median(asp):.2f}, exactly square {sum(a == 1 for a in asp)}, 1/median = {100 / np.median(asp):.1f}%")
-for sp, w in [("Labrus merula", "viridis"), ("Spicara maena", "smaris"), ("Pagellus erythrinus", "acarne")]:
+for sp, w in [("Labrus merula", "viridis"), ("Spicara maena", "smaris"), ("Pagellus erythrinus", "acarne"), ("Serranus cabrilla", "scriba")]:
     print(f"mixed name {sp}: {int(man[man.species == sp].filename.str.contains(w, case=False).sum())} files named *{w}*")
 pairs = pd.read_csv("results/same_picture_pairs.csv")
 print(f"same-picture pairs {len(pairs)}: SSIM {pairs.ssim.min():.3f}-{pairs.ssim.max():.3f}, dHash {pairs.dhash_bits.min()}-{pairs.dhash_bits.max()}")

@@ -70,7 +70,7 @@ for n, label in BACKBONES:
     x = u[u.k == "all"]
     arows.append([label, ms(x.auroc_all, 1, 3), ms(x.auroc_noceph, 1, 3)])
 md += ["## 3. Few-shot: 10 held-out species added as new prototypes (padsq)", "",
-       "5 seeds × 10 balanced hold-out partitions (each of the 35 eligible species held out 2–3 times, mixed-name classes never held out) "
+       "5 seeds × 10 balanced hold-out partitions (each of the 34 eligible species held out 2–3 times, mixed-name classes never held out) "
        "× 5 shot draws. Mean ± std over the 50 seed × partition units (draws averaged within a unit). "
        "38-way classification of the whole grouped test split. k = all uses every train image of the new species.", "",
        table(["Backbone", "k", "New-species acc (%)", "Old-species acc (%)", "Overall acc (%)"], rows), "",

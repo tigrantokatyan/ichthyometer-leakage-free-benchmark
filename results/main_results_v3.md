@@ -28,31 +28,31 @@ Naive split regenerated with the same seeds and data fixes (it shares the random
 
 ## 3. Few-shot: 10 held-out species added as new prototypes (padsq)
 
-5 seeds × 10 balanced hold-out partitions (each of the 35 eligible species held out 2–3 times, mixed-name classes never held out) × 5 shot draws. Mean ± std over the 50 seed × partition units (draws averaged within a unit). 38-way classification of the whole grouped test split. k = all uses every train image of the new species.
+5 seeds × 10 balanced hold-out partitions (each of the 34 eligible species held out 2–3 times, mixed-name classes never held out) × 5 shot draws. Mean ± std over the 50 seed × partition units (draws averaged within a unit). 38-way classification of the whole grouped test split. k = all uses every train image of the new species.
 
 | Backbone | k | New-species acc (%) | Old-species acc (%) | Overall acc (%) |
 |---|---|---|---|---|
-| CLIP ViT-H-14 | 1 | 17.9 ± 5.1 | 75.5 ± 3.2 | 60.3 ± 2.0 |
-| CLIP ViT-H-14 | 5 | 61.5 ± 7.3 | 73.0 ± 3.0 | 70.0 ± 1.7 |
-| CLIP ViT-H-14 | all | 72.2 ± 7.0 | 71.3 ± 2.9 | 71.6 ± 1.5 |
-| BioCLIP (ViT-B/16) | 1 | 19.4 ± 5.5 | 74.7 ± 3.4 | 60.1 ± 2.2 |
-| BioCLIP (ViT-B/16) | 5 | 58.6 ± 8.6 | 72.2 ± 3.2 | 68.7 ± 1.7 |
-| BioCLIP (ViT-B/16) | all | 71.7 ± 7.7 | 70.6 ± 2.9 | 70.9 ± 1.4 |
-| BioCLIP 2 (ViT-L/14) | 1 | 39.8 ± 9.4 | 86.6 ± 2.9 | 74.3 ± 2.4 |
-| BioCLIP 2 (ViT-L/14) | 5 | 77.8 ± 6.3 | 84.6 ± 2.6 | 82.9 ± 1.9 |
-| BioCLIP 2 (ViT-L/14) | all | 84.6 ± 5.4 | 83.6 ± 2.8 | 83.9 ± 2.0 |
-| DINOv2 ViT-L/14 | 1 | 24.1 ± 6.6 | 73.6 ± 3.8 | 60.6 ± 2.6 |
-| DINOv2 ViT-L/14 | 5 | 62.3 ± 9.1 | 71.9 ± 3.9 | 69.4 ± 2.5 |
-| DINOv2 ViT-L/14 | all | 73.5 ± 8.8 | 70.7 ± 3.8 | 71.4 ± 2.5 |
+| CLIP ViT-H-14 | 1 | 18.5 ± 5.3 | 75.1 ± 3.8 | 60.2 ± 2.4 |
+| CLIP ViT-H-14 | 5 | 61.6 ± 6.7 | 72.9 ± 3.4 | 69.9 ± 1.7 |
+| CLIP ViT-H-14 | all | 72.5 ± 7.5 | 71.2 ± 3.1 | 71.6 ± 1.5 |
+| BioCLIP (ViT-B/16) | 1 | 20.2 ± 4.9 | 74.8 ± 2.6 | 60.4 ± 1.9 |
+| BioCLIP (ViT-B/16) | 5 | 59.2 ± 5.9 | 72.3 ± 2.4 | 68.8 ± 1.7 |
+| BioCLIP (ViT-B/16) | all | 71.9 ± 5.7 | 70.6 ± 2.4 | 70.9 ± 1.4 |
+| BioCLIP 2 (ViT-L/14) | 1 | 39.8 ± 7.7 | 86.1 ± 2.9 | 73.9 ± 2.1 |
+| BioCLIP 2 (ViT-L/14) | 5 | 78.0 ± 4.9 | 84.5 ± 2.6 | 82.8 ± 1.7 |
+| BioCLIP 2 (ViT-L/14) | all | 84.9 ± 4.5 | 83.5 ± 2.7 | 83.9 ± 2.0 |
+| DINOv2 ViT-L/14 | 1 | 24.7 ± 7.1 | 73.7 ± 3.6 | 60.8 ± 2.3 |
+| DINOv2 ViT-L/14 | 5 | 62.1 ± 6.9 | 71.8 ± 3.5 | 69.3 ± 2.4 |
+| DINOv2 ViT-L/14 | all | 73.3 ± 6.5 | 70.8 ± 3.3 | 71.4 ± 2.5 |
 
 ### Unknown-species detection (AUROC of max cosine to the 28 known prototypes)
 
 | Backbone | AUROC, all held-out | AUROC, held-out cephalopod test images removed |
 |---|---|---|
-| CLIP ViT-H-14 | 0.687 ± 0.080 | 0.665 ± 0.072 |
-| BioCLIP (ViT-B/16) | 0.710 ± 0.065 | 0.692 ± 0.061 |
-| BioCLIP 2 (ViT-L/14) | 0.810 ± 0.054 | 0.804 ± 0.057 |
-| DINOv2 ViT-L/14 | 0.674 ± 0.087 | 0.686 ± 0.088 |
+| CLIP ViT-H-14 | 0.691 ± 0.077 | 0.671 ± 0.067 |
+| BioCLIP (ViT-B/16) | 0.722 ± 0.061 | 0.707 ± 0.058 |
+| BioCLIP 2 (ViT-L/14) | 0.820 ± 0.032 | 0.817 ± 0.036 |
+| DINOv2 ViT-L/14 | 0.680 ± 0.065 | 0.692 ± 0.073 |
 
 ## 4. Accuracy by image source (padsq, grouped)
 
@@ -100,20 +100,20 @@ Check of the DINOv2 caveat (groups defined by CLIP padsq cosine instead, change 
 | CLIP ViT-H-14 | Grouped acc, raw (%) | 60.5 ± 2.0 | 59.8 ± 2.3 |
 | CLIP ViT-H-14 | Grouped acc, padsq (%) | 72.7 ± 1.3 | 71.6 ± 1.7 |
 | CLIP ViT-H-14 | Naive − grouped, padsq (points) | +3.1 | +4.9 |
-| CLIP ViT-H-14 | 5-shot new-species acc (%) | 61.8 ± 7.3 | 61.5 ± 7.3 |
-| CLIP ViT-H-14 | AUROC, all held-out | 0.686 ± 0.074 | 0.687 ± 0.080 |
+| CLIP ViT-H-14 | 5-shot new-species acc (%) | 62.1 ± 7.2 | 61.6 ± 6.7 |
+| CLIP ViT-H-14 | AUROC, all held-out | 0.691 ± 0.077 | 0.691 ± 0.077 |
 | BioCLIP (ViT-B/16) | Grouped acc, raw (%) | 49.7 ± 1.9 | 49.1 ± 2.5 |
 | BioCLIP (ViT-B/16) | Grouped acc, padsq (%) | 72.7 ± 1.8 | 70.9 ± 1.5 |
 | BioCLIP (ViT-B/16) | Naive − grouped, padsq (points) | +1.8 | +4.5 |
-| BioCLIP (ViT-B/16) | 5-shot new-species acc (%) | 60.2 ± 8.2 | 58.6 ± 8.6 |
-| BioCLIP (ViT-B/16) | AUROC, all held-out | 0.714 ± 0.062 | 0.710 ± 0.065 |
+| BioCLIP (ViT-B/16) | 5-shot new-species acc (%) | 61.2 ± 5.8 | 59.2 ± 5.9 |
+| BioCLIP (ViT-B/16) | AUROC, all held-out | 0.726 ± 0.065 | 0.722 ± 0.061 |
 | BioCLIP 2 (ViT-L/14) | Grouped acc, raw (%) | 58.3 ± 0.5 | 58.8 ± 1.8 |
 | BioCLIP 2 (ViT-L/14) | Grouped acc, padsq (%) | 83.9 ± 3.1 | 83.9 ± 2.2 |
 | BioCLIP 2 (ViT-L/14) | Naive − grouped, padsq (points) | +1.1 | +1.8 |
-| BioCLIP 2 (ViT-L/14) | 5-shot new-species acc (%) | 77.3 ± 5.9 | 77.8 ± 6.3 |
-| BioCLIP 2 (ViT-L/14) | AUROC, all held-out | 0.808 ± 0.053 | 0.810 ± 0.054 |
+| BioCLIP 2 (ViT-L/14) | 5-shot new-species acc (%) | 77.9 ± 4.8 | 78.0 ± 4.9 |
+| BioCLIP 2 (ViT-L/14) | AUROC, all held-out | 0.818 ± 0.035 | 0.820 ± 0.032 |
 | DINOv2 ViT-L/14 | Grouped acc, raw (%) | 65.3 ± 1.6 | 64.8 ± 2.3 |
 | DINOv2 ViT-L/14 | Grouped acc, padsq (%) | 72.4 ± 1.3 | 71.4 ± 2.8 |
 | DINOv2 ViT-L/14 | Naive − grouped, padsq (points) | +2.5 | +3.1 |
-| DINOv2 ViT-L/14 | 5-shot new-species acc (%) | 62.6 ± 8.3 | 62.3 ± 9.1 |
-| DINOv2 ViT-L/14 | AUROC, all held-out | 0.674 ± 0.081 | 0.674 ± 0.087 |
+| DINOv2 ViT-L/14 | 5-shot new-species acc (%) | 62.4 ± 7.0 | 62.1 ± 6.9 |
+| DINOv2 ViT-L/14 | AUROC, all held-out | 0.679 ± 0.066 | 0.680 ± 0.065 |

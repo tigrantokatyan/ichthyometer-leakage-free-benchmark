@@ -16,10 +16,10 @@ Main results (splits v3, 38 categories, mean ± std over 5 split seeds, 5-shot a
 
 | Backbone | Accuracy, padded (%) | Accuracy, centre-crop (%) | 5-shot new species (%) | Unknown-species AUROC |
 |---|---|---|---|---|
-| OpenCLIP ViT-H/14 | 71.6 ± 1.7 | 59.8 ± 2.3 | 61.5 ± 7.3 | 0.687 ± 0.080 |
-| BioCLIP ViT-B/16 | 70.9 ± 1.5 | 49.1 ± 2.5 | 58.6 ± 8.6 | 0.710 ± 0.065 |
-| BioCLIP 2 ViT-L/14 | **83.9 ± 2.2** | 58.8 ± 1.8 | **77.8 ± 6.3** | **0.810 ± 0.054** |
-| DINOv2 ViT-L/14 | 71.4 ± 2.8 | **64.8 ± 2.3** | 62.3 ± 9.1 | 0.674 ± 0.087 |
+| OpenCLIP ViT-H/14 | 71.6 ± 1.7 | 59.8 ± 2.3 | 61.6 ± 6.7 | 0.691 ± 0.077 |
+| BioCLIP ViT-B/16 | 70.9 ± 1.5 | 49.1 ± 2.5 | 59.2 ± 5.9 | 0.722 ± 0.061 |
+| BioCLIP 2 ViT-L/14 | **83.9 ± 2.2** | 58.8 ± 1.8 | **78.0 ± 4.9** | **0.820 ± 0.032** |
+| DINOv2 ViT-L/14 | 71.4 ± 2.8 | **64.8 ± 2.3** | 62.1 ± 6.9 | 0.680 ± 0.065 |
 
 All tables are in [`results/main_results_v3.md`](results/main_results_v3.md).
 
@@ -47,7 +47,7 @@ embeddings/  expected hashes of the 8 embedding files (the embeddings themselves
 
 The 8 same-picture pairs are listed in `results/same_picture_pairs.csv`.
 
-**Mixed-name categories.** *Labrus merula*, *Spicara maena* and *Pagellus erythrinus* contain files named after another species. We keep the folder labels but never hold these categories out in the few-shot experiment.
+**Mixed-name categories.** *Labrus merula*, *Spicara maena*, *Pagellus erythrinus* and *Serranus cabrilla* contain files named after another species. We keep the folder labels but never hold these categories out in the few-shot experiment.
 
 ## Reproducing the results
 

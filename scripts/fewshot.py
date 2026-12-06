@@ -19,7 +19,9 @@ from sklearn.metrics import roc_auc_score
 
 NAME = sys.argv[1]
 N_HELDOUT, N_PARTITIONS, N_DRAWS, SHOTS = 10, 10, 5, (1, 5)
-MIXED_NAME = {"Labrus merula", "Spicara maena", "Pagellus erythrinus"}
+# classes containing files named after another species. Serranus cabrilla: 1 file named Serranus scriba
+# (image_103_box4, same photo as Serranus scriba image_103_box6).
+MIXED_NAME = {"Labrus merula", "Spicara maena", "Pagellus erythrinus", "Serranus cabrilla"}
 CEPHALOPODS = {"Loligo vulgaris", "Octopus vulgaris", "Sepia officinalis"}
 
 X = np.load(f"embeddings/{NAME}.npy")
@@ -37,13 +39,13 @@ OUT, TAG = {"splits_v3.csv": ("results/v3", ""), "splits.csv": ("results", "")}.
 splits = pd.read_csv(f"data/{SPLITS}")
 assert MIXED_NAME | CEPHALOPODS <= set(classes)
 
-eligible = [c for c in classes if c not in MIXED_NAME]  # 35 classes
+eligible = [c for c in classes if c not in MIXED_NAME]  # 34 classes
 PARTITION_SEED = 0
 
 
 def balanced_partitions(species, n_parts, size, seed):
-    """Random partitions where every species is held out equally often (100 slots / 35 species:
-    30 species 3 times, 5 species 2 times, which ones is random) and never twice in one partition.
+    """Random partitions where every species is held out equally often (100 slots / 34 species:
+    32 species 3 times, 2 species 2 times, which ones is random) and never twice in one partition.
     Rejection sampling: shuffle the 100 slots, cut into 10 blocks, retry until no block repeats a species."""
     rng = np.random.default_rng(seed)
     slots = n_parts * size
@@ -142,7 +144,7 @@ json.dump(dict(method="frozen embeddings, nearest prototype, 10 held-out species
                embeddings=NAME, splits=SPLITS, embeddings_sha256=meta["embeddings_sha256"],
                n_heldout=N_HELDOUT, n_partitions=N_PARTITIONS, n_draws=N_DRAWS, shots=list(SHOTS) + ["all"],
                excluded_from_holdout=sorted(MIXED_NAME), cephalopods=sorted(CEPHALOPODS),
-               partition_design="balanced: each of 35 eligible species held out 2 or 3 times, never twice in "
+               partition_design=f"balanced: each of {len(eligible)} eligible species held out 2 or 3 times, never twice in "
                                 "one partition. Same partitions for every split seed and backbone",
                partition_seed=PARTITION_SEED, partitions=partitions, times_held_out=times_held,
                std_over="50 units = 5 split seeds x 10 partitions (draws averaged within a unit)",
