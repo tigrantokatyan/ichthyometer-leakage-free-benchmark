@@ -1,0 +1,9 @@
+species,file_a,file_b,cos_dinov2,ssim,dhash_bits
+Scomber scombrus,438011688_original_segmented.jpg,originherhal_box0.png,0.999,0.999,1
+Sciaena umbra,442274863_original_segmented.jpg,lahhhrge_box0.png,0.9972,0.998,0
+Sparus aurata,469722074_original_segmented.jpg,orirghaergginal_box0.png,0.994,0.992,0
+Scomber scombrus,445245180_original_segmented.jpg,larhywehge_box0.png,0.9901,0.972,0
+Epinephelus marginatus,470782593_original_segmented.jpg,original_box0.png,0.9898,0.981,0
+Sciaena umbra,441724773_original_segmented.jpg,origingeal_box0.png,0.9876,0.989,1
+Sparus aurata,472035923_original_segmented.jpg,oriaerhginal_box0.png,0.9871,0.994,0
+Mullus surmuletus,471765582_original_segmented.jpg,origaey5ayinal_box0.png,0.9736,0.966,1

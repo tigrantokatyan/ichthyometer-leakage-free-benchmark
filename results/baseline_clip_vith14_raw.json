@@ -1,0 +1,7 @@
+{
+  "method": "frozen CLIP ViT-H-14, nearest prototype, train split only, no tuning",
+  "embeddings": "clip_vith14_raw",
+  "embeddings_sha256": "fcb9e2fa8c8a61dead154ad7bce950b1fe33746cd9a2bcf760452f3128c6a749",
+  "git_commit": "",
+  "date": "2026-11-05T23:27:06.506587"
+}

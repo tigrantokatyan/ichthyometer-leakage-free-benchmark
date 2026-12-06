@@ -1,0 +1,155 @@
+cos,species,file_a,file_b,scheme_a,scheme_b,same_photo_key
+0.9990215,Scomber scombrus,438011688_original_segmented.jpg,originherhal_box0.png,original_segmented,other_box,False
+0.9971787,Sciaena umbra,442274863_original_segmented.jpg,lahhhrge_box0.png,original_segmented,other_box,False
+0.9939755,Sparus aurata,469722074_original_segmented.jpg,orirghaergginal_box0.png,original_segmented,other_box,False
+0.99257535,Spicara maena,originhghal_box1.png,originhghal_box10.png,other_box,other_box,True
+0.9901396,Scomber scombrus,445245180_original_segmented.jpg,larhywehge_box0.png,original_segmented,other_box,False
+0.98975587,Epinephelus marginatus,470782593_original_segmented.jpg,original_box0.png,original_segmented,other_box,False
+0.98757637,Sciaena umbra,441724773_original_segmented.jpg,origingeal_box0.png,original_segmented,other_box,False
+0.9870739,Sparus aurata,472035923_original_segmented.jpg,oriaerhginal_box0.png,original_segmented,other_box,False
+0.97360635,Mullus surmuletus,471765582_original_segmented.jpg,origaey5ayinal_box0.png,original_segmented,other_box,False
+0.9462997,Euthynnus alletteratus,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.94530004,Loligo vulgaris,Loligo vulgaris_image_650_box4.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.9442674,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.94383925,Loligo vulgaris,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,False
+0.94350255,Sarda sarda,origifawfnal_box2.png,origifawfnal_box6.png,other_box,other_box,True
+0.9419284,Diplodus sargus,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_1265_box11.png,image_box,image_box,False
+0.94074714,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,False
+0.9387301,Diplodus sargus,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.9387049,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.9375385,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_352_box8.png,image_box,image_box,False
+0.93724585,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.93708897,Loligo vulgaris,Loligo vulgaris_image_585_box1.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,False
+0.9351752,Sarda sarda,origifawfnal_box4.png,origifawfnal_box6.png,other_box,other_box,True
+0.93484724,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,False
+0.9341679,Diplodus sargus,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.93384576,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.9331534,Loligo vulgaris,Loligo vulgaris_image_585_box4.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.9330516,Sarda sarda,origifawfnal_box2.png,origifawfnal_box4.png,other_box,other_box,True
+0.9314511,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,False
+0.9310823,Scorpaena scrofa,Scorpaena scrofa_image_577_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9310763,Botus podas,Botus podas_image_167_box0.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9308036,Loligo vulgaris,Loligo vulgaris_image_585_box1.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.930194,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_534_box4.png,image_box,image_box,False
+0.92980075,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_534_box4.png,image_box,image_box,False
+0.9296788,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,False
+0.92940545,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,roboflow_like,roboflow_like,False
+0.9273107,Sarda sarda,origifawfnal_box4.png,origifawfnal_box5.png,other_box,other_box,True
+0.92727256,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9268689,Sarda sarda,origifawfnal_box0.png,origifawfnal_box6.png,other_box,other_box,True
+0.9262723,Loligo vulgaris,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.92599416,Diplodus sargus,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.9254137,Sparus aurata,462525237_original_segmented.jpg,origsthainal_box0.png,original_segmented,other_box,False
+0.9251469,Epinephelus marginatus,468468404_original_segmented.jpg,468813769_original_segmented.jpg,original_segmented,original_segmented,False
+0.9246777,Pagellus erythrinus,Pagellus erythrinus_image_715_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9240669,Scomber scombrus,lagregrrge_box0.png,originherhal_box0.png,other_box,other_box,False
+0.9236101,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_448_box0.png,image_box,image_box,False
+0.9233522,Scomber scombrus,438011688_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,False
+0.92334473,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_1116_box4.png,image_box,image_box,False
+0.92304754,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9227626,Diplodus sargus,Diplodus sargus_image_14_box0.png,larhhhgeh_box0.png,image_box,other_box,False
+0.922299,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_577_box2.png,image_box,image_box,False
+0.92142516,Botus podas,Botus podas_image_1133_box14.png,Botus podas_image_571_box11.png,image_box,image_box,False
+0.920509,Loligo vulgaris,Loligo vulgaris_image_585_box4.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,False
+0.92046213,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.9203029,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9202968,Botus podas,Botus podas_image_1420_box0.png,Botus podas_image_450_box2.png,image_box,image_box,False
+0.9198711,Botus podas,Botus podas_image_465_box6.png,Botus podas_image_571_box11.png,image_box,image_box,False
+0.91981363,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_585_box1.png,image_box,image_box,False
+0.91965234,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_435_box4.png,image_box,image_box,True
+0.9193406,Loligo vulgaris,Loligo vulgaris_image_577_box2.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,False
+0.91786844,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_1265_box11.png,image_box,image_box,False
+0.9178395,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.91761756,Sepia officinalis,originaerthjethjl_box0.png,Sepia officinalis_image_653_box0.png,other_box,image_box,False
+0.91720587,Diplodus sargus,Diplodus sargus_image_14_box0.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.917176,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.9167368,Botus podas,Botus podas_image_1426_box0.png,Botus podas_image_463_box0.png,image_box,image_box,False
+0.9165626,Botus podas,Botus podas_image_450_box2.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.91635406,Diplodus sargus,Diplodus sargus_image_1265_box11.png,larhhhgeh_box0.png,image_box,other_box,False
+0.91632116,Loligo vulgaris,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_585_box1.png,image_box,image_box,False
+0.91617346,Botus podas,Botus podas_image_1420_box0.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.9157734,Sparus aurata,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.91571593,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.91551304,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_492_box2.png,image_box,image_box,False
+0.9155103,Botus podas,Botus podas_image_465_box6.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.91527605,Botus podas,Botus podas_image_1381_box1.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9138252,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_450_box2.png,image_box,image_box,False
+0.9138216,Loligo vulgaris,Loligo vulgaris_image_374_box1.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.9131206,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_492_box2.png,image_box,image_box,False
+0.9131182,Diplodus sargus,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.91292095,Sarda sarda,aFQWFRQ_box0.png,origifawfnal_box6.png,other_box,other_box,False
+0.9124628,Octopus vulgaris,lar3ge_box0.png,rhyer_box0.png,other_box,other_box,False
+0.9122747,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_585_box1.png,image_box,image_box,False
+0.912059,Loligo vulgaris,Loligo vulgaris_image_492_box2.png,Loligo vulgaris_image_577_box2.png,image_box,image_box,False
+0.9119461,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.9119162,Balistes capriscus,Balistes capriscus_image_11_box0.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.9116373,Loligo vulgaris,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_374_box1.png,image_box,image_box,False
+0.91151,Euthynnus alletteratus,Euthynnus alletteratus_image_895_box2.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.91113174,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_437_box1.png,image_box,image_box,True
+0.9110415,Botus podas,Botus podas_image_448_box0.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.9109204,Scorpaena scrofa,Scorpaena scrofa_image_213_box2.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.9109167,Sarda sarda,origifawfnal_box5.png,origifawfnal_box6.png,other_box,other_box,True
+0.9108888,Loligo vulgaris,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_577_box2.png,image_box,image_box,False
+0.9107551,Botus podas,Botus podas_image_1133_box14.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9105489,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.9099481,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_534_box0.png,image_box,image_box,False
+0.9098712,Scorpaena scrofa,Scorpaena scrofa_image_1181_box0.png,Scorpaena scrofa_image_202_box0.png,image_box,image_box,False
+0.9098604,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9094562,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9094048,Loligo vulgaris,Loligo vulgaris_image_492_box2.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.90915334,Scomber scombrus,468720385_original_segmented.jpg,ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg,original_segmented,roboflow_like,False
+0.9090145,Botus podas,Botus podas_image_167_box0.png,Botus podas_image_450_box2.png,image_box,image_box,False
+0.90898716,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_202_box0.png,image_box,image_box,False
+0.90881914,Diplodus vulgaris,Diplodus vulgaris_image_1057_box0.png,Diplodus vulgaris_image_1376_box2.png,image_box,image_box,False
+0.90880835,Botus podas,Botus podas_image_1381_box1.png,Botus podas_image_1426_box0.png,image_box,image_box,False
+0.90848494,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_764_box0.png,image_box,image_box,False
+0.90831316,Botus podas,Botus podas_image_448_box0.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.90799856,Scomber scombrus,laerhehrge_box0.png,lagregrrge_box0.png,other_box,other_box,False
+0.9079122,Botus podas,Botus podas_image_486_box8.png,Botus podas_image_571_box11.png,image_box,image_box,False
+0.9078587,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_463_box0.png,image_box,image_box,False
+0.9078385,Sarda sarda,aFQWFRQ_box0.png,ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg,other_box,roboflow_like,False
+0.9077117,Loligo vulgaris,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,False
+0.90714777,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.9070085,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_167_box0.png,image_box,image_box,False
+0.9067029,Diplodus sargus,Diplodus sargus_image_1116_box4.png,larhhhgeh_box0.png,image_box,other_box,False
+0.90663916,Loligo vulgaris,Loligo vulgaris_image_646_box0.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.90648806,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_571_box11.png,image_box,image_box,False
+0.9061415,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.9060856,Sparus aurata,Sparus aurata_image_1253_box0.png,Sparus aurata_image_623_box0.png,image_box,image_box,False
+0.90603775,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_213_box2.png,image_box,image_box,False
+0.9056622,Diplodus annularis,Diplodus annularis_image_1027_box8.png,Diplodus annularis_image_1044_box6.png,image_box,image_box,False
+0.9056455,Octopus vulgaris,474982234_original_segmented.jpg,large_box0.png,original_segmented,other_box,False
+0.90506965,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,Sparus aurata_image_1370_box0.png,roboflow_like,image_box,False
+0.9049349,Diplodus sargus,Diplodus sargus_image_454_box0.png,larhhhgeh_box0.png,image_box,other_box,False
+0.90476847,Sparus aurata,originhzdtrhal_box0.png,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,other_box,roboflow_like,False
+0.90432715,Botus podas,Botus podas_image_1133_box14.png,Botus podas_image_1324_box2.png,image_box,image_box,False
+0.9042868,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9040178,Botus podas,Botus podas_image_450_box2.png,Botus podas_image_570_box3.png,image_box,image_box,False
+0.90390986,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9038707,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9037398,Sarda sarda,aFQWFRQ_box0.png,origifawfnal_box4.png,other_box,other_box,False
+0.9032269,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9031008,Diplodus sargus,Diplodus sargus_image_1194_box3.png,gjhsftjhsrt_box0.png,image_box,other_box,False
+0.9029783,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_1253_box0.png,roboflow_like,image_box,False
+0.9026919,Octopus vulgaris,475439298_original_segmented.jpg,rhyer_box0.png,original_segmented,other_box,False
+0.90239507,Diplodus annularis,Diplodus annularis_image_1027_box8.png,Diplodus annularis_image_1276_box8.png,image_box,image_box,False
+0.9021617,Loligo vulgaris,Loligo vulgaris_image_182_box2.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.9021255,Botus podas,Botus podas_image_450_box2.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.9020633,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9018812,Octopus vulgaris,lar3ge_box0.png,oridwfdginal_box5.png,other_box,other_box,False
+0.9018365,Diplodus sargus,468513265_original_segmented.jpg,hfff_box0.png,original_segmented,other_box,False
+0.9018107,Scomber scombrus,lagregrrge_box0.png,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,other_box,roboflow_like,False
+0.9016732,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9016059,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1214_box1.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.90151125,Loligo vulgaris,Loligo vulgaris_image_374_box1.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,False
+0.90128696,Sarda sarda,aFQWFRQ_box0.png,origifawfnal_box5.png,other_box,other_box,False
+0.90121436,Octopus vulgaris,larhhge_box0.png,oridwfdginal_box5.png,other_box,other_box,False
+0.90109307,Scorpaena scrofa,Scorpaena scrofa_image_202_box0.png,Scorpaena scrofa_image_213_box2.png,image_box,image_box,False
+0.90105236,Scomber scombrus,445247910_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,False
+0.90103126,Loligo vulgaris,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_577_box2.png,image_box,image_box,False
+0.90082943,Diplodus sargus,Diplodus sargus_image_1055_box11.png,larhhhgeh_box0.png,image_box,other_box,False
+0.90059805,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_435_box19.png,image_box,image_box,False
+0.9005287,Loligo vulgaris,Loligo vulgaris_image_577_box2.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,False
+0.90040964,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_1381_box1.png,image_box,image_box,False
+0.9001123,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_1220_box0.png,image_box,image_box,False
+0.90005934,Euthynnus alletteratus,Euthynnus alletteratus_image_873_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False

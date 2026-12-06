@@ -1,0 +1,8 @@
+{
+  "method": "frozen DINOv2 ViT-L/14 (no registers), nearest prototype, train split only, no tuning",
+  "embeddings": "dinov2_vitl14_raw",
+  "splits": "splits_v3.csv",
+  "embeddings_sha256": "ef0e29d95b4a4fd4cb8f3b7e8beea83e0642f1efd4c25f832a323e4ed5b6959b",
+  "git_commit": "",
+  "date": "2026-11-20T20:19:17.889520"
+}

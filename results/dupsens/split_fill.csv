@@ -1,0 +1,6 @@
+T,classes_short_of_8_test,class_seed_cases,min_test,min_val,min_train,largest_group
+T097,0,0,8,3,11,7
+T095,0,0,8,3,11,7
+T093,0,0,8,4,11,7
+T091,0,0,8,4,11,10
+T090,1,1,7,1,11,15

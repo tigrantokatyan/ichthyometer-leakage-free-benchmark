@@ -1,0 +1,18 @@
+{
+  "before (photo_key)": {
+    "crops": 909,
+    "groups": 800,
+    "groups_with_2plus": 73,
+    "crops_in_those": 182,
+    "min_size": 2,
+    "max_size": 7
+  },
+  "v3 (photo_key + 8 same-picture pairs)": {
+    "crops": 909,
+    "groups": 792,
+    "groups_with_2plus": 81,
+    "crops_in_those": 198,
+    "min_size": 2,
+    "max_size": 7
+  }
+}

@@ -1,0 +1,31 @@
+image,rank_dinov2_vitl14_padsq,species,seeds,cos_dinov2_vitl14_padsq,cos_clip_vith14_padsq,file_a,file_b,scheme_a,scheme_b,photo_a,photo_b,pair_type,n_seeds_cross,rank_clip_vith14_padsq
+pair_01.png,1,Scomber scombrus,0 2 3 4,0.9990215,0.9968678,438011688_original_segmented.jpg,originherhal_box0.png,original_segmented,other_box,Scomber scombrus|438011688_original_segmented.jpg,Scomber scombrus|originherhal,web-web,4,2
+pair_02.png,2,Sciaena umbra,0 1 3,0.9971787,0.9969183,442274863_original_segmented.jpg,lahhhrge_box0.png,original_segmented,other_box,Sciaena umbra|442274863_original_segmented.jpg,Sciaena umbra|lahhhrge,web-web,3,1
+pair_03.png,3,Sparus aurata,0,0.9939755,0.94985867,469722074_original_segmented.jpg,orirghaergginal_box0.png,original_segmented,other_box,Sparus aurata|469722074_original_segmented.jpg,Sparus aurata|orirghaergginal,web-web,1,30
+pair_04.png,4,Epinephelus marginatus,0 2 3,0.98975587,0.95350873,470782593_original_segmented.jpg,original_box0.png,original_segmented,other_box,Epinephelus marginatus|470782593_original_segmented.jpg,Epinephelus marginatus|original,web-web,3,18
+pair_05.png,5,Sciaena umbra,0 3 4,0.98757637,0.9732453,441724773_original_segmented.jpg,origingeal_box0.png,original_segmented,other_box,Sciaena umbra|441724773_original_segmented.jpg,Sciaena umbra|origingeal,web-web,3,4
+pair_06.png,6,Sparus aurata,0 1 4,0.9870739,0.99192166,472035923_original_segmented.jpg,oriaerhginal_box0.png,original_segmented,other_box,Sparus aurata|472035923_original_segmented.jpg,Sparus aurata|oriaerhginal,web-web,3,3
+pair_07.png,7,Mullus surmuletus,1 2,0.97360635,0.93996286,471765582_original_segmented.jpg,origaey5ayinal_box0.png,original_segmented,other_box,Mullus surmuletus|471765582_original_segmented.jpg,Mullus surmuletus|origaey5ayinal,web-web,2,75
+pair_08.png,8,Euthynnus alletteratus,0 3,0.9462997,0.9453813,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,image_510,image_903,box-box,2,48
+pair_09.png,9,Loligo vulgaris,3,0.94530004,0.73836046,Loligo vulgaris_image_650_box4.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,image_650,image_718,box-box,1,8122
+pair_10.png,10,Loligo vulgaris,2 3,0.9442674,0.8001474,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,image_1028,image_718,box-box,2,6445
+pair_11.png,11,Loligo vulgaris,1,0.94383925,0.84716207,Loligo vulgaris_image_534_box4.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,image_534,image_650,box-box,1,4109
+pair_12.png,12,Diplodus sargus,0,0.9419284,0.9329238,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_1265_box11.png,image_box,image_box,image_1116,image_1265,box-box,1,158
+pair_13.png,13,Loligo vulgaris,2,0.94074714,0.8192195,Loligo vulgaris_image_1028_box7.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,image_1028,image_650,box-box,1,5605
+pair_14.png,14,Diplodus sargus,1,0.9387301,0.92373013,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_454_box0.png,image_box,image_box,image_1265,image_454,box-box,1,347
+pair_15.png,15,Loligo vulgaris,2 3,0.9387049,0.81425273,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_718_box0.png,image_box,image_box,image_352,image_718,box-box,2,5871
+pair_16.png,16,Auxis rochei,1 2 4,0.93724585,0.93482494,Auxis rochei_image_470_box1.png,Auxis rochei_image_867_box0.png,image_box,image_box,image_470,image_867,box-box,3,128
+pair_17.png,17,Loligo vulgaris,2 3,0.93708897,0.84195995,Loligo vulgaris_image_585_box1.png,Loligo vulgaris_image_650_box4.png,image_box,image_box,image_585,image_650,box-box,2,4414
+pair_18.png,18,Loligo vulgaris,3,0.93484724,0.8231998,Loligo vulgaris_image_352_box8.png,Loligo vulgaris_image_585_box4.png,image_box,image_box,image_352,image_585,box-box,1,5415
+pair_19.png,19,Diplodus sargus,0 1,0.9341679,0.92564225,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,image_1265,image_14,box-box,2,301
+pair_20.png,20,Diplodus sargus,1 3,0.93384576,0.9254504,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,image_1055,image_14,box-box,2,305
+pair_21.png,28,Sparus aurata,0,0.92940545,0.9453118,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,roboflow_like,roboflow_like,Sparus aurata|sa2_jpeg,Sparus aurata|sa3_jpeg,web-web,1,49
+pair_22.png,32,Epinephelus marginatus,2 3,0.9251469,0.91163594,468468404_original_segmented.jpg,468813769_original_segmented.jpg,original_segmented,original_segmented,Epinephelus marginatus|468468404_original_segmented.jpg,Epinephelus marginatus|468813769_original_segmented.jpg,web-web,2,691
+pair_23.png,34,Scomber scombrus,2,0.9240669,0.91263807,lagregrrge_box0.png,originherhal_box0.png,other_box,other_box,Scomber scombrus|lagregrrge,Scomber scombrus|originherhal,web-web,1,657
+pair_24.png,36,Scomber scombrus,0 4,0.9233522,0.9038979,438011688_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,Scomber scombrus|438011688_original_segmented.jpg,Scomber scombrus|lagregrrge,web-web,2,1016
+pair_25.png,49,Sepia officinalis,0,0.91761756,0.7013225,originaerthjethjl_box0.png,Sepia officinalis_image_653_box0.png,other_box,image_box,Sepia officinalis|originaerthjethjl,image_653,box-web,1,8536
+pair_26.png,55,Sparus aurata,1 4,0.9157734,0.9403672,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,Sparus aurata|sa4_jpeg,image_623,box-web,2,71
+pair_27.png,64,Sarda sarda,2 4,0.91292095,0.9156678,aFQWFRQ_box0.png,origifawfnal_box6.png,other_box,other_box,Sarda sarda|aFQWFRQ,Sarda sarda|origifawfnal,web-web,2,557
+pair_28.png,65,Octopus vulgaris,1,0.9124628,0.89784896,lar3ge_box0.png,rhyer_box0.png,other_box,other_box,Octopus vulgaris|lar3ge,Octopus vulgaris|rhyer,web-web,1,1279
+pair_29.png,81,Scomber scombrus,0 1 3,0.90915334,0.9306581,468720385_original_segmented.jpg,ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg,original_segmented,roboflow_like,Scomber scombrus|468720385_original_segmented.jpg,Scomber scombrus|ssc4_jpg,web-web,3,191
+pair_30.png,85,Scomber scombrus,0 2,0.90799856,0.9421382,laerhehrge_box0.png,lagregrrge_box0.png,other_box,other_box,Scomber scombrus|laerhehrge,Scomber scombrus|lagregrrge,web-web,2,65

@@ -1,0 +1,2 @@
+# store every file byte for byte (the manifest is checked against a SHA-256)
+* -text

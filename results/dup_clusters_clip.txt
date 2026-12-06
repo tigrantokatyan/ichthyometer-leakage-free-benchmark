@@ -1,0 +1,1952 @@
+Near-duplicate clusters (clip_vith14_padsq cosine >= 0.9, same species, pairs already sharing a photo_key left out). 57 clusters.
+
+cluster 1: Sciaena umbra, 2 images, strongest link 0.9969
+    442274863_original_segmented.jpg  (original_segmented, photo_key Sciaena umbra|442274863_original_segmented.jpg)
+    lahhhrge_box0.png  (other_box, photo_key Sciaena umbra|lahhhrge)
+    link 0.9969  442274863_original_segmented.jpg  <->  lahhhrge_box0.png
+
+cluster 2: Scomber scombrus, 19 images, strongest link 0.9969
+    435573213_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|435573213_original_segmented.jpg)
+    438011688_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|438011688_original_segmented.jpg)
+    445245180_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|445245180_original_segmented.jpg)
+    445247910_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|445247910_original_segmented.jpg)
+    459082273_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|459082273_original_segmented.jpg)
+    466088162_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|466088162_original_segmented.jpg)
+    468279605_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|468279605_original_segmented.jpg)
+    468720385_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|468720385_original_segmented.jpg)
+    472807107_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|472807107_original_segmented.jpg)
+    472924112_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|472924112_original_segmented.jpg)
+    Scomber scombrus_image_731_box2.png  (image_box, photo_key image_731)
+    Scomber scombrus_image_992_box0.png  (image_box, photo_key image_992)
+    laerhehrge_box0.png  (other_box, photo_key Scomber scombrus|laerhehrge)
+    lagregrrge_box0.png  (other_box, photo_key Scomber scombrus|lagregrrge)
+    larhywehge_box0.png  (other_box, photo_key Scomber scombrus|larhywehge)
+    originherhal_box0.png  (other_box, photo_key Scomber scombrus|originherhal)
+    ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg  (roboflow_like, photo_key Scomber scombrus|ssc1_jpg)
+    ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg  (roboflow_like, photo_key Scomber scombrus|ssc2_jpg)
+    ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg  (roboflow_like, photo_key Scomber scombrus|ssc4_jpg)
+    link 0.9969  438011688_original_segmented.jpg  <->  originherhal_box0.png
+    link 0.9906  445245180_original_segmented.jpg  <->  larhywehge_box0.png
+    link 0.9421  laerhehrge_box0.png  <->  lagregrrge_box0.png
+    link 0.9396  originherhal_box0.png  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9339  468279605_original_segmented.jpg  <->  originherhal_box0.png
+    link 0.9335  438011688_original_segmented.jpg  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9307  468720385_original_segmented.jpg  <->  ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg
+    link 0.9293  438011688_original_segmented.jpg  <->  468279605_original_segmented.jpg
+    link 0.9283  472924112_original_segmented.jpg  <->  Scomber scombrus_image_992_box0.png
+    link 0.9254  laerhehrge_box0.png  <->  originherhal_box0.png
+    link 0.9218  468720385_original_segmented.jpg  <->  ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg
+    link 0.9216  lagregrrge_box0.png  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9187  459082273_original_segmented.jpg  <->  lagregrrge_box0.png
+    link 0.9182  438011688_original_segmented.jpg  <->  laerhehrge_box0.png
+    link 0.9179  472924112_original_segmented.jpg  <->  Scomber scombrus_image_731_box2.png
+    link 0.9170  468279605_original_segmented.jpg  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9166  468279605_original_segmented.jpg  <->  Scomber scombrus_image_992_box0.png
+    link 0.9163  Scomber scombrus_image_731_box2.png  <->  Scomber scombrus_image_992_box0.png
+    link 0.9137  468720385_original_segmented.jpg  <->  472807107_original_segmented.jpg
+    link 0.9126  lagregrrge_box0.png  <->  originherhal_box0.png
+    link 0.9119  435573213_original_segmented.jpg  <->  larhywehge_box0.png
+    link 0.9087  459082273_original_segmented.jpg  <->  472807107_original_segmented.jpg
+    link 0.9086  435573213_original_segmented.jpg  <->  445245180_original_segmented.jpg
+    link 0.9083  459082273_original_segmented.jpg  <->  466088162_original_segmented.jpg
+    link 0.9081  468279605_original_segmented.jpg  <->  laerhehrge_box0.png
+    link 0.9075  laerhehrge_box0.png  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9072  459082273_original_segmented.jpg  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9071  472807107_original_segmented.jpg  <->  lagregrrge_box0.png
+    link 0.9067  ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg  <->  ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg
+    link 0.9065  459082273_original_segmented.jpg  <->  468720385_original_segmented.jpg
+    link 0.9057  472807107_original_segmented.jpg  <->  ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg
+    link 0.9046  445245180_original_segmented.jpg  <->  459082273_original_segmented.jpg
+    link 0.9040  472807107_original_segmented.jpg  <->  ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg
+    link 0.9039  438011688_original_segmented.jpg  <->  lagregrrge_box0.png
+    link 0.9033  459082273_original_segmented.jpg  <->  originherhal_box0.png
+    link 0.9028  445247910_original_segmented.jpg  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9020  468279605_original_segmented.jpg  <->  472924112_original_segmented.jpg
+    link 0.9015  459082273_original_segmented.jpg  <->  468279605_original_segmented.jpg
+    link 0.9002  445247910_original_segmented.jpg  <->  Scomber scombrus_image_992_box0.png
+
+cluster 3: Sparus aurata, 22 images, strongest link 0.9919
+    462525237_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|462525237_original_segmented.jpg)
+    469722074_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|469722074_original_segmented.jpg)
+    472035923_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|472035923_original_segmented.jpg)
+    475812212_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|475812212_original_segmented.jpg)
+    Sparus aurata_image_1162_box1.png  (image_box, photo_key image_1162)
+    Sparus aurata_image_1253_box0.png  (image_box, photo_key image_1253)
+    Sparus aurata_image_1370_box0.png  (image_box, photo_key image_1370)
+    Sparus aurata_image_454_box1.png  (image_box, photo_key image_454)
+    Sparus aurata_image_623_box0.png  (image_box, photo_key image_623)
+    largthsrthe_box0.png  (other_box, photo_key Sparus aurata|largthsrthe)
+    oriaerhginal_box0.png  (other_box, photo_key Sparus aurata|oriaerhginal)
+    orighhhinal_box0.png  (other_box, photo_key Sparus aurata|orighhhinal)
+    origihaerhanal_box3.png  (other_box, photo_key Sparus aurata|origihaerhanal)
+    originajtyjhtrl_box0.png  (other_box, photo_key Sparus aurata|originajtyjhtrl)
+    originhzdtrhal_box0.png  (other_box, photo_key Sparus aurata|originhzdtrhal)
+    origrgrgrinal_box0.png  (other_box, photo_key Sparus aurata|origrgrgrinal)
+    origsthainal_box0.png  (other_box, photo_key Sparus aurata|origsthainal)
+    orirghaergginal_box0.png  (other_box, photo_key Sparus aurata|orirghaergginal)
+    sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  (roboflow_like, photo_key Sparus aurata|sa1_jpeg)
+    sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  (roboflow_like, photo_key Sparus aurata|sa2_jpeg)
+    sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  (roboflow_like, photo_key Sparus aurata|sa3_jpeg)
+    sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg  (roboflow_like, photo_key Sparus aurata|sa4_jpeg)
+    link 0.9919  472035923_original_segmented.jpg  <->  oriaerhginal_box0.png
+    link 0.9549  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg
+    link 0.9508  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9499  469722074_original_segmented.jpg  <->  orirghaergginal_box0.png
+    link 0.9453  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9404  462525237_original_segmented.jpg  <->  origsthainal_box0.png
+    link 0.9404  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9395  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9379  Sparus aurata_image_1253_box0.png  <->  Sparus aurata_image_623_box0.png
+    link 0.9374  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_1253_box0.png
+    link 0.9353  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9334  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  Sparus aurata_image_454_box1.png
+    link 0.9327  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_454_box1.png
+    link 0.9316  472035923_original_segmented.jpg  <->  Sparus aurata_image_1162_box1.png
+    link 0.9298  originhzdtrhal_box0.png  <->  Sparus aurata_image_623_box0.png
+    link 0.9272  origrgrgrinal_box0.png  <->  Sparus aurata_image_623_box0.png
+    link 0.9268  origrgrgrinal_box0.png  <->  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg
+    link 0.9251  origrgrgrinal_box0.png  <->  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg
+    link 0.9243  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_1253_box0.png
+    link 0.9240  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  Sparus aurata_image_1370_box0.png
+    link 0.9239  oriaerhginal_box0.png  <->  Sparus aurata_image_1162_box1.png
+    link 0.9231  origihaerhanal_box3.png  <->  origsthainal_box0.png
+    link 0.9231  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  Sparus aurata_image_1253_box0.png
+    link 0.9227  462525237_original_segmented.jpg  <->  475812212_original_segmented.jpg
+    link 0.9225  Sparus aurata_image_1370_box0.png  <->  Sparus aurata_image_623_box0.png
+    link 0.9204  origihaerhanal_box3.png  <->  orirghaergginal_box0.png
+    link 0.9192  originhzdtrhal_box0.png  <->  origrgrgrinal_box0.png
+    link 0.9183  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg
+    link 0.9178  Sparus aurata_image_1162_box1.png  <->  Sparus aurata_image_454_box1.png
+    link 0.9170  origsthainal_box0.png  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9156  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_454_box1.png
+    link 0.9153  origrgrgrinal_box0.png  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9152  largthsrthe_box0.png  <->  Sparus aurata_image_1162_box1.png
+    link 0.9150  472035923_original_segmented.jpg  <->  origsthainal_box0.png
+    link 0.9147  475812212_original_segmented.jpg  <->  origsthainal_box0.png
+    link 0.9134  Sparus aurata_image_1162_box1.png  <->  Sparus aurata_image_1253_box0.png
+    link 0.9134  originhzdtrhal_box0.png  <->  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg
+    link 0.9122  origsthainal_box0.png  <->  Sparus aurata_image_1162_box1.png
+    link 0.9120  origrgrgrinal_box0.png  <->  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg
+    link 0.9119  472035923_original_segmented.jpg  <->  Sparus aurata_image_1253_box0.png
+    link 0.9119  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg
+    link 0.9108  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg  <->  Sparus aurata_image_1253_box0.png
+    link 0.9106  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg
+    link 0.9102  oriaerhginal_box0.png  <->  originajtyjhtrl_box0.png
+    link 0.9100  largthsrthe_box0.png  <->  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg
+    link 0.9099  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_1370_box0.png
+    link 0.9097  originhzdtrhal_box0.png  <->  Sparus aurata_image_1253_box0.png
+    link 0.9096  origihaerhanal_box3.png  <->  Sparus aurata_image_1162_box1.png
+    link 0.9095  Sparus aurata_image_1370_box0.png  <->  Sparus aurata_image_454_box1.png
+    link 0.9085  oriaerhginal_box0.png  <->  origsthainal_box0.png
+    link 0.9079  originhzdtrhal_box0.png  <->  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg
+    link 0.9075  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9065  462525237_original_segmented.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9062  oriaerhginal_box0.png  <->  Sparus aurata_image_1253_box0.png
+    link 0.9058  475812212_original_segmented.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9057  472035923_original_segmented.jpg  <->  origihaerhanal_box3.png
+    link 0.9056  475812212_original_segmented.jpg  <->  orighhhinal_box0.png
+    link 0.9041  472035923_original_segmented.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9041  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_1162_box1.png
+    link 0.9038  oriaerhginal_box0.png  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9033  462525237_original_segmented.jpg  <->  orighhhinal_box0.png
+    link 0.9021  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_1162_box1.png
+    link 0.9020  472035923_original_segmented.jpg  <->  largthsrthe_box0.png
+    link 0.9017  origrgrgrinal_box0.png  <->  Sparus aurata_image_1253_box0.png
+    link 0.9017  472035923_original_segmented.jpg  <->  originajtyjhtrl_box0.png
+    link 0.9015  462525237_original_segmented.jpg  <->  origrgrgrinal_box0.png
+    link 0.9014  oriaerhginal_box0.png  <->  orighhhinal_box0.png
+    link 0.9011  Sparus aurata_image_1253_box0.png  <->  Sparus aurata_image_454_box1.png
+
+cluster 4: Sciaena umbra, 8 images, strongest link 0.9732
+    441724773_original_segmented.jpg  (original_segmented, photo_key Sciaena umbra|441724773_original_segmented.jpg)
+    Scaena Umbra_image_1134_box0.png  (image_box, photo_key image_1134)
+    Scaena Umbra_image_1364_box1.png  (image_box, photo_key image_1364)
+    Scaena Umbra_image_1370_box3.png  (image_box, photo_key image_1370)
+    Scaena Umbra_image_627_box0.png  (image_box, photo_key image_627)
+    laretfgewgge_box0.png  (other_box, photo_key Sciaena umbra|laretfgewgge)
+    origingeal_box0.png  (other_box, photo_key Sciaena umbra|origingeal)
+    su2_jpg.rf.674997b093530975c68ae5791d8e445f.jpg  (roboflow_like, photo_key Sciaena umbra|su2_jpg)
+    link 0.9732  441724773_original_segmented.jpg  <->  origingeal_box0.png
+    link 0.9277  laretfgewgge_box0.png  <->  Scaena Umbra_image_627_box0.png
+    link 0.9240  Scaena Umbra_image_1134_box0.png  <->  Scaena Umbra_image_627_box0.png
+    link 0.9236  Scaena Umbra_image_1364_box1.png  <->  Scaena Umbra_image_627_box0.png
+    link 0.9178  laretfgewgge_box0.png  <->  su2_jpg.rf.674997b093530975c68ae5791d8e445f.jpg
+    link 0.9162  laretfgewgge_box0.png  <->  origingeal_box0.png
+    link 0.9018  Scaena Umbra_image_1364_box1.png  <->  Scaena Umbra_image_1370_box3.png
+
+cluster 5: Pagellus erythrinus, 24 images, strongest link 0.9697
+    Pagellus acarne_image_1115_box0.png  (image_box, photo_key image_1115)
+    Pagellus acarne_image_24_box0.png  (image_box, photo_key image_24)
+    Pagellus acarne_image_832_box3.png  (image_box, photo_key image_832)
+    Pagellus erythrinus_image_1115_box6.png  (image_box, photo_key image_1115)
+    Pagellus erythrinus_image_1163_box6.png  (image_box, photo_key image_1163)
+    Pagellus erythrinus_image_1175_box7.png  (image_box, photo_key image_1175)
+    Pagellus erythrinus_image_1205_box1.png  (image_box, photo_key image_1205)
+    Pagellus erythrinus_image_1210_box1.png  (image_box, photo_key image_1210)
+    Pagellus erythrinus_image_1324_box5.png  (image_box, photo_key image_1324)
+    Pagellus erythrinus_image_1327_box1.png  (image_box, photo_key image_1327)
+    Pagellus erythrinus_image_1360_box1.png  (image_box, photo_key image_1360)
+    Pagellus erythrinus_image_21_box0.png  (image_box, photo_key image_21)
+    Pagellus erythrinus_image_420_box6.png  (image_box, photo_key image_420)
+    Pagellus erythrinus_image_459_box0.png  (image_box, photo_key image_459)
+    Pagellus erythrinus_image_571_box1.png  (image_box, photo_key image_571)
+    Pagellus erythrinus_image_571_box10.png  (image_box, photo_key image_571)
+    Pagellus erythrinus_image_657_box0.png  (image_box, photo_key image_657)
+    Pagellus erythrinus_image_668_box5.png  (image_box, photo_key image_668)
+    Pagellus erythrinus_image_715_box0.png  (image_box, photo_key image_715)
+    Pagellus erythrinus_image_789_box0.png  (image_box, photo_key image_789)
+    Pagellus erythrinus_image_802_box3.png  (image_box, photo_key image_802)
+    Pagellus erythrinus_image_823_box0.png  (image_box, photo_key image_823)
+    Pagellus erythrinus_image_950_box3.png  (image_box, photo_key image_950)
+    Pagellus erythrinus_image_950_box5.png  (image_box, photo_key image_950)
+    link 0.9697  Pagellus erythrinus_image_802_box3.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9584  Pagellus erythrinus_image_715_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9515  Pagellus erythrinus_image_715_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9495  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_1327_box1.png
+    link 0.9494  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9457  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9442  Pagellus erythrinus_image_21_box0.png  <->  Pagellus erythrinus_image_715_box0.png
+    link 0.9439  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9393  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9390  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_1324_box5.png
+    link 0.9381  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9376  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_459_box0.png
+    link 0.9375  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9368  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9367  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9347  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9343  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9336  Pagellus erythrinus_image_21_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9330  Pagellus erythrinus_image_571_box10.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9325  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_1210_box1.png
+    link 0.9318  Pagellus acarne_image_24_box0.png  <->  Pagellus erythrinus_image_21_box0.png
+    link 0.9311  Pagellus erythrinus_image_420_box6.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9302  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9299  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9296  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9286  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_1327_box1.png
+    link 0.9285  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9276  Pagellus erythrinus_image_21_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9268  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_1360_box1.png
+    link 0.9258  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_1210_box1.png
+    link 0.9253  Pagellus erythrinus_image_1360_box1.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9248  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9246  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9243  Pagellus erythrinus_image_571_box1.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9238  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9237  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9236  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_1210_box1.png
+    link 0.9235  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_1324_box5.png
+    link 0.9230  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9229  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9227  Pagellus erythrinus_image_657_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9222  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9222  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9215  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9211  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9209  Pagellus erythrinus_image_657_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9205  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_1327_box1.png
+    link 0.9203  Pagellus erythrinus_image_571_box1.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9189  Pagellus acarne_image_1115_box0.png  <->  Pagellus acarne_image_832_box3.png
+    link 0.9185  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9184  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9183  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_1324_box5.png
+    link 0.9182  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9180  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_1327_box1.png
+    link 0.9177  Pagellus erythrinus_image_571_box1.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9176  Pagellus erythrinus_image_571_box10.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9172  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9171  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9164  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9158  Pagellus erythrinus_image_459_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9156  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9153  Pagellus erythrinus_image_571_box1.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9147  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_1324_box5.png
+    link 0.9143  Pagellus erythrinus_image_571_box1.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9140  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9137  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9136  Pagellus erythrinus_image_571_box10.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9135  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_1175_box7.png
+    link 0.9133  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9127  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9122  Pagellus acarne_image_24_box0.png  <->  Pagellus erythrinus_image_715_box0.png
+    link 0.9120  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9118  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9114  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9114  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9113  Pagellus erythrinus_image_668_box5.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9108  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_1324_box5.png
+    link 0.9107  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9103  Pagellus erythrinus_image_571_box10.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9100  Pagellus erythrinus_image_789_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9096  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9087  Pagellus erythrinus_image_657_box0.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9084  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_1115_box6.png
+    link 0.9082  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_1175_box7.png
+    link 0.9080  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_1360_box1.png
+    link 0.9080  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9078  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_715_box0.png
+    link 0.9075  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_1210_box1.png
+    link 0.9074  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9068  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9061  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9061  Pagellus erythrinus_image_459_box0.png  <->  Pagellus erythrinus_image_571_box1.png
+    link 0.9061  Pagellus erythrinus_image_1205_box1.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9060  Pagellus erythrinus_image_459_box0.png  <->  Pagellus erythrinus_image_802_box3.png
+    link 0.9059  Pagellus erythrinus_image_1327_box1.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9059  Pagellus erythrinus_image_420_box6.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9052  Pagellus erythrinus_image_1115_box6.png  <->  Pagellus erythrinus_image_657_box0.png
+    link 0.9042  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_1163_box6.png
+    link 0.9041  Pagellus erythrinus_image_571_box10.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9035  Pagellus acarne_image_832_box3.png  <->  Pagellus erythrinus_image_1327_box1.png
+    link 0.9031  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_715_box0.png
+    link 0.9029  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9029  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_459_box0.png
+    link 0.9027  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9020  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_950_box3.png
+    link 0.9018  Pagellus erythrinus_image_1324_box5.png  <->  Pagellus erythrinus_image_715_box0.png
+    link 0.9017  Pagellus erythrinus_image_1163_box6.png  <->  Pagellus erythrinus_image_1360_box1.png
+    link 0.9013  Pagellus erythrinus_image_1360_box1.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9011  Pagellus erythrinus_image_1210_box1.png  <->  Pagellus erythrinus_image_950_box5.png
+    link 0.9006  Pagellus erythrinus_image_420_box6.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9006  Pagellus acarne_image_24_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+    link 0.9006  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_420_box6.png
+    link 0.9002  Pagellus erythrinus_image_459_box0.png  <->  Pagellus erythrinus_image_571_box10.png
+    link 0.9001  Pagellus acarne_image_1115_box0.png  <->  Pagellus erythrinus_image_668_box5.png
+    link 0.9001  Pagellus erythrinus_image_1175_box7.png  <->  Pagellus erythrinus_image_789_box0.png
+    link 0.9000  Pagellus erythrinus_image_459_box0.png  <->  Pagellus erythrinus_image_715_box0.png
+
+cluster 6: Pagrus pagrus, 24 images, strongest link 0.9643
+    Pagrus pagrus_image_1214_box0.png  (image_box, photo_key image_1214)
+    Pagrus pagrus_image_1220_box0.png  (image_box, photo_key image_1220)
+    Pagrus pagrus_image_1285_box2.png  (image_box, photo_key image_1285)
+    Pagrus pagrus_image_1295_box0.png  (image_box, photo_key image_1295)
+    Pagrus pagrus_image_190_box1.png  (image_box, photo_key image_190)
+    Pagrus pagrus_image_198_box0.png  (image_box, photo_key image_198)
+    Pagrus pagrus_image_202_box2.png  (image_box, photo_key image_202)
+    Pagrus pagrus_image_203_box5.png  (image_box, photo_key image_203)
+    Pagrus pagrus_image_239_box0.png  (image_box, photo_key image_239)
+    Pagrus pagrus_image_239_box2.png  (image_box, photo_key image_239)
+    Pagrus pagrus_image_289_box2.png  (image_box, photo_key image_289)
+    Pagrus pagrus_image_313_box2.png  (image_box, photo_key image_313)
+    Pagrus pagrus_image_342_box0.png  (image_box, photo_key image_342)
+    Pagrus pagrus_image_371_box1.png  (image_box, photo_key image_371)
+    Pagrus pagrus_image_384_box0.png  (image_box, photo_key image_384)
+    Pagrus pagrus_image_488_box3.png  (image_box, photo_key image_488)
+    Pagrus pagrus_image_545_box0.png  (image_box, photo_key image_545)
+    Pagrus pagrus_image_604_box3.png  (image_box, photo_key image_604)
+    Pagrus pagrus_image_660_box4.png  (image_box, photo_key image_660)
+    Pagrus pagrus_image_665_box2.png  (image_box, photo_key image_665)
+    Pagrus pagrus_image_669_box2.png  (image_box, photo_key image_669)
+    Pagrus pagrus_image_703_box4.png  (image_box, photo_key image_703)
+    Pagrus pagrus_image_711_box0.png  (image_box, photo_key image_711)
+    Pagrus pagrus_image_789_box3.png  (image_box, photo_key image_789)
+    link 0.9643  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9599  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9591  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9581  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_1220_box0.png
+    link 0.9555  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9504  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9471  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9467  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9466  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9458  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9434  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9427  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9423  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9407  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9405  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9390  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9386  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9384  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9381  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9378  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9377  Pagrus pagrus_image_660_box4.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9372  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9362  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9358  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9352  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9347  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9342  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9336  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9332  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9329  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9325  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9322  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9322  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9319  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9316  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9310  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9306  Pagrus pagrus_image_604_box3.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9306  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_190_box1.png
+    link 0.9304  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9300  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_198_box0.png
+    link 0.9300  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9300  Pagrus pagrus_image_488_box3.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9296  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9295  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9291  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9286  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9286  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_198_box0.png
+    link 0.9280  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9278  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9277  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_198_box0.png
+    link 0.9276  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9276  Pagrus pagrus_image_371_box1.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9272  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9272  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9271  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9266  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9265  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9265  Pagrus pagrus_image_604_box3.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9264  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9263  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9263  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9262  Pagrus pagrus_image_660_box4.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9259  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9247  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9247  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9242  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9241  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_190_box1.png
+    link 0.9238  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9237  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_190_box1.png
+    link 0.9236  Pagrus pagrus_image_703_box4.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9233  Pagrus pagrus_image_488_box3.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9230  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9228  Pagrus pagrus_image_660_box4.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9227  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_198_box0.png
+    link 0.9227  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9226  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9224  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9220  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9218  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9211  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9206  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9202  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9199  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9197  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9193  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_289_box2.png
+    link 0.9193  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9185  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9183  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9182  Pagrus pagrus_image_604_box3.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9178  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9176  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9176  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9174  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9173  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9172  Pagrus pagrus_image_371_box1.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9171  Pagrus pagrus_image_488_box3.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9169  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_289_box2.png
+    link 0.9164  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9157  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9155  Pagrus pagrus_image_665_box2.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9155  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9153  Pagrus pagrus_image_1285_box2.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9151  Pagrus pagrus_image_1285_box2.png  <->  Pagrus pagrus_image_1295_box0.png
+    link 0.9149  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9149  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9148  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_1295_box0.png
+    link 0.9145  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9143  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9142  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9139  Pagrus pagrus_image_1285_box2.png  <->  Pagrus pagrus_image_190_box1.png
+    link 0.9138  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9138  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9137  Pagrus pagrus_image_371_box1.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9137  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9136  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9135  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9135  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9133  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_1295_box0.png
+    link 0.9131  Pagrus pagrus_image_488_box3.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9131  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9129  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9128  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9120  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9118  Pagrus pagrus_image_239_box2.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9107  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9106  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9101  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9100  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9097  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9096  Pagrus pagrus_image_665_box2.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9095  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9094  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_239_box2.png
+    link 0.9093  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9093  Pagrus pagrus_image_669_box2.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9088  Pagrus pagrus_image_1285_box2.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9087  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9086  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9083  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9083  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9081  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9080  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9078  Pagrus pagrus_image_660_box4.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9077  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9076  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9075  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9075  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9073  Pagrus pagrus_image_488_box3.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9070  Pagrus pagrus_image_545_box0.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9069  Pagrus pagrus_image_1285_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9068  Pagrus pagrus_image_202_box2.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9068  Pagrus pagrus_image_203_box5.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9066  Pagrus pagrus_image_711_box0.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9066  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9064  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9062  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9060  Pagrus pagrus_image_384_box0.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9059  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_789_box3.png
+    link 0.9059  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9055  Pagrus pagrus_image_198_box0.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9049  Pagrus pagrus_image_604_box3.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9049  Pagrus pagrus_image_371_box1.png  <->  Pagrus pagrus_image_545_box0.png
+    link 0.9041  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9041  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9038  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9037  Pagrus pagrus_image_289_box2.png  <->  Pagrus pagrus_image_604_box3.png
+    link 0.9030  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9030  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_711_box0.png
+    link 0.9029  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_239_box0.png
+    link 0.9028  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_342_box0.png
+    link 0.9026  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_660_box4.png
+    link 0.9024  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_203_box5.png
+    link 0.9020  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_488_box3.png
+    link 0.9016  Pagrus pagrus_image_342_box0.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9015  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9015  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_703_box4.png
+    link 0.9011  Pagrus pagrus_image_1295_box0.png  <->  Pagrus pagrus_image_669_box2.png
+    link 0.9008  Pagrus pagrus_image_604_box3.png  <->  Pagrus pagrus_image_665_box2.png
+    link 0.9008  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_371_box1.png
+    link 0.9005  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_289_box2.png
+    link 0.9004  Pagrus pagrus_image_239_box0.png  <->  Pagrus pagrus_image_665_box2.png
+
+cluster 7: Dentex dentex, 18 images, strongest link 0.9589
+    Dentex dentex_image_1008_box2.png  (image_box, photo_key image_1008)
+    Dentex dentex_image_1017_box0.png  (image_box, photo_key image_1017)
+    Dentex dentex_image_1024_box0.png  (image_box, photo_key image_1024)
+    Dentex dentex_image_1114_box0.png  (image_box, photo_key image_1114)
+    Dentex dentex_image_1119_box1.png  (image_box, photo_key image_1119)
+    Dentex dentex_image_1149_box0.png  (image_box, photo_key image_1149)
+    Dentex dentex_image_1152_box0.png  (image_box, photo_key image_1152)
+    Dentex dentex_image_1159_box0.png  (image_box, photo_key image_1159)
+    Dentex dentex_image_1200_box0.png  (image_box, photo_key image_1200)
+    Dentex dentex_image_1221_box0.png  (image_box, photo_key image_1221)
+    Dentex dentex_image_1227_box0.png  (image_box, photo_key image_1227)
+    Dentex dentex_image_1250_box0.png  (image_box, photo_key image_1250)
+    Dentex dentex_image_1314_box0.png  (image_box, photo_key image_1314)
+    Dentex dentex_image_52_box0.png  (image_box, photo_key image_52)
+    Dentex dentex_image_710_box0.png  (image_box, photo_key image_710)
+    Dentex dentex_image_961_box0.png  (image_box, photo_key image_961)
+    Dentex dentex_image_980_box0.png  (image_box, photo_key image_980)
+    dd2_jpg.rf.22224d0bcbdd3d85ca2a0c464586b72f.jpg  (roboflow_like, photo_key Dentex dentex|dd2_jpg)
+    link 0.9589  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1149_box0.png
+    link 0.9538  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1119_box1.png
+    link 0.9525  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1149_box0.png
+    link 0.9481  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9472  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9433  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9432  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9432  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1149_box0.png
+    link 0.9398  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1119_box1.png
+    link 0.9392  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1119_box1.png
+    link 0.9391  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1024_box0.png
+    link 0.9379  Dentex dentex_image_1159_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9376  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9373  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9345  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9339  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9336  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9314  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9313  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1024_box0.png
+    link 0.9308  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9297  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9290  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9283  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1114_box0.png
+    link 0.9278  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1114_box0.png
+    link 0.9277  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1017_box0.png
+    link 0.9270  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_1119_box1.png
+    link 0.9266  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9260  Dentex dentex_image_52_box0.png  <->  Dentex dentex_image_980_box0.png
+    link 0.9259  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1221_box0.png
+    link 0.9248  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1152_box0.png
+    link 0.9238  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1314_box0.png
+    link 0.9237  Dentex dentex_image_1200_box0.png  <->  Dentex dentex_image_1250_box0.png
+    link 0.9231  Dentex dentex_image_961_box0.png  <->  Dentex dentex_image_980_box0.png
+    link 0.9214  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9209  Dentex dentex_image_1159_box0.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9209  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1152_box0.png
+    link 0.9200  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9195  Dentex dentex_image_1250_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9186  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9185  Dentex dentex_image_52_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9180  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9177  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9170  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9170  Dentex dentex_image_52_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9170  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_1149_box0.png
+    link 0.9169  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1149_box0.png
+    link 0.9167  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1200_box0.png
+    link 0.9162  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1221_box0.png
+    link 0.9158  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_1152_box0.png
+    link 0.9150  Dentex dentex_image_710_box0.png  <->  Dentex dentex_image_980_box0.png
+    link 0.9144  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1114_box0.png
+    link 0.9130  Dentex dentex_image_1221_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9130  Dentex dentex_image_1152_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9126  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1152_box0.png
+    link 0.9125  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1221_box0.png
+    link 0.9112  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9095  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1250_box0.png
+    link 0.9095  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1314_box0.png
+    link 0.9089  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1227_box0.png
+    link 0.9088  Dentex dentex_image_710_box0.png  <->  Dentex dentex_image_961_box0.png
+    link 0.9078  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_52_box0.png
+    link 0.9077  Dentex dentex_image_1159_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9074  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_980_box0.png
+    link 0.9070  Dentex dentex_image_1159_box0.png  <->  Dentex dentex_image_980_box0.png
+    link 0.9061  Dentex dentex_image_1314_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9055  Dentex dentex_image_1114_box0.png  <->  Dentex dentex_image_710_box0.png
+    link 0.9053  Dentex dentex_image_1008_box2.png  <->  Dentex dentex_image_1227_box0.png
+    link 0.9053  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1221_box0.png
+    link 0.9052  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1250_box0.png
+    link 0.9047  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1152_box0.png
+    link 0.9043  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1314_box0.png
+    link 0.9039  Dentex dentex_image_1152_box0.png  <->  Dentex dentex_image_1159_box0.png
+    link 0.9031  Dentex dentex_image_1119_box1.png  <->  Dentex dentex_image_1200_box0.png
+    link 0.9028  Dentex dentex_image_1024_box0.png  <->  Dentex dentex_image_1200_box0.png
+    link 0.9011  dd2_jpg.rf.22224d0bcbdd3d85ca2a0c464586b72f.jpg  <->  Dentex dentex_image_1200_box0.png
+    link 0.9002  Dentex dentex_image_1159_box0.png  <->  Dentex dentex_image_1250_box0.png
+
+cluster 8: Auxis rochei, 18 images, strongest link 0.9553
+    Auxis rochei_image_1065_box2.png  (image_box, photo_key image_1065)
+    Auxis rochei_image_1104_box9.png  (image_box, photo_key image_1104)
+    Auxis rochei_image_1109_box8.png  (image_box, photo_key image_1109)
+    Auxis rochei_image_1114_box1.png  (image_box, photo_key image_1114)
+    Auxis rochei_image_1150_box1.png  (image_box, photo_key image_1150)
+    Auxis rochei_image_1352_box2.png  (image_box, photo_key image_1352)
+    Auxis rochei_image_1403_box1.png  (image_box, photo_key image_1403)
+    Auxis rochei_image_1418_box0.png  (image_box, photo_key image_1418)
+    Auxis rochei_image_435_box19.png  (image_box, photo_key image_435)
+    Auxis rochei_image_435_box4.png  (image_box, photo_key image_435)
+    Auxis rochei_image_470_box1.png  (image_box, photo_key image_470)
+    Auxis rochei_image_506_box10.png  (image_box, photo_key image_506)
+    Auxis rochei_image_867_box0.png  (image_box, photo_key image_867)
+    Auxis rochei_image_892_box1.png  (image_box, photo_key image_892)
+    Auxis rochei_image_892_box11.png  (image_box, photo_key image_892)
+    Auxis rochei_image_892_box8.png  (image_box, photo_key image_892)
+    Auxis rochei_image_892_box9.png  (image_box, photo_key image_892)
+    Auxis rochei_image_903_box2.png  (image_box, photo_key image_903)
+    link 0.9553  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9540  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9511  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9495  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9391  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_903_box2.png
+    link 0.9348  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_867_box0.png
+    link 0.9342  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9334  Auxis rochei_image_1403_box1.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9333  Auxis rochei_image_506_box10.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9331  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_435_box19.png
+    link 0.9323  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9313  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9309  Auxis rochei_image_867_box0.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9301  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9297  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9284  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9279  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_470_box1.png
+    link 0.9264  Auxis rochei_image_506_box10.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9263  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_892_box8.png
+    link 0.9246  Auxis rochei_image_867_box0.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9243  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_470_box1.png
+    link 0.9226  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_892_box11.png
+    link 0.9225  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_867_box0.png
+    link 0.9196  Auxis rochei_image_435_box19.png  <->  Auxis rochei_image_867_box0.png
+    link 0.9194  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_470_box1.png
+    link 0.9186  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_892_box11.png
+    link 0.9168  Auxis rochei_image_1104_box9.png  <->  Auxis rochei_image_435_box4.png
+    link 0.9168  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_435_box4.png
+    link 0.9159  Auxis rochei_image_1104_box9.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9150  Auxis rochei_image_867_box0.png  <->  Auxis rochei_image_903_box2.png
+    link 0.9132  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_867_box0.png
+    link 0.9131  Auxis rochei_image_1109_box8.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9125  Auxis rochei_image_506_box10.png  <->  Auxis rochei_image_867_box0.png
+    link 0.9124  Auxis rochei_image_506_box10.png  <->  Auxis rochei_image_892_box11.png
+    link 0.9118  Auxis rochei_image_1418_box0.png  <->  Auxis rochei_image_470_box1.png
+    link 0.9111  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9110  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_892_box11.png
+    link 0.9092  Auxis rochei_image_1114_box1.png  <->  Auxis rochei_image_1418_box0.png
+    link 0.9088  Auxis rochei_image_1109_box8.png  <->  Auxis rochei_image_892_box11.png
+    link 0.9082  Auxis rochei_image_1104_box9.png  <->  Auxis rochei_image_435_box19.png
+    link 0.9070  Auxis rochei_image_1109_box8.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9065  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9064  Auxis rochei_image_1104_box9.png  <->  Auxis rochei_image_892_box1.png
+    link 0.9058  Auxis rochei_image_1403_box1.png  <->  Auxis rochei_image_892_box9.png
+    link 0.9052  Auxis rochei_image_1403_box1.png  <->  Auxis rochei_image_470_box1.png
+    link 0.9042  Auxis rochei_image_435_box4.png  <->  Auxis rochei_image_892_box8.png
+    link 0.9040  Auxis rochei_image_1104_box9.png  <->  Auxis rochei_image_506_box10.png
+    link 0.9038  Auxis rochei_image_1109_box8.png  <->  Auxis rochei_image_435_box4.png
+    link 0.9031  Auxis rochei_image_1150_box1.png  <->  Auxis rochei_image_1418_box0.png
+    link 0.9020  Auxis rochei_image_1403_box1.png  <->  Auxis rochei_image_435_box19.png
+    link 0.9012  Auxis rochei_image_1403_box1.png  <->  Auxis rochei_image_903_box2.png
+    link 0.9003  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_903_box2.png
+    link 0.9003  Auxis rochei_image_1352_box2.png  <->  Auxis rochei_image_1418_box0.png
+    link 0.9002  Auxis rochei_image_1150_box1.png  <->  Auxis rochei_image_435_box19.png
+
+cluster 9: Scorpaena scrofa, 15 images, strongest link 0.9541
+    Scorpaena scrofa_image_1176_box0.png  (image_box, photo_key image_1176)
+    Scorpaena scrofa_image_1181_box0.png  (image_box, photo_key image_1181)
+    Scorpaena scrofa_image_1221_box1.png  (image_box, photo_key image_1221)
+    Scorpaena scrofa_image_1227_box1.png  (image_box, photo_key image_1227)
+    Scorpaena scrofa_image_1229_box1.png  (image_box, photo_key image_1229)
+    Scorpaena scrofa_image_1257_box2.png  (image_box, photo_key image_1257)
+    Scorpaena scrofa_image_200_box1.png  (image_box, photo_key image_200)
+    Scorpaena scrofa_image_202_box0.png  (image_box, photo_key image_202)
+    Scorpaena scrofa_image_213_box2.png  (image_box, photo_key image_213)
+    Scorpaena scrofa_image_536_box0.png  (image_box, photo_key image_536)
+    Scorpaena scrofa_image_572_box1.png  (image_box, photo_key image_572)
+    Scorpaena scrofa_image_577_box0.png  (image_box, photo_key image_577)
+    Scorpaena scrofa_image_632_box0.png  (image_box, photo_key image_632)
+    Scorpaena scrofa_image_711_box1.png  (image_box, photo_key image_711)
+    Scorpaena scrofa_image_837_box0.png  (image_box, photo_key image_837)
+    link 0.9541  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9393  Scorpaena scrofa_image_577_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9313  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_632_box0.png
+    link 0.9309  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9296  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_1227_box1.png
+    link 0.9267  Scorpaena scrofa_image_577_box0.png  <->  Scorpaena scrofa_image_632_box0.png
+    link 0.9260  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9259  Scorpaena scrofa_image_202_box0.png  <->  Scorpaena scrofa_image_213_box2.png
+    link 0.9253  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_1229_box1.png
+    link 0.9214  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_632_box0.png
+    link 0.9206  Scorpaena scrofa_image_213_box2.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9203  Scorpaena scrofa_image_213_box2.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9191  Scorpaena scrofa_image_1181_box0.png  <->  Scorpaena scrofa_image_1229_box1.png
+    link 0.9180  Scorpaena scrofa_image_202_box0.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9172  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9166  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_711_box1.png
+    link 0.9161  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9153  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_1227_box1.png
+    link 0.9150  Scorpaena scrofa_image_632_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9149  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_202_box0.png
+    link 0.9144  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_200_box1.png
+    link 0.9138  Scorpaena scrofa_image_202_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9127  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_213_box2.png
+    link 0.9124  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9122  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_536_box0.png
+    link 0.9119  Scorpaena scrofa_image_572_box1.png  <->  Scorpaena scrofa_image_632_box0.png
+    link 0.9117  Scorpaena scrofa_image_572_box1.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9113  Scorpaena scrofa_image_572_box1.png  <->  Scorpaena scrofa_image_711_box1.png
+    link 0.9101  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_213_box2.png
+    link 0.9099  Scorpaena scrofa_image_1181_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9086  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9080  Scorpaena scrofa_image_711_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9079  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_1221_box1.png
+    link 0.9076  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_632_box0.png
+    link 0.9070  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_1229_box1.png
+    link 0.9068  Scorpaena scrofa_image_1227_box1.png  <->  Scorpaena scrofa_image_711_box1.png
+    link 0.9062  Scorpaena scrofa_image_213_box2.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9061  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9060  Scorpaena scrofa_image_572_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9058  Scorpaena scrofa_image_577_box0.png  <->  Scorpaena scrofa_image_711_box1.png
+    link 0.9039  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_1229_box1.png
+    link 0.9031  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_711_box1.png
+    link 0.9029  Scorpaena scrofa_image_536_box0.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9005  Scorpaena scrofa_image_1257_box2.png  <->  Scorpaena scrofa_image_711_box1.png
+
+cluster 10: Euthynnus alletteratus, 22 images, strongest link 0.9537
+    Euthynnus alletteratus_image_1071_box2.png  (image_box, photo_key image_1071)
+    Euthynnus alletteratus_image_1093_box8.png  (image_box, photo_key image_1093)
+    Euthynnus alletteratus_image_1097_box0.png  (image_box, photo_key image_1097)
+    Euthynnus alletteratus_image_1100_box2.png  (image_box, photo_key image_1100)
+    Euthynnus alletteratus_image_1118_box0.png  (image_box, photo_key image_1118)
+    Euthynnus alletteratus_image_1150_box2.png  (image_box, photo_key image_1150)
+    Euthynnus alletteratus_image_1352_box0.png  (image_box, photo_key image_1352)
+    Euthynnus alletteratus_image_1367_box11.png  (image_box, photo_key image_1367)
+    Euthynnus alletteratus_image_166_box1.png  (image_box, photo_key image_166)
+    Euthynnus alletteratus_image_435_box3.png  (image_box, photo_key image_435)
+    Euthynnus alletteratus_image_479_box0.png  (image_box, photo_key image_479)
+    Euthynnus alletteratus_image_506_box1.png  (image_box, photo_key image_506)
+    Euthynnus alletteratus_image_510_box1.png  (image_box, photo_key image_510)
+    Euthynnus alletteratus_image_512_box1.png  (image_box, photo_key image_512)
+    Euthynnus alletteratus_image_530_box5.png  (image_box, photo_key image_530)
+    Euthynnus alletteratus_image_628_box0.png  (image_box, photo_key image_628)
+    Euthynnus alletteratus_image_872_box2.png  (image_box, photo_key image_872)
+    Euthynnus alletteratus_image_873_box0.png  (image_box, photo_key image_873)
+    Euthynnus alletteratus_image_887_box13.png  (image_box, photo_key image_887)
+    Euthynnus alletteratus_image_895_box2.png  (image_box, photo_key image_895)
+    Euthynnus alletteratus_image_903_box1.png  (image_box, photo_key image_903)
+    Euthynnus alletteratus_image_907_box2.png  (image_box, photo_key image_907)
+    link 0.9537  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_1100_box2.png
+    link 0.9531  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_479_box0.png
+    link 0.9518  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9511  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9494  Euthynnus alletteratus_image_873_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9476  Euthynnus alletteratus_image_895_box2.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9473  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9463  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9459  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9454  Euthynnus alletteratus_image_510_box1.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9440  Euthynnus alletteratus_image_872_box2.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9431  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9413  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9392  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9375  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9361  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9361  Euthynnus alletteratus_image_530_box5.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9356  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9341  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9339  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9331  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_166_box1.png
+    link 0.9327  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9320  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9316  Euthynnus alletteratus_image_873_box0.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9312  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9311  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_166_box1.png
+    link 0.9301  Euthynnus alletteratus_image_530_box5.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9301  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9297  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9294  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9285  Euthynnus alletteratus_image_1367_box11.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9280  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_506_box1.png
+    link 0.9278  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9277  Euthynnus alletteratus_image_872_box2.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9275  Euthynnus alletteratus_image_530_box5.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9274  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9269  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9268  Euthynnus alletteratus_image_628_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9265  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_479_box0.png
+    link 0.9262  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9259  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9258  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9255  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_479_box0.png
+    link 0.9249  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9247  Euthynnus alletteratus_image_628_box0.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9244  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9238  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_506_box1.png
+    link 0.9236  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9231  Euthynnus alletteratus_image_628_box0.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9229  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9223  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_1367_box11.png
+    link 0.9219  Euthynnus alletteratus_image_872_box2.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9216  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_506_box1.png
+    link 0.9214  Euthynnus alletteratus_image_510_box1.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9213  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9209  Euthynnus alletteratus_image_1150_box2.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9208  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9206  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9205  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9188  Euthynnus alletteratus_image_873_box0.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9182  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9175  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9171  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9162  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_1093_box8.png
+    link 0.9162  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9161  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9159  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_1367_box11.png
+    link 0.9157  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9150  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9148  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9146  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9142  Euthynnus alletteratus_image_512_box1.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9141  Euthynnus alletteratus_image_510_box1.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9140  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_1118_box0.png
+    link 0.9138  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_166_box1.png
+    link 0.9137  Euthynnus alletteratus_image_512_box1.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9135  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9133  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9132  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_1150_box2.png
+    link 0.9131  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9127  Euthynnus alletteratus_image_887_box13.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9126  Euthynnus alletteratus_image_435_box3.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9125  Euthynnus alletteratus_image_1367_box11.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9119  Euthynnus alletteratus_image_512_box1.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9117  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9115  Euthynnus alletteratus_image_530_box5.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9112  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_887_box13.png
+    link 0.9111  Euthynnus alletteratus_image_1150_box2.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9109  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_479_box0.png
+    link 0.9100  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9096  Euthynnus alletteratus_image_872_box2.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9089  Euthynnus alletteratus_image_510_box1.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9087  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9082  Euthynnus alletteratus_image_1367_box11.png  <->  Euthynnus alletteratus_image_435_box3.png
+    link 0.9079  Euthynnus alletteratus_image_628_box0.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9075  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9074  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9068  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9065  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_530_box5.png
+    link 0.9063  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_873_box0.png
+    link 0.9058  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_510_box1.png
+    link 0.9054  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_1367_box11.png
+    link 0.9050  Euthynnus alletteratus_image_873_box0.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9046  Euthynnus alletteratus_image_887_box13.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9043  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_479_box0.png
+    link 0.9040  Euthynnus alletteratus_image_1352_box0.png  <->  Euthynnus alletteratus_image_628_box0.png
+    link 0.9036  Euthynnus alletteratus_image_1093_box8.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9029  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9021  Euthynnus alletteratus_image_1071_box2.png  <->  Euthynnus alletteratus_image_1118_box0.png
+    link 0.9021  Euthynnus alletteratus_image_1367_box11.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9019  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_512_box1.png
+    link 0.9017  Euthynnus alletteratus_image_166_box1.png  <->  Euthynnus alletteratus_image_903_box1.png
+    link 0.9013  Euthynnus alletteratus_image_479_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9005  Euthynnus alletteratus_image_1100_box2.png  <->  Euthynnus alletteratus_image_1118_box0.png
+    link 0.9004  Euthynnus alletteratus_image_1150_box2.png  <->  Euthynnus alletteratus_image_872_box2.png
+    link 0.9001  Euthynnus alletteratus_image_1097_box0.png  <->  Euthynnus alletteratus_image_1352_box0.png
+    link 0.9001  Euthynnus alletteratus_image_530_box5.png  <->  Euthynnus alletteratus_image_887_box13.png
+
+cluster 11: Epinephelus marginatus, 2 images, strongest link 0.9535
+    470782593_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|470782593_original_segmented.jpg)
+    original_box0.png  (other_box, photo_key Epinephelus marginatus|original)
+    link 0.9535  470782593_original_segmented.jpg  <->  original_box0.png
+
+cluster 12: Boops boops, 15 images, strongest link 0.9512
+    462715807_original_segmented.jpg  (original_segmented, photo_key Boops boops|462715807_original_segmented.jpg)
+    463360309_original_segmented.jpg  (original_segmented, photo_key Boops boops|463360309_original_segmented.jpg)
+    466111711_original_segmented.jpg  (original_segmented, photo_key Boops boops|466111711_original_segmented.jpg)
+    466991839_original_segmented.jpg  (original_segmented, photo_key Boops boops|466991839_original_segmented.jpg)
+    472528246_original_segmented.jpg  (original_segmented, photo_key Boops boops|472528246_original_segmented.jpg)
+    Boops boops_image_102_box2.png  (image_box, photo_key image_102)
+    Boops boops_image_33_box0.png  (image_box, photo_key image_33)
+    Boops boops_image_420_box11.png  (image_box, photo_key image_420)
+    Boops boops_image_465_box11.png  (image_box, photo_key image_465)
+    Boops boops_image_465_box12.png  (image_box, photo_key image_465)
+    Boops boops_image_571_box12.png  (image_box, photo_key image_571)
+    Boops boops_image_680_box0.png  (image_box, photo_key image_680)
+    bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg  (roboflow_like, photo_key Boops boops|bb1_jpg)
+    bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg  (roboflow_like, photo_key Boops boops|bb2_jpg)
+    bb4_jpg.rf.fd37f9b31f5f85e8cf3e835e4959a560.jpg  (roboflow_like, photo_key Boops boops|bb4_jpg)
+    link 0.9512  472528246_original_segmented.jpg  <->  Boops boops_image_33_box0.png
+    link 0.9429  463360309_original_segmented.jpg  <->  Boops boops_image_33_box0.png
+    link 0.9429  bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg  <->  bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg
+    link 0.9421  466111711_original_segmented.jpg  <->  bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg
+    link 0.9360  463360309_original_segmented.jpg  <->  472528246_original_segmented.jpg
+    link 0.9360  462715807_original_segmented.jpg  <->  Boops boops_image_33_box0.png
+    link 0.9332  466111711_original_segmented.jpg  <->  bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg
+    link 0.9261  Boops boops_image_465_box11.png  <->  Boops boops_image_571_box12.png
+    link 0.9253  466991839_original_segmented.jpg  <->  472528246_original_segmented.jpg
+    link 0.9220  463360309_original_segmented.jpg  <->  466991839_original_segmented.jpg
+    link 0.9203  472528246_original_segmented.jpg  <->  bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg
+    link 0.9186  463360309_original_segmented.jpg  <->  Boops boops_image_680_box0.png
+    link 0.9153  Boops boops_image_102_box2.png  <->  Boops boops_image_465_box12.png
+    link 0.9138  462715807_original_segmented.jpg  <->  Boops boops_image_571_box12.png
+    link 0.9112  463360309_original_segmented.jpg  <->  bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg
+    link 0.9106  Boops boops_image_102_box2.png  <->  Boops boops_image_465_box11.png
+    link 0.9102  Boops boops_image_33_box0.png  <->  Boops boops_image_571_box12.png
+    link 0.9091  Boops boops_image_571_box12.png  <->  Boops boops_image_680_box0.png
+    link 0.9088  bb4_jpg.rf.fd37f9b31f5f85e8cf3e835e4959a560.jpg  <->  Boops boops_image_33_box0.png
+    link 0.9073  Boops boops_image_465_box11.png  <->  Boops boops_image_680_box0.png
+    link 0.9073  466991839_original_segmented.jpg  <->  Boops boops_image_33_box0.png
+    link 0.9070  Boops boops_image_420_box11.png  <->  Boops boops_image_465_box12.png
+    link 0.9069  Boops boops_image_102_box2.png  <->  Boops boops_image_420_box11.png
+    link 0.9049  472528246_original_segmented.jpg  <->  bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg
+    link 0.9027  Boops boops_image_465_box12.png  <->  Boops boops_image_571_box12.png
+    link 0.9026  Boops boops_image_420_box11.png  <->  Boops boops_image_465_box11.png
+    link 0.9005  466111711_original_segmented.jpg  <->  472528246_original_segmented.jpg
+    link 0.9003  472528246_original_segmented.jpg  <->  bb4_jpg.rf.fd37f9b31f5f85e8cf3e835e4959a560.jpg
+    link 0.9002  Boops boops_image_33_box0.png  <->  Boops boops_image_680_box0.png
+
+cluster 13: Oblada melanura, 18 images, strongest link 0.9508
+    Oblada melanura_image_1037_box2.png  (image_box, photo_key image_1037)
+    Oblada melanura_image_1037_box6.png  (image_box, photo_key image_1037)
+    Oblada melanura_image_1037_box7.png  (image_box, photo_key image_1037)
+    Oblada melanura_image_108_box6.png  (image_box, photo_key image_108)
+    Oblada melanura_image_1300_box10.png  (image_box, photo_key image_1300)
+    Oblada melanura_image_1332_box0.png  (image_box, photo_key image_1332)
+    Oblada melanura_image_197_box1.png  (image_box, photo_key image_197)
+    Oblada melanura_image_22_box0.png  (image_box, photo_key image_22)
+    Oblada melanura_image_379_box9.png  (image_box, photo_key image_379)
+    Oblada melanura_image_424_box19.png  (image_box, photo_key image_424)
+    Oblada melanura_image_437_box0.png  (image_box, photo_key image_437)
+    Oblada melanura_image_437_box1.png  (image_box, photo_key image_437)
+    Oblada melanura_image_437_box3.png  (image_box, photo_key image_437)
+    Oblada melanura_image_437_box4.png  (image_box, photo_key image_437)
+    Oblada melanura_image_463_box7.png  (image_box, photo_key image_463)
+    Oblada melanura_image_472_box0.png  (image_box, photo_key image_472)
+    Oblada melanura_image_546_box2.png  (image_box, photo_key image_546)
+    Oblada melanura_image_745_box10.png  (image_box, photo_key image_745)
+    link 0.9508  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9468  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_437_box0.png
+    link 0.9450  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_437_box4.png
+    link 0.9391  Oblada melanura_image_1037_box2.png  <->  Oblada melanura_image_379_box9.png
+    link 0.9384  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9335  Oblada melanura_image_22_box0.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9301  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9286  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_197_box1.png
+    link 0.9273  Oblada melanura_image_437_box1.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9263  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9256  Oblada melanura_image_463_box7.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9239  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9228  Oblada melanura_image_437_box4.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9224  Oblada melanura_image_379_box9.png  <->  Oblada melanura_image_437_box0.png
+    link 0.9213  Oblada melanura_image_22_box0.png  <->  Oblada melanura_image_472_box0.png
+    link 0.9202  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_197_box1.png
+    link 0.9186  Oblada melanura_image_437_box3.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9174  Oblada melanura_image_22_box0.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9170  Oblada melanura_image_1332_box0.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9165  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9149  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_437_box0.png
+    link 0.9145  Oblada melanura_image_437_box3.png  <->  Oblada melanura_image_472_box0.png
+    link 0.9136  Oblada melanura_image_22_box0.png  <->  Oblada melanura_image_437_box0.png
+    link 0.9130  Oblada melanura_image_1332_box0.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9118  Oblada melanura_image_22_box0.png  <->  Oblada melanura_image_437_box4.png
+    link 0.9115  Oblada melanura_image_1037_box7.png  <->  Oblada melanura_image_745_box10.png
+    link 0.9114  Oblada melanura_image_437_box4.png  <->  Oblada melanura_image_472_box0.png
+    link 0.9113  Oblada melanura_image_379_box9.png  <->  Oblada melanura_image_437_box1.png
+    link 0.9112  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9100  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_463_box7.png
+    link 0.9093  Oblada melanura_image_379_box9.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9084  Oblada melanura_image_1037_box7.png  <->  Oblada melanura_image_463_box7.png
+    link 0.9076  Oblada melanura_image_437_box3.png  <->  Oblada melanura_image_463_box7.png
+    link 0.9067  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9065  Oblada melanura_image_424_box19.png  <->  Oblada melanura_image_745_box10.png
+    link 0.9065  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_379_box9.png
+    link 0.9061  Oblada melanura_image_1037_box6.png  <->  Oblada melanura_image_108_box6.png
+    link 0.9060  Oblada melanura_image_1037_box2.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9053  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_22_box0.png
+    link 0.9035  Oblada melanura_image_437_box0.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9035  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_379_box9.png
+    link 0.9034  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_1300_box10.png
+    link 0.9029  Oblada melanura_image_197_box1.png  <->  Oblada melanura_image_379_box9.png
+    link 0.9025  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_546_box2.png
+    link 0.9017  Oblada melanura_image_1332_box0.png  <->  Oblada melanura_image_437_box3.png
+    link 0.9016  Oblada melanura_image_437_box4.png  <->  Oblada melanura_image_463_box7.png
+    link 0.9015  Oblada melanura_image_1037_box7.png  <->  Oblada melanura_image_424_box19.png
+    link 0.9004  Oblada melanura_image_437_box0.png  <->  Oblada melanura_image_472_box0.png
+    link 0.9004  Oblada melanura_image_1300_box10.png  <->  Oblada melanura_image_437_box4.png
+    link 0.9001  Oblada melanura_image_108_box6.png  <->  Oblada melanura_image_437_box4.png
+
+cluster 14: Balistes capriscus, 22 images, strongest link 0.9500
+    Balistes capriscus_image_1023_box0.png  (image_box, photo_key image_1023)
+    Balistes capriscus_image_1023_box2.png  (image_box, photo_key image_1023)
+    Balistes capriscus_image_1026_box0.png  (image_box, photo_key image_1026)
+    Balistes capriscus_image_1157_box2.png  (image_box, photo_key image_1157)
+    Balistes capriscus_image_11_box0.png  (image_box, photo_key image_11)
+    Balistes capriscus_image_1259_box1.png  (image_box, photo_key image_1259)
+    Balistes capriscus_image_1313_box2.png  (image_box, photo_key image_1313)
+    Balistes capriscus_image_1345_box0.png  (image_box, photo_key image_1345)
+    Balistes capriscus_image_317_box1.png  (image_box, photo_key image_317)
+    Balistes capriscus_image_339_box2.png  (image_box, photo_key image_339)
+    Balistes capriscus_image_344_box0.png  (image_box, photo_key image_344)
+    Balistes capriscus_image_344_box3.png  (image_box, photo_key image_344)
+    Balistes capriscus_image_344_box8.png  (image_box, photo_key image_344)
+    Balistes capriscus_image_406_box2.png  (image_box, photo_key image_406)
+    Balistes capriscus_image_410_box2.png  (image_box, photo_key image_410)
+    Balistes capriscus_image_411_box3.png  (image_box, photo_key image_411)
+    Balistes capriscus_image_742_box2.png  (image_box, photo_key image_742)
+    Balistes capriscus_image_756_box0.png  (image_box, photo_key image_756)
+    Balistes capriscus_image_774_box0.png  (image_box, photo_key image_774)
+    Balistes capriscus_image_794_box0.png  (image_box, photo_key image_794)
+    Balistes capriscus_image_824_box0.png  (image_box, photo_key image_824)
+    Balistes capriscus_image_824_box3.png  (image_box, photo_key image_824)
+    link 0.9500  Balistes capriscus_image_411_box3.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9481  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_339_box2.png
+    link 0.9466  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9459  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9452  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_1313_box2.png
+    link 0.9447  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_1157_box2.png
+    link 0.9444  Balistes capriscus_image_11_box0.png  <->  Balistes capriscus_image_317_box1.png
+    link 0.9392  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_1345_box0.png
+    link 0.9386  Balistes capriscus_image_1345_box0.png  <->  Balistes capriscus_image_317_box1.png
+    link 0.9384  Balistes capriscus_image_1026_box0.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9374  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9362  Balistes capriscus_image_1026_box0.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9362  Balistes capriscus_image_794_box0.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9353  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9338  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_824_box3.png
+    link 0.9333  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_1313_box2.png
+    link 0.9332  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_1313_box2.png
+    link 0.9330  Balistes capriscus_image_411_box3.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9313  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_317_box1.png
+    link 0.9310  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_344_box3.png
+    link 0.9302  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9295  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_344_box3.png
+    link 0.9279  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_344_box3.png
+    link 0.9268  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_774_box0.png
+    link 0.9253  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9252  Balistes capriscus_image_406_box2.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9252  Balistes capriscus_image_1026_box0.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9247  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_1026_box0.png
+    link 0.9223  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_1157_box2.png
+    link 0.9223  Balistes capriscus_image_317_box1.png  <->  Balistes capriscus_image_406_box2.png
+    link 0.9220  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9217  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_1345_box0.png
+    link 0.9209  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_317_box1.png
+    link 0.9207  Balistes capriscus_image_344_box8.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9204  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_344_box0.png
+    link 0.9194  Balistes capriscus_image_774_box0.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9188  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_824_box3.png
+    link 0.9187  Balistes capriscus_image_11_box0.png  <->  Balistes capriscus_image_1345_box0.png
+    link 0.9183  Balistes capriscus_image_1345_box0.png  <->  Balistes capriscus_image_406_box2.png
+    link 0.9178  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_344_box3.png
+    link 0.9176  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9165  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9163  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_344_box3.png
+    link 0.9162  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_344_box8.png
+    link 0.9161  Balistes capriscus_image_1259_box1.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9160  Balistes capriscus_image_11_box0.png  <->  Balistes capriscus_image_1313_box2.png
+    link 0.9155  Balistes capriscus_image_344_box3.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9150  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_1345_box0.png
+    link 0.9149  Balistes capriscus_image_344_box0.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9146  Balistes capriscus_image_411_box3.png  <->  Balistes capriscus_image_774_box0.png
+    link 0.9139  Balistes capriscus_image_774_box0.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9126  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9115  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_774_box0.png
+    link 0.9115  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_11_box0.png
+    link 0.9112  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_406_box2.png
+    link 0.9111  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_339_box2.png
+    link 0.9103  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_317_box1.png
+    link 0.9102  Balistes capriscus_image_411_box3.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9094  Balistes capriscus_image_1345_box0.png  <->  Balistes capriscus_image_824_box3.png
+    link 0.9089  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_344_box8.png
+    link 0.9088  Balistes capriscus_image_344_box8.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9080  Balistes capriscus_image_344_box3.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9073  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_11_box0.png
+    link 0.9061  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_339_box2.png
+    link 0.9061  Balistes capriscus_image_344_box3.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9059  Balistes capriscus_image_317_box1.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9057  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9056  Balistes capriscus_image_1259_box1.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9056  Balistes capriscus_image_11_box0.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9055  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9046  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9042  Balistes capriscus_image_756_box0.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9041  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_824_box3.png
+    link 0.9031  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_774_box0.png
+    link 0.9028  Balistes capriscus_image_1313_box2.png  <->  Balistes capriscus_image_406_box2.png
+    link 0.9028  Balistes capriscus_image_1345_box0.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9027  Balistes capriscus_image_410_box2.png  <->  Balistes capriscus_image_411_box3.png
+    link 0.9025  Balistes capriscus_image_1345_box0.png  <->  Balistes capriscus_image_756_box0.png
+    link 0.9024  Balistes capriscus_image_410_box2.png  <->  Balistes capriscus_image_794_box0.png
+    link 0.9023  Balistes capriscus_image_1157_box2.png  <->  Balistes capriscus_image_344_box0.png
+    link 0.9022  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_344_box0.png
+    link 0.9020  Balistes capriscus_image_1023_box2.png  <->  Balistes capriscus_image_344_box0.png
+    link 0.9018  Balistes capriscus_image_339_box2.png  <->  Balistes capriscus_image_406_box2.png
+    link 0.9017  Balistes capriscus_image_411_box3.png  <->  Balistes capriscus_image_824_box3.png
+    link 0.9011  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_742_box2.png
+    link 0.9011  Balistes capriscus_image_344_box3.png  <->  Balistes capriscus_image_824_box0.png
+    link 0.9008  Balistes capriscus_image_1026_box0.png  <->  Balistes capriscus_image_1157_box2.png
+    link 0.9002  Balistes capriscus_image_1259_box1.png  <->  Balistes capriscus_image_344_box8.png
+    link 0.9002  Balistes capriscus_image_1023_box0.png  <->  Balistes capriscus_image_824_box3.png
+
+cluster 15: Seriola dumerili, 23 images, strongest link 0.9480
+    Seriola dumerili_image_1088_box0.png  (image_box, photo_key image_1088)
+    Seriola dumerili_image_1109_box5.png  (image_box, photo_key image_1109)
+    Seriola dumerili_image_1113_box2.png  (image_box, photo_key image_1113)
+    Seriola dumerili_image_1120_box0.png  (image_box, photo_key image_1120)
+    Seriola dumerili_image_1147_box1.png  (image_box, photo_key image_1147)
+    Seriola dumerili_image_1367_box2.png  (image_box, photo_key image_1367)
+    Seriola dumerili_image_1368_box1.png  (image_box, photo_key image_1368)
+    Seriola dumerili_image_1382_box0.png  (image_box, photo_key image_1382)
+    Seriola dumerili_image_1385_box2.png  (image_box, photo_key image_1385)
+    Seriola dumerili_image_496_box2.png  (image_box, photo_key image_496)
+    Seriola dumerili_image_497_box1.png  (image_box, photo_key image_497)
+    Seriola dumerili_image_502_box3.png  (image_box, photo_key image_502)
+    Seriola dumerili_image_503_box20.png  (image_box, photo_key image_503)
+    Seriola dumerili_image_507_box0.png  (image_box, photo_key image_507)
+    Seriola dumerili_image_510_box0.png  (image_box, photo_key image_510)
+    Seriola dumerili_image_514_box6.png  (image_box, photo_key image_514)
+    Seriola dumerili_image_532_box2.png  (image_box, photo_key image_532)
+    Seriola dumerili_image_534_box0.png  (image_box, photo_key image_534)
+    Seriola dumerili_image_556_box1.png  (image_box, photo_key image_556)
+    Seriola dumerili_image_873_box1.png  (image_box, photo_key image_873)
+    Seriola dumerili_image_880_box1.png  (image_box, photo_key image_880)
+    Seriola dumerili_image_887_box5.png  (image_box, photo_key image_887)
+    Seriola dumerili_image_894_box5.png  (image_box, photo_key image_894)
+    link 0.9480  Seriola dumerili_image_496_box2.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9419  Seriola dumerili_image_1367_box2.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9388  Seriola dumerili_image_496_box2.png  <->  Seriola dumerili_image_510_box0.png
+    link 0.9363  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9359  Seriola dumerili_image_496_box2.png  <->  Seriola dumerili_image_507_box0.png
+    link 0.9293  Seriola dumerili_image_510_box0.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9280  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_1382_box0.png
+    link 0.9275  Seriola dumerili_image_507_box0.png  <->  Seriola dumerili_image_510_box0.png
+    link 0.9268  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_507_box0.png
+    link 0.9258  Seriola dumerili_image_534_box0.png  <->  Seriola dumerili_image_556_box1.png
+    link 0.9253  Seriola dumerili_image_502_box3.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9251  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_496_box2.png
+    link 0.9244  Seriola dumerili_image_534_box0.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9237  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_1367_box2.png
+    link 0.9233  Seriola dumerili_image_510_box0.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9229  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9227  Seriola dumerili_image_503_box20.png  <->  Seriola dumerili_image_880_box1.png
+    link 0.9213  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_510_box0.png
+    link 0.9205  Seriola dumerili_image_1367_box2.png  <->  Seriola dumerili_image_497_box1.png
+    link 0.9194  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9184  Seriola dumerili_image_503_box20.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9182  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_534_box0.png
+    link 0.9179  Seriola dumerili_image_507_box0.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9166  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_507_box0.png
+    link 0.9165  Seriola dumerili_image_514_box6.png  <->  Seriola dumerili_image_556_box1.png
+    link 0.9164  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_510_box0.png
+    link 0.9145  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_496_box2.png
+    link 0.9138  Seriola dumerili_image_514_box6.png  <->  Seriola dumerili_image_880_box1.png
+    link 0.9136  Seriola dumerili_image_532_box2.png  <->  Seriola dumerili_image_873_box1.png
+    link 0.9135  Seriola dumerili_image_503_box20.png  <->  Seriola dumerili_image_514_box6.png
+    link 0.9134  Seriola dumerili_image_507_box0.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9132  Seriola dumerili_image_556_box1.png  <->  Seriola dumerili_image_894_box5.png
+    link 0.9119  Seriola dumerili_image_1113_box2.png  <->  Seriola dumerili_image_1147_box1.png
+    link 0.9112  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9108  Seriola dumerili_image_1088_box0.png  <->  Seriola dumerili_image_1367_box2.png
+    link 0.9107  Seriola dumerili_image_1088_box0.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9106  Seriola dumerili_image_1367_box2.png  <->  Seriola dumerili_image_1368_box1.png
+    link 0.9102  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_502_box3.png
+    link 0.9089  Seriola dumerili_image_1385_box2.png  <->  Seriola dumerili_image_496_box2.png
+    link 0.9089  Seriola dumerili_image_880_box1.png  <->  Seriola dumerili_image_887_box5.png
+    link 0.9084  Seriola dumerili_image_496_box2.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9079  Seriola dumerili_image_503_box20.png  <->  Seriola dumerili_image_894_box5.png
+    link 0.9072  Seriola dumerili_image_1367_box2.png  <->  Seriola dumerili_image_502_box3.png
+    link 0.9068  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_497_box1.png
+    link 0.9063  Seriola dumerili_image_1385_box2.png  <->  Seriola dumerili_image_510_box0.png
+    link 0.9062  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_503_box20.png
+    link 0.9061  Seriola dumerili_image_1113_box2.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9056  Seriola dumerili_image_502_box3.png  <->  Seriola dumerili_image_503_box20.png
+    link 0.9049  Seriola dumerili_image_1113_box2.png  <->  Seriola dumerili_image_1385_box2.png
+    link 0.9042  Seriola dumerili_image_514_box6.png  <->  Seriola dumerili_image_534_box0.png
+    link 0.9038  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9037  Seriola dumerili_image_1109_box5.png  <->  Seriola dumerili_image_1368_box1.png
+    link 0.9034  Seriola dumerili_image_1382_box0.png  <->  Seriola dumerili_image_534_box0.png
+    link 0.9030  Seriola dumerili_image_1385_box2.png  <->  Seriola dumerili_image_532_box2.png
+    link 0.9027  Seriola dumerili_image_1088_box0.png  <->  Seriola dumerili_image_496_box2.png
+    link 0.9007  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_514_box6.png
+
+cluster 16: Diplodus annularis, 17 images, strongest link 0.9478
+    Diplodus annularis_image_1039_box0.png  (image_box, photo_key image_1039)
+    Diplodus annularis_image_103_box5.png  (image_box, photo_key image_103)
+    Diplodus annularis_image_1044_box31.png  (image_box, photo_key image_1044)
+    Diplodus annularis_image_1051_box6.png  (image_box, photo_key image_1051)
+    Diplodus annularis_image_1052_box14.png  (image_box, photo_key image_1052)
+    Diplodus annularis_image_1053_box9.png  (image_box, photo_key image_1053)
+    Diplodus annularis_image_1054_box0.png  (image_box, photo_key image_1054)
+    Diplodus annularis_image_1057_box1.png  (image_box, photo_key image_1057)
+    Diplodus annularis_image_1067_box2.png  (image_box, photo_key image_1067)
+    Diplodus annularis_image_108_box36.png  (image_box, photo_key image_108)
+    Diplodus annularis_image_1228_box3.png  (image_box, photo_key image_1228)
+    Diplodus annularis_image_1276_box8.png  (image_box, photo_key image_1276)
+    Diplodus annularis_image_1289_box0.png  (image_box, photo_key image_1289)
+    Diplodus annularis_image_1289_box1.png  (image_box, photo_key image_1289)
+    Diplodus annularis_image_1300_box17.png  (image_box, photo_key image_1300)
+    Diplodus annularis_image_1399_box28.png  (image_box, photo_key image_1399)
+    Diplodus annularis_image_206_box6.png  (image_box, photo_key image_206)
+    link 0.9478  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9432  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9413  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1054_box0.png
+    link 0.9400  Diplodus annularis_image_1300_box17.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9389  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9307  Diplodus annularis_image_1067_box2.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9302  Diplodus annularis_image_1054_box0.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9290  Diplodus annularis_image_108_box36.png  <->  Diplodus annularis_image_206_box6.png
+    link 0.9246  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1052_box14.png
+    link 0.9226  Diplodus annularis_image_1289_box0.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9199  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1289_box1.png
+    link 0.9187  Diplodus annularis_image_1057_box1.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9183  Diplodus annularis_image_1054_box0.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9166  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1067_box2.png
+    link 0.9166  Diplodus annularis_image_1044_box31.png  <->  Diplodus annularis_image_1053_box9.png
+    link 0.9160  Diplodus annularis_image_1067_box2.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9159  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1289_box1.png
+    link 0.9150  Diplodus annularis_image_1289_box0.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9123  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9120  Diplodus annularis_image_1054_box0.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9115  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1228_box3.png
+    link 0.9108  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1276_box8.png
+    link 0.9108  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9106  Diplodus annularis_image_1276_box8.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9102  Diplodus annularis_image_103_box5.png  <->  Diplodus annularis_image_108_box36.png
+    link 0.9090  Diplodus annularis_image_1067_box2.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9070  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1276_box8.png
+    link 0.9060  Diplodus annularis_image_1057_box1.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9050  Diplodus annularis_image_1228_box3.png  <->  Diplodus annularis_image_1289_box0.png
+    link 0.9046  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1399_box28.png
+    link 0.9045  Diplodus annularis_image_1054_box0.png  <->  Diplodus annularis_image_1067_box2.png
+    link 0.9044  Diplodus annularis_image_108_box36.png  <->  Diplodus annularis_image_1289_box1.png
+    link 0.9040  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1053_box9.png
+    link 0.9035  Diplodus annularis_image_1289_box0.png  <->  Diplodus annularis_image_206_box6.png
+    link 0.9032  Diplodus annularis_image_1289_box1.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9028  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1289_box1.png
+    link 0.9023  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9021  Diplodus annularis_image_1053_box9.png  <->  Diplodus annularis_image_1057_box1.png
+    link 0.9019  Diplodus annularis_image_1052_box14.png  <->  Diplodus annularis_image_1067_box2.png
+    link 0.9018  Diplodus annularis_image_1044_box31.png  <->  Diplodus annularis_image_1052_box14.png
+    link 0.9016  Diplodus annularis_image_1276_box8.png  <->  Diplodus annularis_image_1300_box17.png
+    link 0.9014  Diplodus annularis_image_103_box5.png  <->  Diplodus annularis_image_1053_box9.png
+    link 0.9007  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1228_box3.png
+    link 0.9005  Diplodus annularis_image_1057_box1.png  <->  Diplodus annularis_image_1228_box3.png
+    link 0.9003  Diplodus annularis_image_1039_box0.png  <->  Diplodus annularis_image_1054_box0.png
+    link 0.9001  Diplodus annularis_image_1289_box1.png  <->  Diplodus annularis_image_206_box6.png
+
+cluster 17: Coris julis, 2 images, strongest link 0.9453
+    Coris julis_image_1035_box5.png  (image_box, photo_key image_1035)
+    Coris julis_image_1039_box3.png  (image_box, photo_key image_1039)
+    link 0.9453  Coris julis_image_1035_box5.png  <->  Coris julis_image_1039_box3.png
+
+cluster 18: Diplodus vulgaris, 17 images, strongest link 0.9437
+    Diplodus vulgaris_image_1035_box0.png  (image_box, photo_key image_1035)
+    Diplodus vulgaris_image_1057_box0.png  (image_box, photo_key image_1057)
+    Diplodus vulgaris_image_1059_box1.png  (image_box, photo_key image_1059)
+    Diplodus vulgaris_image_1121_box3.png  (image_box, photo_key image_1121)
+    Diplodus vulgaris_image_1270_box2.png  (image_box, photo_key image_1270)
+    Diplodus vulgaris_image_1270_box5.png  (image_box, photo_key image_1270)
+    Diplodus vulgaris_image_1376_box2.png  (image_box, photo_key image_1376)
+    Diplodus vulgaris_image_203_box8.png  (image_box, photo_key image_203)
+    Diplodus vulgaris_image_203_box9.png  (image_box, photo_key image_203)
+    Diplodus vulgaris_image_206_box2.png  (image_box, photo_key image_206)
+    Diplodus vulgaris_image_212_box1.png  (image_box, photo_key image_212)
+    Diplodus vulgaris_image_239_box1.png  (image_box, photo_key image_239)
+    Diplodus vulgaris_image_314_box3.png  (image_box, photo_key image_314)
+    Diplodus vulgaris_image_544_box0.png  (image_box, photo_key image_544)
+    Diplodus vulgaris_image_651_box11.png  (image_box, photo_key image_651)
+    Diplodus vulgaris_image_669_box3.png  (image_box, photo_key image_669)
+    Diplodus vulgaris_image_821_box0.png  (image_box, photo_key image_821)
+    link 0.9437  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_239_box1.png
+    link 0.9385  Diplodus vulgaris_image_212_box1.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9368  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9366  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9329  Diplodus vulgaris_image_1059_box1.png  <->  Diplodus vulgaris_image_1270_box5.png
+    link 0.9312  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_1376_box2.png
+    link 0.9307  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_212_box1.png
+    link 0.9303  Diplodus vulgaris_image_206_box2.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9296  Diplodus vulgaris_image_314_box3.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9293  Diplodus vulgaris_image_239_box1.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9281  Diplodus vulgaris_image_1057_box0.png  <->  Diplodus vulgaris_image_1376_box2.png
+    link 0.9279  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_1376_box2.png
+    link 0.9276  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9268  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9235  Diplodus vulgaris_image_314_box3.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9227  Diplodus vulgaris_image_1035_box0.png  <->  Diplodus vulgaris_image_1059_box1.png
+    link 0.9220  Diplodus vulgaris_image_314_box3.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9218  Diplodus vulgaris_image_239_box1.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9208  Diplodus vulgaris_image_544_box0.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9186  Diplodus vulgaris_image_1376_box2.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9178  Diplodus vulgaris_image_669_box3.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9168  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9165  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_206_box2.png
+    link 0.9163  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9162  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_212_box1.png
+    link 0.9155  Diplodus vulgaris_image_206_box2.png  <->  Diplodus vulgaris_image_212_box1.png
+    link 0.9154  Diplodus vulgaris_image_1035_box0.png  <->  Diplodus vulgaris_image_1270_box5.png
+    link 0.9148  Diplodus vulgaris_image_1376_box2.png  <->  Diplodus vulgaris_image_239_box1.png
+    link 0.9146  Diplodus vulgaris_image_206_box2.png  <->  Diplodus vulgaris_image_314_box3.png
+    link 0.9134  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_239_box1.png
+    link 0.9123  Diplodus vulgaris_image_212_box1.png  <->  Diplodus vulgaris_image_239_box1.png
+    link 0.9118  Diplodus vulgaris_image_1057_box0.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9106  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9098  Diplodus vulgaris_image_203_box9.png  <->  Diplodus vulgaris_image_206_box2.png
+    link 0.9094  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_651_box11.png
+    link 0.9092  Diplodus vulgaris_image_239_box1.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9088  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_206_box2.png
+    link 0.9085  Diplodus vulgaris_image_203_box9.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9073  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_1270_box2.png
+    link 0.9068  Diplodus vulgaris_image_206_box2.png  <->  Diplodus vulgaris_image_239_box1.png
+    link 0.9062  Diplodus vulgaris_image_212_box1.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9055  Diplodus vulgaris_image_1270_box2.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9049  Diplodus vulgaris_image_1059_box1.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9046  Diplodus vulgaris_image_203_box8.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9042  Diplodus vulgaris_image_1270_box5.png  <->  Diplodus vulgaris_image_212_box1.png
+    link 0.9042  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_544_box0.png
+    link 0.9033  Diplodus vulgaris_image_1057_box0.png  <->  Diplodus vulgaris_image_1270_box2.png
+    link 0.9029  Diplodus vulgaris_image_212_box1.png  <->  Diplodus vulgaris_image_669_box3.png
+    link 0.9024  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_1376_box2.png
+    link 0.9024  Diplodus vulgaris_image_1376_box2.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9012  Diplodus vulgaris_image_203_box8.png  <->  Diplodus vulgaris_image_206_box2.png
+    link 0.9012  Diplodus vulgaris_image_206_box2.png  <->  Diplodus vulgaris_image_821_box0.png
+    link 0.9010  Diplodus vulgaris_image_1121_box3.png  <->  Diplodus vulgaris_image_1270_box5.png
+    link 0.9003  Diplodus vulgaris_image_1059_box1.png  <->  Diplodus vulgaris_image_821_box0.png
+
+cluster 19: Trachurus trachurus, 17 images, strongest link 0.9425
+    Trachurus trachurus_image_1038_box0.png  (image_box, photo_key image_1038)
+    Trachurus trachurus_image_1067_box1.png  (image_box, photo_key image_1067)
+    Trachurus trachurus_image_1157_box3.png  (image_box, photo_key image_1157)
+    Trachurus trachurus_image_12_box0.png  (image_box, photo_key image_12)
+    Trachurus trachurus_image_1306_box37.png  (image_box, photo_key image_1306)
+    Trachurus trachurus_image_1325_box1.png  (image_box, photo_key image_1325)
+    Trachurus trachurus_image_342_box2.png  (image_box, photo_key image_342)
+    Trachurus trachurus_image_342_box6.png  (image_box, photo_key image_342)
+    Trachurus trachurus_image_352_box2.png  (image_box, photo_key image_352)
+    Trachurus trachurus_image_352_box3.png  (image_box, photo_key image_352)
+    Trachurus trachurus_image_352_box4.png  (image_box, photo_key image_352)
+    Trachurus trachurus_image_729_box12.png  (image_box, photo_key image_729)
+    Trachurus trachurus_image_729_box8.png  (image_box, photo_key image_729)
+    Trachurus trachurus_image_731_box13.png  (image_box, photo_key image_731)
+    Trachurus trachurus_image_769_box0.png  (image_box, photo_key image_769)
+    Trachurus trachurus_image_795_box5.png  (image_box, photo_key image_795)
+    Trachurus trachurus_image_96_box2.png  (image_box, photo_key image_96)
+    link 0.9425  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9401  Trachurus trachurus_image_342_box2.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9342  Trachurus trachurus_image_352_box4.png  <->  Trachurus trachurus_image_729_box8.png
+    link 0.9311  Trachurus trachurus_image_352_box4.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9303  Trachurus trachurus_image_795_box5.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9276  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_1306_box37.png
+    link 0.9275  Trachurus trachurus_image_352_box3.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9272  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9252  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9245  Trachurus trachurus_image_352_box3.png  <->  Trachurus trachurus_image_729_box8.png
+    link 0.9243  Trachurus trachurus_image_769_box0.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9227  Trachurus trachurus_image_1306_box37.png  <->  Trachurus trachurus_image_731_box13.png
+    link 0.9210  Trachurus trachurus_image_352_box2.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9206  Trachurus trachurus_image_352_box2.png  <->  Trachurus trachurus_image_729_box8.png
+    link 0.9184  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_352_box4.png
+    link 0.9180  Trachurus trachurus_image_1038_box0.png  <->  Trachurus trachurus_image_342_box2.png
+    link 0.9177  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_342_box2.png
+    link 0.9174  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_352_box4.png
+    link 0.9167  Trachurus trachurus_image_1306_box37.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9166  Trachurus trachurus_image_1067_box1.png  <->  Trachurus trachurus_image_342_box2.png
+    link 0.9164  Trachurus trachurus_image_342_box2.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9159  Trachurus trachurus_image_352_box2.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9151  Trachurus trachurus_image_769_box0.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9149  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9135  Trachurus trachurus_image_1306_box37.png  <->  Trachurus trachurus_image_352_box2.png
+    link 0.9117  Trachurus trachurus_image_1038_box0.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9116  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_731_box13.png
+    link 0.9113  Trachurus trachurus_image_342_box2.png  <->  Trachurus trachurus_image_769_box0.png
+    link 0.9112  Trachurus trachurus_image_731_box13.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9110  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9096  Trachurus trachurus_image_731_box13.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9083  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_342_box2.png
+    link 0.9077  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_352_box2.png
+    link 0.9073  Trachurus trachurus_image_729_box12.png  <->  Trachurus trachurus_image_731_box13.png
+    link 0.9060  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_352_box3.png
+    link 0.9059  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_352_box2.png
+    link 0.9057  Trachurus trachurus_image_342_box2.png  <->  Trachurus trachurus_image_352_box4.png
+    link 0.9053  Trachurus trachurus_image_352_box4.png  <->  Trachurus trachurus_image_96_box2.png
+    link 0.9049  Trachurus trachurus_image_729_box12.png  <->  Trachurus trachurus_image_769_box0.png
+    link 0.9049  Trachurus trachurus_image_1325_box1.png  <->  Trachurus trachurus_image_729_box8.png
+    link 0.9047  Trachurus trachurus_image_1306_box37.png  <->  Trachurus trachurus_image_795_box5.png
+    link 0.9044  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_1325_box1.png
+    link 0.9041  Trachurus trachurus_image_352_box3.png  <->  Trachurus trachurus_image_731_box13.png
+    link 0.9038  Trachurus trachurus_image_1067_box1.png  <->  Trachurus trachurus_image_342_box6.png
+    link 0.9037  Trachurus trachurus_image_342_box6.png  <->  Trachurus trachurus_image_352_box2.png
+    link 0.9037  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_769_box0.png
+    link 0.9034  Trachurus trachurus_image_352_box2.png  <->  Trachurus trachurus_image_731_box13.png
+    link 0.9030  Trachurus trachurus_image_1306_box37.png  <->  Trachurus trachurus_image_729_box12.png
+    link 0.9029  Trachurus trachurus_image_1157_box3.png  <->  Trachurus trachurus_image_729_box8.png
+    link 0.9016  Trachurus trachurus_image_12_box0.png  <->  Trachurus trachurus_image_352_box3.png
+    link 0.9015  Trachurus trachurus_image_352_box4.png  <->  Trachurus trachurus_image_731_box13.png
+
+cluster 20: Trachinus draco, 13 images, strongest link 0.9402
+    Trachinus draco_image_1115_box1.png  (image_box, photo_key image_1115)
+    Trachinus draco_image_1306_box32.png  (image_box, photo_key image_1306)
+    Trachinus draco_image_1390_box5.png  (image_box, photo_key image_1390)
+    Trachinus draco_image_1390_box8.png  (image_box, photo_key image_1390)
+    Trachinus draco_image_142_box15.png  (image_box, photo_key image_142)
+    Trachinus draco_image_142_box2.png  (image_box, photo_key image_142)
+    Trachinus draco_image_445_box4.png  (image_box, photo_key image_445)
+    Trachinus draco_image_486_box6.png  (image_box, photo_key image_486)
+    Trachinus draco_image_521_box1.png  (image_box, photo_key image_521)
+    Trachinus draco_image_570_box9.png  (image_box, photo_key image_570)
+    Trachinus draco_image_676_box0.png  (image_box, photo_key image_676)
+    Trachinus draco_image_726_box1.png  (image_box, photo_key image_726)
+    Trachinus draco_image_963_box1.png  (image_box, photo_key image_963)
+    link 0.9402  Trachinus draco_image_142_box15.png  <->  Trachinus draco_image_486_box6.png
+    link 0.9330  Trachinus draco_image_1390_box8.png  <->  Trachinus draco_image_486_box6.png
+    link 0.9304  Trachinus draco_image_1390_box8.png  <->  Trachinus draco_image_142_box15.png
+    link 0.9172  Trachinus draco_image_570_box9.png  <->  Trachinus draco_image_676_box0.png
+    link 0.9162  Trachinus draco_image_142_box2.png  <->  Trachinus draco_image_486_box6.png
+    link 0.9116  Trachinus draco_image_486_box6.png  <->  Trachinus draco_image_570_box9.png
+    link 0.9101  Trachinus draco_image_1390_box8.png  <->  Trachinus draco_image_142_box2.png
+    link 0.9075  Trachinus draco_image_486_box6.png  <->  Trachinus draco_image_726_box1.png
+    link 0.9073  Trachinus draco_image_445_box4.png  <->  Trachinus draco_image_963_box1.png
+    link 0.9062  Trachinus draco_image_1390_box5.png  <->  Trachinus draco_image_445_box4.png
+    link 0.9053  Trachinus draco_image_142_box2.png  <->  Trachinus draco_image_521_box1.png
+    link 0.9052  Trachinus draco_image_142_box2.png  <->  Trachinus draco_image_570_box9.png
+    link 0.9041  Trachinus draco_image_142_box15.png  <->  Trachinus draco_image_445_box4.png
+    link 0.9028  Trachinus draco_image_521_box1.png  <->  Trachinus draco_image_570_box9.png
+    link 0.9025  Trachinus draco_image_1390_box8.png  <->  Trachinus draco_image_521_box1.png
+    link 0.9020  Trachinus draco_image_1306_box32.png  <->  Trachinus draco_image_1390_box8.png
+    link 0.9020  Trachinus draco_image_142_box15.png  <->  Trachinus draco_image_521_box1.png
+    link 0.9014  Trachinus draco_image_1115_box1.png  <->  Trachinus draco_image_1390_box8.png
+
+cluster 21: Spondyliosoma cantharus, 19 images, strongest link 0.9401
+    Spondyliosoma cantharus_image_1203_box1.png  (image_box, photo_key image_1203)
+    Spondyliosoma cantharus_image_1214_box1.png  (image_box, photo_key image_1214)
+    Spondyliosoma cantharus_image_1252_box3.png  (image_box, photo_key image_1252)
+    Spondyliosoma cantharus_image_177_box17.png  (image_box, photo_key image_177)
+    Spondyliosoma cantharus_image_197_box0.png  (image_box, photo_key image_197)
+    Spondyliosoma cantharus_image_201_box1.png  (image_box, photo_key image_201)
+    Spondyliosoma cantharus_image_201_box5.png  (image_box, photo_key image_201)
+    Spondyliosoma cantharus_image_202_box1.png  (image_box, photo_key image_202)
+    Spondyliosoma cantharus_image_203_box1.png  (image_box, photo_key image_203)
+    Spondyliosoma cantharus_image_207_box1.png  (image_box, photo_key image_207)
+    Spondyliosoma cantharus_image_252_box0.png  (image_box, photo_key image_252)
+    Spondyliosoma cantharus_image_254_box1.png  (image_box, photo_key image_254)
+    Spondyliosoma cantharus_image_292_box0.png  (image_box, photo_key image_292)
+    Spondyliosoma cantharus_image_495_box0.png  (image_box, photo_key image_495)
+    Spondyliosoma cantharus_image_660_box2.png  (image_box, photo_key image_660)
+    Spondyliosoma cantharus_image_721_box5.png  (image_box, photo_key image_721)
+    Spondyliosoma cantharus_image_764_box0.png  (image_box, photo_key image_764)
+    Spondyliosoma cantharus_image_976_box2.png  (image_box, photo_key image_976)
+    o_dfenwick20060906_2_box0.png  (other_box, photo_key Spondyliosoma cantharus|o_dfenwick20060906_2)
+    link 0.9401  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_660_box2.png
+    link 0.9365  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_660_box2.png
+    link 0.9326  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9295  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9282  Spondyliosoma cantharus_image_1214_box1.png  <->  Spondyliosoma cantharus_image_254_box1.png
+    link 0.9275  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_976_box2.png
+    link 0.9269  Spondyliosoma cantharus_image_1252_box3.png  <->  Spondyliosoma cantharus_image_177_box17.png
+    link 0.9236  Spondyliosoma cantharus_image_660_box2.png  <->  Spondyliosoma cantharus_image_976_box2.png
+    link 0.9234  Spondyliosoma cantharus_image_201_box5.png  <->  Spondyliosoma cantharus_image_660_box2.png
+    link 0.9229  Spondyliosoma cantharus_image_201_box5.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9212  Spondyliosoma cantharus_image_202_box1.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9201  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_203_box1.png
+    link 0.9191  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_202_box1.png
+    link 0.9176  Spondyliosoma cantharus_image_660_box2.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9170  Spondyliosoma cantharus_image_203_box1.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9164  Spondyliosoma cantharus_image_201_box5.png  <->  Spondyliosoma cantharus_image_203_box1.png
+    link 0.9152  Spondyliosoma cantharus_image_202_box1.png  <->  Spondyliosoma cantharus_image_495_box0.png
+    link 0.9144  Spondyliosoma cantharus_image_197_box0.png  <->  Spondyliosoma cantharus_image_976_box2.png
+    link 0.9142  Spondyliosoma cantharus_image_197_box0.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9141  Spondyliosoma cantharus_image_201_box5.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9141  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_292_box0.png
+    link 0.9139  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_177_box17.png
+    link 0.9130  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_254_box1.png
+    link 0.9128  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_495_box0.png
+    link 0.9126  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_202_box1.png
+    link 0.9125  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_254_box1.png
+    link 0.9119  Spondyliosoma cantharus_image_1252_box3.png  <->  Spondyliosoma cantharus_image_201_box5.png
+    link 0.9115  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_201_box1.png
+    link 0.9113  Spondyliosoma cantharus_image_197_box0.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9109  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_660_box2.png
+    link 0.9093  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_764_box0.png
+    link 0.9088  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9084  o_dfenwick20060906_2_box0.png  <->  Spondyliosoma cantharus_image_1214_box1.png
+    link 0.9082  o_dfenwick20060906_2_box0.png  <->  Spondyliosoma cantharus_image_1203_box1.png
+    link 0.9077  Spondyliosoma cantharus_image_1252_box3.png  <->  Spondyliosoma cantharus_image_660_box2.png
+    link 0.9069  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_201_box5.png
+    link 0.9061  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_721_box5.png
+    link 0.9059  Spondyliosoma cantharus_image_177_box17.png  <->  Spondyliosoma cantharus_image_252_box0.png
+    link 0.9055  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_976_box2.png
+    link 0.9052  Spondyliosoma cantharus_image_207_box1.png  <->  Spondyliosoma cantharus_image_254_box1.png
+    link 0.9043  Spondyliosoma cantharus_image_252_box0.png  <->  Spondyliosoma cantharus_image_254_box1.png
+    link 0.9042  Spondyliosoma cantharus_image_721_box5.png  <->  Spondyliosoma cantharus_image_976_box2.png
+    link 0.9037  Spondyliosoma cantharus_image_202_box1.png  <->  Spondyliosoma cantharus_image_252_box0.png
+    link 0.9026  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9025  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_1252_box3.png
+    link 0.9022  Spondyliosoma cantharus_image_1252_box3.png  <->  Spondyliosoma cantharus_image_207_box1.png
+    link 0.9021  Spondyliosoma cantharus_image_201_box1.png  <->  Spondyliosoma cantharus_image_495_box0.png
+    link 0.9018  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_1214_box1.png
+
+cluster 22: Mullus surmuletus, 2 images, strongest link 0.9400
+    471765582_original_segmented.jpg  (original_segmented, photo_key Mullus surmuletus|471765582_original_segmented.jpg)
+    origaey5ayinal_box0.png  (other_box, photo_key Mullus surmuletus|origaey5ayinal)
+    link 0.9400  471765582_original_segmented.jpg  <->  origaey5ayinal_box0.png
+
+cluster 23: Coris julis, 2 images, strongest link 0.9370
+    Coris julis_image_1043_box4.png  (image_box, photo_key image_1043)
+    Coris julis_image_1044_box24.png  (image_box, photo_key image_1044)
+    link 0.9370  Coris julis_image_1043_box4.png  <->  Coris julis_image_1044_box24.png
+
+cluster 24: Sphyraena sphyraena, 8 images, strongest link 0.9359
+    Sphyraena sphyraena_image_1025_box1.png  (image_box, photo_key image_1025)
+    Sphyraena sphyraena_image_1025_box2.png  (image_box, photo_key image_1025)
+    Sphyraena sphyraena_image_1061_box0.png  (image_box, photo_key image_1061)
+    Sphyraena sphyraena_image_1144_box0.png  (image_box, photo_key image_1144)
+    Sphyraena sphyraena_image_159_box0.png  (image_box, photo_key image_159)
+    Sphyraena sphyraena_image_304_box3.png  (image_box, photo_key image_304)
+    Sphyraena sphyraena_image_753_box2.png  (image_box, photo_key image_753)
+    Sphyraena sphyraena_image_993_box0.png  (image_box, photo_key image_993)
+    link 0.9359  Sphyraena sphyraena_image_159_box0.png  <->  Sphyraena sphyraena_image_304_box3.png
+    link 0.9335  Sphyraena sphyraena_image_1025_box2.png  <->  Sphyraena sphyraena_image_1144_box0.png
+    link 0.9319  Sphyraena sphyraena_image_1144_box0.png  <->  Sphyraena sphyraena_image_993_box0.png
+    link 0.9302  Sphyraena sphyraena_image_1144_box0.png  <->  Sphyraena sphyraena_image_159_box0.png
+    link 0.9302  Sphyraena sphyraena_image_1144_box0.png  <->  Sphyraena sphyraena_image_753_box2.png
+    link 0.9278  Sphyraena sphyraena_image_1025_box2.png  <->  Sphyraena sphyraena_image_753_box2.png
+    link 0.9245  Sphyraena sphyraena_image_1144_box0.png  <->  Sphyraena sphyraena_image_304_box3.png
+    link 0.9190  Sphyraena sphyraena_image_159_box0.png  <->  Sphyraena sphyraena_image_993_box0.png
+    link 0.9124  Sphyraena sphyraena_image_1025_box1.png  <->  Sphyraena sphyraena_image_753_box2.png
+    link 0.9106  Sphyraena sphyraena_image_1061_box0.png  <->  Sphyraena sphyraena_image_993_box0.png
+    link 0.9075  Sphyraena sphyraena_image_304_box3.png  <->  Sphyraena sphyraena_image_753_box2.png
+    link 0.9047  Sphyraena sphyraena_image_1061_box0.png  <->  Sphyraena sphyraena_image_1144_box0.png
+    link 0.9031  Sphyraena sphyraena_image_1025_box1.png  <->  Sphyraena sphyraena_image_159_box0.png
+    link 0.9030  Sphyraena sphyraena_image_159_box0.png  <->  Sphyraena sphyraena_image_753_box2.png
+
+cluster 25: Diplodus sargus, 13 images, strongest link 0.9355
+    Diplodus sargus_image_1055_box11.png  (image_box, photo_key image_1055)
+    Diplodus sargus_image_1116_box4.png  (image_box, photo_key image_1116)
+    Diplodus sargus_image_1261_box0.png  (image_box, photo_key image_1261)
+    Diplodus sargus_image_1265_box11.png  (image_box, photo_key image_1265)
+    Diplodus sargus_image_1268_box0.png  (image_box, photo_key image_1268)
+    Diplodus sargus_image_14_box0.png  (image_box, photo_key image_14)
+    Diplodus sargus_image_454_box0.png  (image_box, photo_key image_454)
+    Diplodus sargus_image_651_box1.png  (image_box, photo_key image_651)
+    Diplodus sargus_image_670_box0.png  (image_box, photo_key image_670)
+    IMG_9193_box0.png  (other_box, photo_key Diplodus sargus|IMG_9193)
+    gjhsftjhsrt_box0.png  (other_box, photo_key Diplodus sargus|gjhsftjhsrt)
+    lajsfrsrge_box0.png  (other_box, photo_key Diplodus sargus|lajsfrsrge)
+    larhhhgeh_box0.png  (other_box, photo_key Diplodus sargus|larhhhgeh)
+    link 0.9355  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_1265_box11.png
+    link 0.9338  Diplodus sargus_image_1116_box4.png  <->  larhhhgeh_box0.png
+    link 0.9329  Diplodus sargus_image_1116_box4.png  <->  Diplodus sargus_image_1265_box11.png
+    link 0.9306  Diplodus sargus_image_1055_box11.png  <->  larhhhgeh_box0.png
+    link 0.9275  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_670_box0.png
+    link 0.9261  Diplodus sargus_image_1116_box4.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9256  Diplodus sargus_image_1265_box11.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9255  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9237  Diplodus sargus_image_1265_box11.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9223  Diplodus sargus_image_454_box0.png  <->  Diplodus sargus_image_670_box0.png
+    link 0.9217  Diplodus sargus_image_14_box0.png  <->  larhhhgeh_box0.png
+    link 0.9193  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_1116_box4.png
+    link 0.9189  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_1261_box0.png
+    link 0.9179  Diplodus sargus_image_1265_box11.png  <->  larhhhgeh_box0.png
+    link 0.9176  Diplodus sargus_image_1265_box11.png  <->  Diplodus sargus_image_670_box0.png
+    link 0.9163  Diplodus sargus_image_1261_box0.png  <->  Diplodus sargus_image_651_box1.png
+    link 0.9144  Diplodus sargus_image_14_box0.png  <->  gjhsftjhsrt_box0.png
+    link 0.9112  Diplodus sargus_image_1055_box11.png  <->  gjhsftjhsrt_box0.png
+    link 0.9086  Diplodus sargus_image_1116_box4.png  <->  lajsfrsrge_box0.png
+    link 0.9079  Diplodus sargus_image_14_box0.png  <->  Diplodus sargus_image_670_box0.png
+    link 0.9078  Diplodus sargus_image_1265_box11.png  <->  gjhsftjhsrt_box0.png
+    link 0.9076  gjhsftjhsrt_box0.png  <->  larhhhgeh_box0.png
+    link 0.9058  Diplodus sargus_image_670_box0.png  <->  larhhhgeh_box0.png
+    link 0.9053  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9037  Diplodus sargus_image_1261_box0.png  <->  Diplodus sargus_image_670_box0.png
+    link 0.9034  gjhsftjhsrt_box0.png  <->  IMG_9193_box0.png
+    link 0.9007  Diplodus sargus_image_1265_box11.png  <->  lajsfrsrge_box0.png
+    link 0.9001  Diplodus sargus_image_1261_box0.png  <->  Diplodus sargus_image_1268_box0.png
+
+cluster 26: Sarda sarda, 4 images, strongest link 0.9352
+    orifq3rfq3rginal_box0.png  (other_box, photo_key Sarda sarda|orifq3rfq3rginal)
+    origiq3tq3rnal_box0.png  (other_box, photo_key Sarda sarda|origiq3tq3rnal)
+    ss2_jpg.rf.540a473b3f1946ee9e75f7b34179254a.jpg  (roboflow_like, photo_key Sarda sarda|ss2_jpg)
+    ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg  (roboflow_like, photo_key Sarda sarda|ss4_jpg)
+    link 0.9352  origiq3tq3rnal_box0.png  <->  ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg
+    link 0.9288  origiq3tq3rnal_box0.png  <->  ss2_jpg.rf.540a473b3f1946ee9e75f7b34179254a.jpg
+    link 0.9062  orifq3rfq3rginal_box0.png  <->  ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg
+    link 0.9034  ss2_jpg.rf.540a473b3f1946ee9e75f7b34179254a.jpg  <->  ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg
+
+cluster 27: Diplodus sargus, 2 images, strongest link 0.9333
+    469665809_original_segmented.jpg  (original_segmented, photo_key Diplodus sargus|469665809_original_segmented.jpg)
+    469666008_original_segmented.jpg  (original_segmented, photo_key Diplodus sargus|469666008_original_segmented.jpg)
+    link 0.9333  469665809_original_segmented.jpg  <->  469666008_original_segmented.jpg
+
+cluster 28: Serranus scriba, 12 images, strongest link 0.9322
+    Serranus scriba_image_103_box6.png  (image_box, photo_key image_103)
+    Serranus scriba_image_1043_box27.png  (image_box, photo_key image_1043)
+    Serranus scriba_image_1051_box16.png  (image_box, photo_key image_1051)
+    Serranus scriba_image_115_box1.png  (image_box, photo_key image_115)
+    Serranus scriba_image_125_box13.png  (image_box, photo_key image_125)
+    Serranus scriba_image_1264_box12.png  (image_box, photo_key image_1264)
+    Serranus scriba_image_1302_box4.png  (image_box, photo_key image_1302)
+    Serranus scriba_image_138_box5.png  (image_box, photo_key image_138)
+    Serranus scriba_image_1399_box12.png  (image_box, photo_key image_1399)
+    Serranus scriba_image_342_box14.png  (image_box, photo_key image_342)
+    Serranus scriba_image_448_box4.png  (image_box, photo_key image_448)
+    Serranus scriba_image_505_box1.png  (image_box, photo_key image_505)
+    link 0.9322  Serranus scriba_image_1399_box12.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9226  Serranus scriba_image_115_box1.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9175  Serranus scriba_image_125_box13.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9158  Serranus scriba_image_125_box13.png  <->  Serranus scriba_image_1264_box12.png
+    link 0.9120  Serranus scriba_image_1043_box27.png  <->  Serranus scriba_image_448_box4.png
+    link 0.9115  Serranus scriba_image_125_box13.png  <->  Serranus scriba_image_138_box5.png
+    link 0.9115  Serranus scriba_image_1043_box27.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9113  Serranus scriba_image_1051_box16.png  <->  Serranus scriba_image_448_box4.png
+    link 0.9098  Serranus scriba_image_448_box4.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9074  Serranus scriba_image_1264_box12.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9053  Serranus scriba_image_1043_box27.png  <->  Serranus scriba_image_1302_box4.png
+    link 0.9034  Serranus scriba_image_103_box6.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9015  Serranus scriba_image_342_box14.png  <->  Serranus scriba_image_505_box1.png
+    link 0.9006  Serranus scriba_image_115_box1.png  <->  Serranus scriba_image_1399_box12.png
+    link 0.9000  Serranus scriba_image_1302_box4.png  <->  Serranus scriba_image_1399_box12.png
+
+cluster 29: Botus podas, 12 images, strongest link 0.9289
+    Botus podas_image_1324_box2.png  (image_box, photo_key image_1324)
+    Botus podas_image_1346_box0.png  (image_box, photo_key image_1346)
+    Botus podas_image_1381_box1.png  (image_box, photo_key image_1381)
+    Botus podas_image_1420_box0.png  (image_box, photo_key image_1420)
+    Botus podas_image_1426_box0.png  (image_box, photo_key image_1426)
+    Botus podas_image_167_box0.png  (image_box, photo_key image_167)
+    Botus podas_image_448_box0.png  (image_box, photo_key image_448)
+    Botus podas_image_450_box2.png  (image_box, photo_key image_450)
+    Botus podas_image_465_box6.png  (image_box, photo_key image_465)
+    Botus podas_image_486_box8.png  (image_box, photo_key image_486)
+    Botus podas_image_501_box1.png  (image_box, photo_key image_501)
+    Botus podas_image_570_box3.png  (image_box, photo_key image_570)
+    link 0.9289  Botus podas_image_1324_box2.png  <->  Botus podas_image_1381_box1.png
+    link 0.9176  Botus podas_image_448_box0.png  <->  Botus podas_image_486_box8.png
+    link 0.9164  Botus podas_image_1324_box2.png  <->  Botus podas_image_501_box1.png
+    link 0.9161  Botus podas_image_465_box6.png  <->  Botus podas_image_501_box1.png
+    link 0.9156  Botus podas_image_448_box0.png  <->  Botus podas_image_465_box6.png
+    link 0.9141  Botus podas_image_1420_box0.png  <->  Botus podas_image_570_box3.png
+    link 0.9096  Botus podas_image_1381_box1.png  <->  Botus podas_image_1426_box0.png
+    link 0.9090  Botus podas_image_1346_box0.png  <->  Botus podas_image_501_box1.png
+    link 0.9072  Botus podas_image_1346_box0.png  <->  Botus podas_image_167_box0.png
+    link 0.9071  Botus podas_image_1324_box2.png  <->  Botus podas_image_1426_box0.png
+    link 0.9065  Botus podas_image_1324_box2.png  <->  Botus podas_image_465_box6.png
+    link 0.9054  Botus podas_image_1346_box0.png  <->  Botus podas_image_448_box0.png
+    link 0.9052  Botus podas_image_465_box6.png  <->  Botus podas_image_486_box8.png
+    link 0.9039  Botus podas_image_1346_box0.png  <->  Botus podas_image_1420_box0.png
+    link 0.9029  Botus podas_image_450_box2.png  <->  Botus podas_image_465_box6.png
+
+cluster 30: Spicara maena, 12 images, strongest link 0.9289
+    Spicara smaris_image_6_box0.png  (image_box, photo_key image_6)
+    larghhhe_box2.png  (other_box, photo_key Spicara maena|larghhhe)
+    larhhhge_box0.png  (other_box, photo_key Spicara maena|larhhhge)
+    lrdrarge_box0.png  (other_box, photo_key Spicara maena|lrdrarge)
+    orifgetgginal_box1.png  (other_box, photo_key Spicara maena|orifgetgginal)
+    origcnbzinal_box0.png  (other_box, photo_key Spicara maena|origcnbzinal)
+    originhghal_box1.png  (other_box, photo_key Spicara maena|originhghal)
+    originsegwsal_box0.png  (other_box, photo_key Spicara maena|originsegwsal)
+    orignfgginal_box0.png  (other_box, photo_key Spicara maena|orignfgginal)
+    sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg  (roboflow_like, photo_key Spicara maena|sm2_jpg)
+    sm3_jpg.rf.05b8150b123295af18a76d27499b97d3.jpg  (roboflow_like, photo_key Spicara maena|sm3_jpg)
+    sm4_jpg.rf.4f56bf24648a05ceaaf3851de47c6212.jpg  (roboflow_like, photo_key Spicara maena|sm4_jpg)
+    link 0.9289  larhhhge_box0.png  <->  Spicara smaris_image_6_box0.png
+    link 0.9255  lrdrarge_box0.png  <->  orignfgginal_box0.png
+    link 0.9226  originsegwsal_box0.png  <->  Spicara smaris_image_6_box0.png
+    link 0.9159  orignfgginal_box0.png  <->  sm3_jpg.rf.05b8150b123295af18a76d27499b97d3.jpg
+    link 0.9080  larhhhge_box0.png  <->  originsegwsal_box0.png
+    link 0.9064  larhhhge_box0.png  <->  sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg
+    link 0.9057  larghhhe_box2.png  <->  larhhhge_box0.png
+    link 0.9039  lrdrarge_box0.png  <->  origcnbzinal_box0.png
+    link 0.9025  originhghal_box1.png  <->  orignfgginal_box0.png
+    link 0.9022  larghhhe_box2.png  <->  orignfgginal_box0.png
+    link 0.9021  originsegwsal_box0.png  <->  sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg
+    link 0.9014  originsegwsal_box0.png  <->  sm4_jpg.rf.4f56bf24648a05ceaaf3851de47c6212.jpg
+    link 0.9005  orifgetgginal_box1.png  <->  sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg
+
+cluster 31: Trachinus radiatus, 13 images, strongest link 0.9276
+    Trachinus radiatus_image_1018_box0.png  (image_box, photo_key image_1018)
+    Trachinus radiatus_image_1019_box4.png  (image_box, photo_key image_1019)
+    Trachinus radiatus_image_1020_box0.png  (image_box, photo_key image_1020)
+    Trachinus radiatus_image_1257_box1.png  (image_box, photo_key image_1257)
+    Trachinus radiatus_image_1397_box3.png  (image_box, photo_key image_1397)
+    Trachinus radiatus_image_395_box4.png  (image_box, photo_key image_395)
+    Trachinus radiatus_image_406_box1.png  (image_box, photo_key image_406)
+    Trachinus radiatus_image_550_box1.png  (image_box, photo_key image_550)
+    Trachinus radiatus_image_571_box6.png  (image_box, photo_key image_571)
+    Trachinus radiatus_image_642_box0.png  (image_box, photo_key image_642)
+    Trachinus radiatus_image_669_box0.png  (image_box, photo_key image_669)
+    Trachinus radiatus_image_713_box1.png  (image_box, photo_key image_713)
+    Trachinus radiatus_image_748_box0.png  (image_box, photo_key image_748)
+    link 0.9276  Trachinus radiatus_image_1020_box0.png  <->  Trachinus radiatus_image_406_box1.png
+    link 0.9268  Trachinus radiatus_image_406_box1.png  <->  Trachinus radiatus_image_748_box0.png
+    link 0.9241  Trachinus radiatus_image_1019_box4.png  <->  Trachinus radiatus_image_571_box6.png
+    link 0.9184  Trachinus radiatus_image_571_box6.png  <->  Trachinus radiatus_image_642_box0.png
+    link 0.9162  Trachinus radiatus_image_406_box1.png  <->  Trachinus radiatus_image_571_box6.png
+    link 0.9134  Trachinus radiatus_image_1018_box0.png  <->  Trachinus radiatus_image_1020_box0.png
+    link 0.9103  Trachinus radiatus_image_1019_box4.png  <->  Trachinus radiatus_image_1257_box1.png
+    link 0.9080  Trachinus radiatus_image_1019_box4.png  <->  Trachinus radiatus_image_713_box1.png
+    link 0.9078  Trachinus radiatus_image_669_box0.png  <->  Trachinus radiatus_image_748_box0.png
+    link 0.9075  Trachinus radiatus_image_1397_box3.png  <->  Trachinus radiatus_image_550_box1.png
+    link 0.9073  Trachinus radiatus_image_406_box1.png  <->  Trachinus radiatus_image_642_box0.png
+    link 0.9066  Trachinus radiatus_image_1020_box0.png  <->  Trachinus radiatus_image_748_box0.png
+    link 0.9051  Trachinus radiatus_image_395_box4.png  <->  Trachinus radiatus_image_713_box1.png
+    link 0.9046  Trachinus radiatus_image_1397_box3.png  <->  Trachinus radiatus_image_406_box1.png
+    link 0.9034  Trachinus radiatus_image_1397_box3.png  <->  Trachinus radiatus_image_571_box6.png
+
+cluster 32: Xyrichtys novacula, 7 images, strongest link 0.9259
+    Xyrichtys novacula_image_1329_box5.png  (image_box, photo_key image_1329)
+    Xyrichtys novacula_image_1339_box8.png  (image_box, photo_key image_1339)
+    Xyrichtys novacula_image_1380_box5.png  (image_box, photo_key image_1380)
+    Xyrichtys novacula_image_461_box4.png  (image_box, photo_key image_461)
+    Xyrichtys novacula_image_462_box6.png  (image_box, photo_key image_462)
+    Xyrichtys novacula_image_465_box3.png  (image_box, photo_key image_465)
+    Xyrichtys novacula_image_570_box11.png  (image_box, photo_key image_570)
+    link 0.9259  Xyrichtys novacula_image_1339_box8.png  <->  Xyrichtys novacula_image_465_box3.png
+    link 0.9217  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_462_box6.png
+    link 0.9196  Xyrichtys novacula_image_465_box3.png  <->  Xyrichtys novacula_image_570_box11.png
+    link 0.9188  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_465_box3.png
+    link 0.9121  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_570_box11.png
+    link 0.9106  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_1380_box5.png
+    link 0.9082  Xyrichtys novacula_image_1339_box8.png  <->  Xyrichtys novacula_image_570_box11.png
+    link 0.9078  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_461_box4.png
+    link 0.9049  Xyrichtys novacula_image_1329_box5.png  <->  Xyrichtys novacula_image_1339_box8.png
+    link 0.9013  Xyrichtys novacula_image_462_box6.png  <->  Xyrichtys novacula_image_570_box11.png
+
+cluster 33: Symphodus doderleini, 4 images, strongest link 0.9241
+    lagegerge_box0.png  (other_box, photo_key Symphodus doderleini|lagegerge)
+    larggfege_box0.png  (other_box, photo_key Symphodus doderleini|larggfege)
+    origewginal_box0.png  (other_box, photo_key Symphodus doderleini|origewginal)
+    sd2_jpg.rf.1c4abcedf9f49457e0aea31f78d0646d.jpg  (roboflow_like, photo_key Symphodus doderleini|sd2_jpg)
+    link 0.9241  larggfege_box0.png  <->  origewginal_box0.png
+    link 0.9161  lagegerge_box0.png  <->  larggfege_box0.png
+    link 0.9054  lagegerge_box0.png  <->  origewginal_box0.png
+    link 0.9020  larggfege_box0.png  <->  sd2_jpg.rf.1c4abcedf9f49457e0aea31f78d0646d.jpg
+    link 0.9013  lagegerge_box0.png  <->  sd2_jpg.rf.1c4abcedf9f49457e0aea31f78d0646d.jpg
+
+cluster 34: Mullus surmuletus, 5 images, strongest link 0.9239
+    Mullus surmuletus_image_26_box0.png  (image_box, photo_key image_26)
+    origfghasztehinal_box0.png  (other_box, photo_key Mullus surmuletus|origfghasztehinal)
+    origya34YAinal_box0.png  (other_box, photo_key Mullus surmuletus|origya34YAinal)
+    origya34YAinal_box2.png  (other_box, photo_key Mullus surmuletus|origya34YAinal)
+    origya34YAinal_box3.png  (other_box, photo_key Mullus surmuletus|origya34YAinal)
+    link 0.9239  Mullus surmuletus_image_26_box0.png  <->  origya34YAinal_box2.png
+    link 0.9214  Mullus surmuletus_image_26_box0.png  <->  origya34YAinal_box0.png
+    link 0.9078  origfghasztehinal_box0.png  <->  origya34YAinal_box2.png
+    link 0.9053  Mullus surmuletus_image_26_box0.png  <->  origya34YAinal_box3.png
+
+cluster 35: Synodus saurus, 3 images, strongest link 0.9209
+    Synodus saurus_image_1276_box6.png  (image_box, photo_key image_1276)
+    Synodus saurus_image_327_box1.png  (image_box, photo_key image_327)
+    Synodus saurus_image_839_box1.png  (image_box, photo_key image_839)
+    link 0.9209  Synodus saurus_image_1276_box6.png  <->  Synodus saurus_image_327_box1.png
+    link 0.9104  Synodus saurus_image_327_box1.png  <->  Synodus saurus_image_839_box1.png
+
+cluster 36: Coryphaena hippurus, 13 images, strongest link 0.9201
+    Coryphaena hippurus_image_1065_box5.png  (image_box, photo_key image_1065)
+    Coryphaena hippurus_image_1065_box6.png  (image_box, photo_key image_1065)
+    Coryphaena hippurus_image_1143_box2.png  (image_box, photo_key image_1143)
+    Coryphaena hippurus_image_1384_box6.png  (image_box, photo_key image_1384)
+    Coryphaena hippurus_image_487_box8.png  (image_box, photo_key image_487)
+    Coryphaena hippurus_image_506_box0.png  (image_box, photo_key image_506)
+    Coryphaena hippurus_image_506_box4.png  (image_box, photo_key image_506)
+    Coryphaena hippurus_image_506_box5.png  (image_box, photo_key image_506)
+    Coryphaena hippurus_image_506_box6.png  (image_box, photo_key image_506)
+    Coryphaena hippurus_image_506_box8.png  (image_box, photo_key image_506)
+    Coryphaena hippurus_image_509_box3.png  (image_box, photo_key image_509)
+    Coryphaena hippurus_image_517_box0.png  (image_box, photo_key image_517)
+    Coryphaena hippurus_image_864_box8.png  (image_box, photo_key image_864)
+    link 0.9201  Coryphaena hippurus_image_1065_box5.png  <->  Coryphaena hippurus_image_506_box6.png
+    link 0.9196  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_506_box6.png
+    link 0.9176  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_506_box4.png
+    link 0.9171  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_487_box8.png
+    link 0.9170  Coryphaena hippurus_image_487_box8.png  <->  Coryphaena hippurus_image_506_box6.png
+    link 0.9165  Coryphaena hippurus_image_506_box4.png  <->  Coryphaena hippurus_image_864_box8.png
+    link 0.9156  Coryphaena hippurus_image_487_box8.png  <->  Coryphaena hippurus_image_506_box0.png
+    link 0.9149  Coryphaena hippurus_image_487_box8.png  <->  Coryphaena hippurus_image_506_box5.png
+    link 0.9148  Coryphaena hippurus_image_487_box8.png  <->  Coryphaena hippurus_image_506_box4.png
+    link 0.9137  Coryphaena hippurus_image_506_box0.png  <->  Coryphaena hippurus_image_864_box8.png
+    link 0.9129  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_506_box5.png
+    link 0.9069  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_506_box0.png
+    link 0.9068  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_1384_box6.png
+    link 0.9064  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_506_box8.png
+    link 0.9048  Coryphaena hippurus_image_1384_box6.png  <->  Coryphaena hippurus_image_509_box3.png
+    link 0.9040  Coryphaena hippurus_image_1065_box6.png  <->  Coryphaena hippurus_image_1143_box2.png
+    link 0.9019  Coryphaena hippurus_image_1143_box2.png  <->  Coryphaena hippurus_image_517_box0.png
+
+cluster 37: Sarda sarda, 11 images, strongest link 0.9192
+    329694912_original_segmented.jpg  (original_segmented, photo_key Sarda sarda|329694912_original_segmented.jpg)
+    362648217_original_segmented.jpg  (original_segmented, photo_key Sarda sarda|362648217_original_segmented.jpg)
+    428326719_original_segmented.jpg  (original_segmented, photo_key Sarda sarda|428326719_original_segmented.jpg)
+    Sarda sarda_image_1010_box0.png  (image_box, photo_key image_1010)
+    aFQWFRQ_box0.png  (other_box, photo_key Sarda sarda|aFQWFRQ)
+    fwafapg_box0.png  (other_box, photo_key Sarda sarda|fwafapg)
+    origifawfnal_box5.png  (other_box, photo_key Sarda sarda|origifawfnal)
+    origifawfnal_box6.png  (other_box, photo_key Sarda sarda|origifawfnal)
+    origwfaawfinal_box0.png  (other_box, photo_key Sarda sarda|origwfaawfinal)
+    ss1_jpeg.rf.d2e9b9e89387b7e113f5f049b6a6a75f.jpg  (roboflow_like, photo_key Sarda sarda|ss1_jpeg)
+    ss3_jpg.rf.7da4cf63c3fa8d118549ebfc658e906e.jpg  (roboflow_like, photo_key Sarda sarda|ss3_jpg)
+    link 0.9192  origwfaawfinal_box0.png  <->  ss3_jpg.rf.7da4cf63c3fa8d118549ebfc658e906e.jpg
+    link 0.9180  428326719_original_segmented.jpg  <->  ss1_jpeg.rf.d2e9b9e89387b7e113f5f049b6a6a75f.jpg
+    link 0.9157  aFQWFRQ_box0.png  <->  origifawfnal_box6.png
+    link 0.9147  aFQWFRQ_box0.png  <->  Sarda sarda_image_1010_box0.png
+    link 0.9138  428326719_original_segmented.jpg  <->  Sarda sarda_image_1010_box0.png
+    link 0.9137  428326719_original_segmented.jpg  <->  fwafapg_box0.png
+    link 0.9110  362648217_original_segmented.jpg  <->  428326719_original_segmented.jpg
+    link 0.9078  aFQWFRQ_box0.png  <->  origifawfnal_box5.png
+    link 0.9049  origwfaawfinal_box0.png  <->  Sarda sarda_image_1010_box0.png
+    link 0.9009  329694912_original_segmented.jpg  <->  428326719_original_segmented.jpg
+    link 0.9004  428326719_original_segmented.jpg  <->  origwfaawfinal_box0.png
+
+cluster 38: Sphyraena sphyraena, 3 images, strongest link 0.9162
+    Sphyraena sphyraena_image_1138_box0.png  (image_box, photo_key image_1138)
+    Sphyraena sphyraena_image_1245_box1.png  (image_box, photo_key image_1245)
+    Sphyraena sphyraena_image_893_box0.png  (image_box, photo_key image_893)
+    link 0.9162  Sphyraena sphyraena_image_1138_box0.png  <->  Sphyraena sphyraena_image_893_box0.png
+    link 0.9084  Sphyraena sphyraena_image_1245_box1.png  <->  Sphyraena sphyraena_image_893_box0.png
+
+cluster 39: Epinephelus marginatus, 5 images, strongest link 0.9116
+    468468404_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|468468404_original_segmented.jpg)
+    468813769_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|468813769_original_segmented.jpg)
+    473368154_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|473368154_original_segmented.jpg)
+    em1_jpg.rf.d986cd5320d5aaed1a176e407e7c37b2.jpg  (roboflow_like, photo_key Epinephelus marginatus|em1_jpg)
+    em3_jpg.rf.45dacffc432297b079b52542077da018.jpg  (roboflow_like, photo_key Epinephelus marginatus|em3_jpg)
+    link 0.9116  468468404_original_segmented.jpg  <->  468813769_original_segmented.jpg
+    link 0.9108  em1_jpg.rf.d986cd5320d5aaed1a176e407e7c37b2.jpg  <->  em3_jpg.rf.45dacffc432297b079b52542077da018.jpg
+    link 0.9067  468813769_original_segmented.jpg  <->  473368154_original_segmented.jpg
+    link 0.9044  468813769_original_segmented.jpg  <->  em3_jpg.rf.45dacffc432297b079b52542077da018.jpg
+
+cluster 40: Coris julis, 4 images, strongest link 0.9114
+    Coris julis_image_1127_box6.png  (image_box, photo_key image_1127)
+    Coris julis_image_148_box1.png  (image_box, photo_key image_148)
+    Coris julis_image_387_box8.png  (image_box, photo_key image_387)
+    Coris julis_image_409_box19.png  (image_box, photo_key image_409)
+    link 0.9114  Coris julis_image_1127_box6.png  <->  Coris julis_image_387_box8.png
+    link 0.9087  Coris julis_image_148_box1.png  <->  Coris julis_image_409_box19.png
+    link 0.9054  Coris julis_image_148_box1.png  <->  Coris julis_image_387_box8.png
+
+cluster 41: Sciaena umbra, 2 images, strongest link 0.9112
+    Scaena Umbra_image_1256_box1.png  (image_box, photo_key image_1256)
+    Scaena Umbra_image_1269_box0.png  (image_box, photo_key image_1269)
+    link 0.9112  Scaena Umbra_image_1256_box1.png  <->  Scaena Umbra_image_1269_box0.png
+
+cluster 42: Trachinus radiatus, 2 images, strongest link 0.9108
+    Trachinus radiatus_image_1203_box2.png  (image_box, photo_key image_1203)
+    Trachinus radiatus_image_963_box3.png  (image_box, photo_key image_963)
+    link 0.9108  Trachinus radiatus_image_1203_box2.png  <->  Trachinus radiatus_image_963_box3.png
+
+cluster 43: Spicara maena, 2 images, strongest link 0.9103
+    Spicara smaris_image_1043_box18.png  (image_box, photo_key image_1043)
+    Spicara smaris_image_571_box9.png  (image_box, photo_key image_571)
+    link 0.9103  Spicara smaris_image_1043_box18.png  <->  Spicara smaris_image_571_box9.png
+
+cluster 44: Epinephelus marginatus, 2 images, strongest link 0.9093
+    em2_jpg.rf.d9270c1b775cd9a4183602e710164b1a.jpg  (roboflow_like, photo_key Epinephelus marginatus|em2_jpg)
+    origit2nal_box3.png  (other_box, photo_key Epinephelus marginatus|origit2nal)
+    link 0.9093  em2_jpg.rf.d9270c1b775cd9a4183602e710164b1a.jpg  <->  origit2nal_box3.png
+
+cluster 45: Labrus merula, 2 images, strongest link 0.9089
+    Labrus merula_image_176_box0.png  (image_box, photo_key image_176)
+    Labrus merula_image_192_box0.png  (image_box, photo_key image_192)
+    link 0.9089  Labrus merula_image_176_box0.png  <->  Labrus merula_image_192_box0.png
+
+cluster 46: Serranus cabrilla, 3 images, strongest link 0.9076
+    Serranus cabrilla_image_1260_box3.png  (image_box, photo_key image_1260)
+    Serranus cabrilla_image_381_box2.png  (image_box, photo_key image_381)
+    Serranus scriba_image_103_box4.png  (image_box, photo_key image_103)
+    link 0.9076  Serranus cabrilla_image_381_box2.png  <->  Serranus scriba_image_103_box4.png
+    link 0.9050  Serranus cabrilla_image_1260_box3.png  <->  Serranus cabrilla_image_381_box2.png
+
+cluster 47: Scorpaena scrofa, 2 images, strongest link 0.9071
+    Scorpaena scrofa_image_663_box1.png  (image_box, photo_key image_663)
+    Scorpaena scrofa_image_674_box2.png  (image_box, photo_key image_674)
+    link 0.9071  Scorpaena scrofa_image_663_box1.png  <->  Scorpaena scrofa_image_674_box2.png
+
+cluster 48: Labrus merula, 3 images, strongest link 0.9066
+    Labrus merula_image_1082_box2.png  (image_box, photo_key image_1082)
+    Labrus viridis_image_1261_box1.png  (image_box, photo_key image_1261)
+    Labrus viridis_image_213_box0.png  (image_box, photo_key image_213)
+    link 0.9066  Labrus viridis_image_1261_box1.png  <->  Labrus viridis_image_213_box0.png
+    link 0.9036  Labrus merula_image_1082_box2.png  <->  Labrus viridis_image_1261_box1.png
+
+cluster 49: Mullus surmuletus, 2 images, strongest link 0.9065
+    ms2_jpeg.rf.aaf490f14d64e4da7b1a5e2bb73164d7.jpg  (roboflow_like, photo_key Mullus surmuletus|ms2_jpeg)
+    or34TY34Yiginal_box0.png  (other_box, photo_key Mullus surmuletus|or34TY34Yiginal)
+    link 0.9065  ms2_jpeg.rf.aaf490f14d64e4da7b1a5e2bb73164d7.jpg  <->  or34TY34Yiginal_box0.png
+
+cluster 50: Auxis rochei, 2 images, strongest link 0.9062
+    Auxis rochei_image_1104_box8.png  (image_box, photo_key image_1104)
+    Auxis rochei_image_159_box4.png  (image_box, photo_key image_159)
+    link 0.9062  Auxis rochei_image_1104_box8.png  <->  Auxis rochei_image_159_box4.png
+
+cluster 51: Diplodus sargus, 2 images, strongest link 0.9054
+    468513265_original_segmented.jpg  (original_segmented, photo_key Diplodus sargus|468513265_original_segmented.jpg)
+    hfff_box0.png  (other_box, photo_key Diplodus sargus|hfff)
+    link 0.9054  468513265_original_segmented.jpg  <->  hfff_box0.png
+
+cluster 52: Botus podas, 2 images, strongest link 0.9044
+    Botus podas_image_162_box7.png  (image_box, photo_key image_162)
+    Botus podas_image_570_box4.png  (image_box, photo_key image_570)
+    link 0.9044  Botus podas_image_162_box7.png  <->  Botus podas_image_570_box4.png
+
+cluster 53: Serranus cabrilla, 2 images, strongest link 0.9033
+    Serranus cabrilla_image_1397_box1.png  (image_box, photo_key image_1397)
+    Serranus cabrilla_image_404_box5.png  (image_box, photo_key image_404)
+    link 0.9033  Serranus cabrilla_image_1397_box1.png  <->  Serranus cabrilla_image_404_box5.png
+
+cluster 54: Loligo vulgaris, 2 images, strongest link 0.9023
+    Loligo vulgaris_image_492_box2.png  (image_box, photo_key image_492)
+    Loligo vulgaris_image_577_box2.png  (image_box, photo_key image_577)
+    link 0.9023  Loligo vulgaris_image_492_box2.png  <->  Loligo vulgaris_image_577_box2.png
+
+cluster 55: Trachinus radiatus, 2 images, strongest link 0.9021
+    Trachinus radiatus_image_414_box0.png  (image_box, photo_key image_414)
+    Trachinus radiatus_image_726_box3.png  (image_box, photo_key image_726)
+    link 0.9021  Trachinus radiatus_image_414_box0.png  <->  Trachinus radiatus_image_726_box3.png
+
+cluster 56: Sciaena umbra, 2 images, strongest link 0.9014
+    428692706_original_segmented.jpg  (original_segmented, photo_key Sciaena umbra|428692706_original_segmented.jpg)
+    su4_jpg.rf.9e50499a42cf1ef4e43393be4ee677b7.jpg  (roboflow_like, photo_key Sciaena umbra|su4_jpg)
+    link 0.9014  428692706_original_segmented.jpg  <->  su4_jpg.rf.9e50499a42cf1ef4e43393be4ee677b7.jpg
+
+cluster 57: Synodus saurus, 2 images, strongest link 0.9005
+    Synodus saurus_image_1252_box1.png  (image_box, photo_key image_1252)
+    Synodus saurus_image_1287_box1.png  (image_box, photo_key image_1287)
+    link 0.9005  Synodus saurus_image_1252_box1.png  <->  Synodus saurus_image_1287_box1.png

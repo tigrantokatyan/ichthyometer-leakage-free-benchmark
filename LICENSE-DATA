@@ -1,0 +1,16 @@
+Copyright (c) 2026 Tigran Tokatyan and Samvel Sardaryan
+
+The data and result files in this repository (the contents of data/ and results/,
+and embeddings/expected_hashes.csv) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt these files for any purpose, provided that you
+give appropriate credit, provide a link to the license, and indicate if changes
+were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+These files contain file names and metadata of images from the original
+Ichthyometer repository (https://github.com/AtalaIA-DT/Ichthyometer), but no
+images. The images themselves are not covered by this license; they remain
+subject to the license of the original repository.

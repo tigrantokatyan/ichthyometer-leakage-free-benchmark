@@ -1,0 +1,8 @@
+{
+  "method": "frozen ViT-H-14 laion2b_s32b_b79k, nearest prototype, train split only, no tuning",
+  "embeddings": "clip_vith14_padsq",
+  "splits": "splits_T090.csv",
+  "embeddings_sha256": "49b93bd13a97152c0a75d390140206b6a22071b0478d96de7cd90562bf447d9b",
+  "git_commit": "",
+  "date": "2026-11-20T20:13:17.792452"
+}

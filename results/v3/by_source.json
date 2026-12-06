@@ -1,0 +1,37 @@
+{
+  "method": "baseline.py classifier (grouped split, 38-way nearest prototype), accuracy split by image source",
+  "embeddings": [
+    "clip_vith14_padsq",
+    "bioclip_padsq",
+    "bioclip2_padsq",
+    "dinov2_vitl14_padsq"
+  ],
+  "splits": "splits_v3.csv",
+  "web_like_schemes": [
+    "original_segmented",
+    "other",
+    "other_box",
+    "roboflow_like"
+  ],
+  "mixed_species": [
+    "Boops boops",
+    "Dentex dentex",
+    "Diplodus sargus",
+    "Epinephelus marginatus",
+    "Labrus merula",
+    "Mullus surmuletus",
+    "Octopus vulgaris",
+    "Sarda sarda",
+    "Sciaena umbra",
+    "Scomber scombrus",
+    "Sepia officinalis",
+    "Sparus aurata",
+    "Spicara maena",
+    "Spondyliosoma cantharus",
+    "Symphodus doderleini",
+    "Synodus saurus",
+    "Trachinus araneus"
+  ],
+  "git_commit": "",
+  "date": "2026-11-20T20:19:26.464398"
+}

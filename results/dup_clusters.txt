@@ -1,0 +1,355 @@
+Near-duplicate clusters (dinov2_vitl14_padsq cosine >= 0.9, same species, pairs already sharing a photo_key left out). 39 clusters.
+
+cluster 1: Scomber scombrus, 6 images, strongest link 0.9990
+    438011688_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|438011688_original_segmented.jpg)
+    445247910_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|445247910_original_segmented.jpg)
+    laerhehrge_box0.png  (other_box, photo_key Scomber scombrus|laerhehrge)
+    lagregrrge_box0.png  (other_box, photo_key Scomber scombrus|lagregrrge)
+    originherhal_box0.png  (other_box, photo_key Scomber scombrus|originherhal)
+    ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg  (roboflow_like, photo_key Scomber scombrus|ssc2_jpg)
+    link 0.9990  438011688_original_segmented.jpg  <->  originherhal_box0.png
+    link 0.9241  lagregrrge_box0.png  <->  originherhal_box0.png
+    link 0.9234  438011688_original_segmented.jpg  <->  lagregrrge_box0.png
+    link 0.9080  laerhehrge_box0.png  <->  lagregrrge_box0.png
+    link 0.9018  lagregrrge_box0.png  <->  ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg
+    link 0.9011  445247910_original_segmented.jpg  <->  lagregrrge_box0.png
+
+cluster 2: Sciaena umbra, 2 images, strongest link 0.9972
+    442274863_original_segmented.jpg  (original_segmented, photo_key Sciaena umbra|442274863_original_segmented.jpg)
+    lahhhrge_box0.png  (other_box, photo_key Sciaena umbra|lahhhrge)
+    link 0.9972  442274863_original_segmented.jpg  <->  lahhhrge_box0.png
+
+cluster 3: Sparus aurata, 2 images, strongest link 0.9940
+    469722074_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|469722074_original_segmented.jpg)
+    orirghaergginal_box0.png  (other_box, photo_key Sparus aurata|orirghaergginal)
+    link 0.9940  469722074_original_segmented.jpg  <->  orirghaergginal_box0.png
+
+cluster 4: Scomber scombrus, 2 images, strongest link 0.9901
+    445245180_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|445245180_original_segmented.jpg)
+    larhywehge_box0.png  (other_box, photo_key Scomber scombrus|larhywehge)
+    link 0.9901  445245180_original_segmented.jpg  <->  larhywehge_box0.png
+
+cluster 5: Epinephelus marginatus, 2 images, strongest link 0.9898
+    470782593_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|470782593_original_segmented.jpg)
+    original_box0.png  (other_box, photo_key Epinephelus marginatus|original)
+    link 0.9898  470782593_original_segmented.jpg  <->  original_box0.png
+
+cluster 6: Sciaena umbra, 2 images, strongest link 0.9876
+    441724773_original_segmented.jpg  (original_segmented, photo_key Sciaena umbra|441724773_original_segmented.jpg)
+    origingeal_box0.png  (other_box, photo_key Sciaena umbra|origingeal)
+    link 0.9876  441724773_original_segmented.jpg  <->  origingeal_box0.png
+
+cluster 7: Sparus aurata, 2 images, strongest link 0.9871
+    472035923_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|472035923_original_segmented.jpg)
+    oriaerhginal_box0.png  (other_box, photo_key Sparus aurata|oriaerhginal)
+    link 0.9871  472035923_original_segmented.jpg  <->  oriaerhginal_box0.png
+
+cluster 8: Mullus surmuletus, 2 images, strongest link 0.9736
+    471765582_original_segmented.jpg  (original_segmented, photo_key Mullus surmuletus|471765582_original_segmented.jpg)
+    origaey5ayinal_box0.png  (other_box, photo_key Mullus surmuletus|origaey5ayinal)
+    link 0.9736  471765582_original_segmented.jpg  <->  origaey5ayinal_box0.png
+
+cluster 9: Euthynnus alletteratus, 2 images, strongest link 0.9463
+    Euthynnus alletteratus_image_510_box1.png  (image_box, photo_key image_510)
+    Euthynnus alletteratus_image_903_box1.png  (image_box, photo_key image_903)
+    link 0.9463  Euthynnus alletteratus_image_510_box1.png  <->  Euthynnus alletteratus_image_903_box1.png
+
+cluster 10: Loligo vulgaris, 12 images, strongest link 0.9453
+    Loligo vulgaris_image_1028_box7.png  (image_box, photo_key image_1028)
+    Loligo vulgaris_image_182_box2.png  (image_box, photo_key image_182)
+    Loligo vulgaris_image_352_box8.png  (image_box, photo_key image_352)
+    Loligo vulgaris_image_374_box1.png  (image_box, photo_key image_374)
+    Loligo vulgaris_image_492_box2.png  (image_box, photo_key image_492)
+    Loligo vulgaris_image_534_box4.png  (image_box, photo_key image_534)
+    Loligo vulgaris_image_577_box2.png  (image_box, photo_key image_577)
+    Loligo vulgaris_image_585_box1.png  (image_box, photo_key image_585)
+    Loligo vulgaris_image_585_box4.png  (image_box, photo_key image_585)
+    Loligo vulgaris_image_646_box0.png  (image_box, photo_key image_646)
+    Loligo vulgaris_image_650_box4.png  (image_box, photo_key image_650)
+    Loligo vulgaris_image_718_box0.png  (image_box, photo_key image_718)
+    link 0.9453  Loligo vulgaris_image_650_box4.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9443  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9438  Loligo vulgaris_image_534_box4.png  <->  Loligo vulgaris_image_650_box4.png
+    link 0.9407  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_650_box4.png
+    link 0.9387  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9375  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_352_box8.png
+    link 0.9371  Loligo vulgaris_image_585_box1.png  <->  Loligo vulgaris_image_650_box4.png
+    link 0.9348  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_585_box4.png
+    link 0.9332  Loligo vulgaris_image_585_box4.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9315  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_650_box4.png
+    link 0.9308  Loligo vulgaris_image_585_box1.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9302  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_534_box4.png
+    link 0.9298  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_534_box4.png
+    link 0.9297  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_585_box4.png
+    link 0.9263  Loligo vulgaris_image_534_box4.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9223  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_577_box2.png
+    link 0.9205  Loligo vulgaris_image_585_box4.png  <->  Loligo vulgaris_image_650_box4.png
+    link 0.9198  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_585_box1.png
+    link 0.9193  Loligo vulgaris_image_577_box2.png  <->  Loligo vulgaris_image_585_box4.png
+    link 0.9163  Loligo vulgaris_image_534_box4.png  <->  Loligo vulgaris_image_585_box1.png
+    link 0.9155  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_492_box2.png
+    link 0.9138  Loligo vulgaris_image_374_box1.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9131  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_492_box2.png
+    link 0.9123  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_585_box1.png
+    link 0.9121  Loligo vulgaris_image_492_box2.png  <->  Loligo vulgaris_image_577_box2.png
+    link 0.9116  Loligo vulgaris_image_352_box8.png  <->  Loligo vulgaris_image_374_box1.png
+    link 0.9109  Loligo vulgaris_image_1028_box7.png  <->  Loligo vulgaris_image_577_box2.png
+    link 0.9094  Loligo vulgaris_image_492_box2.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9077  Loligo vulgaris_image_534_box4.png  <->  Loligo vulgaris_image_585_box4.png
+    link 0.9066  Loligo vulgaris_image_646_box0.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9022  Loligo vulgaris_image_182_box2.png  <->  Loligo vulgaris_image_718_box0.png
+    link 0.9015  Loligo vulgaris_image_374_box1.png  <->  Loligo vulgaris_image_585_box4.png
+    link 0.9010  Loligo vulgaris_image_534_box4.png  <->  Loligo vulgaris_image_577_box2.png
+    link 0.9005  Loligo vulgaris_image_577_box2.png  <->  Loligo vulgaris_image_718_box0.png
+
+cluster 11: Diplodus sargus, 6 images, strongest link 0.9419
+    Diplodus sargus_image_1055_box11.png  (image_box, photo_key image_1055)
+    Diplodus sargus_image_1116_box4.png  (image_box, photo_key image_1116)
+    Diplodus sargus_image_1265_box11.png  (image_box, photo_key image_1265)
+    Diplodus sargus_image_14_box0.png  (image_box, photo_key image_14)
+    Diplodus sargus_image_454_box0.png  (image_box, photo_key image_454)
+    larhhhgeh_box0.png  (other_box, photo_key Diplodus sargus|larhhhgeh)
+    link 0.9419  Diplodus sargus_image_1116_box4.png  <->  Diplodus sargus_image_1265_box11.png
+    link 0.9387  Diplodus sargus_image_1265_box11.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9342  Diplodus sargus_image_1265_box11.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9338  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9260  Diplodus sargus_image_1116_box4.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9233  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_1116_box4.png
+    link 0.9228  Diplodus sargus_image_14_box0.png  <->  larhhhgeh_box0.png
+    link 0.9205  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9179  Diplodus sargus_image_1055_box11.png  <->  Diplodus sargus_image_1265_box11.png
+    link 0.9172  Diplodus sargus_image_14_box0.png  <->  Diplodus sargus_image_454_box0.png
+    link 0.9164  Diplodus sargus_image_1265_box11.png  <->  larhhhgeh_box0.png
+    link 0.9131  Diplodus sargus_image_1116_box4.png  <->  Diplodus sargus_image_14_box0.png
+    link 0.9067  Diplodus sargus_image_1116_box4.png  <->  larhhhgeh_box0.png
+    link 0.9049  Diplodus sargus_image_454_box0.png  <->  larhhhgeh_box0.png
+    link 0.9008  Diplodus sargus_image_1055_box11.png  <->  larhhhgeh_box0.png
+
+cluster 12: Auxis rochei, 2 images, strongest link 0.9372
+    Auxis rochei_image_470_box1.png  (image_box, photo_key image_470)
+    Auxis rochei_image_867_box0.png  (image_box, photo_key image_867)
+    link 0.9372  Auxis rochei_image_470_box1.png  <->  Auxis rochei_image_867_box0.png
+
+cluster 13: Scorpaena scrofa, 4 images, strongest link 0.9311
+    Scorpaena scrofa_image_1221_box1.png  (image_box, photo_key image_1221)
+    Scorpaena scrofa_image_1229_box1.png  (image_box, photo_key image_1229)
+    Scorpaena scrofa_image_577_box0.png  (image_box, photo_key image_577)
+    Scorpaena scrofa_image_837_box0.png  (image_box, photo_key image_837)
+    link 0.9311  Scorpaena scrofa_image_577_box0.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9273  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_577_box0.png
+    link 0.9203  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9157  Scorpaena scrofa_image_1221_box1.png  <->  Scorpaena scrofa_image_837_box0.png
+    link 0.9039  Scorpaena scrofa_image_1229_box1.png  <->  Scorpaena scrofa_image_577_box0.png
+
+cluster 14: Botus podas, 14 images, strongest link 0.9311
+    Botus podas_image_1133_box14.png  (image_box, photo_key image_1133)
+    Botus podas_image_1324_box2.png  (image_box, photo_key image_1324)
+    Botus podas_image_1346_box0.png  (image_box, photo_key image_1346)
+    Botus podas_image_1381_box1.png  (image_box, photo_key image_1381)
+    Botus podas_image_1420_box0.png  (image_box, photo_key image_1420)
+    Botus podas_image_1426_box0.png  (image_box, photo_key image_1426)
+    Botus podas_image_167_box0.png  (image_box, photo_key image_167)
+    Botus podas_image_448_box0.png  (image_box, photo_key image_448)
+    Botus podas_image_450_box2.png  (image_box, photo_key image_450)
+    Botus podas_image_463_box0.png  (image_box, photo_key image_463)
+    Botus podas_image_465_box6.png  (image_box, photo_key image_465)
+    Botus podas_image_486_box8.png  (image_box, photo_key image_486)
+    Botus podas_image_570_box3.png  (image_box, photo_key image_570)
+    Botus podas_image_571_box11.png  (image_box, photo_key image_571)
+    link 0.9311  Botus podas_image_167_box0.png  <->  Botus podas_image_465_box6.png
+    link 0.9236  Botus podas_image_1346_box0.png  <->  Botus podas_image_448_box0.png
+    link 0.9230  Botus podas_image_1346_box0.png  <->  Botus podas_image_465_box6.png
+    link 0.9214  Botus podas_image_1133_box14.png  <->  Botus podas_image_571_box11.png
+    link 0.9203  Botus podas_image_1420_box0.png  <->  Botus podas_image_450_box2.png
+    link 0.9199  Botus podas_image_465_box6.png  <->  Botus podas_image_571_box11.png
+    link 0.9167  Botus podas_image_1426_box0.png  <->  Botus podas_image_463_box0.png
+    link 0.9166  Botus podas_image_450_box2.png  <->  Botus podas_image_465_box6.png
+    link 0.9162  Botus podas_image_1420_box0.png  <->  Botus podas_image_486_box8.png
+    link 0.9155  Botus podas_image_465_box6.png  <->  Botus podas_image_486_box8.png
+    link 0.9153  Botus podas_image_1381_box1.png  <->  Botus podas_image_465_box6.png
+    link 0.9138  Botus podas_image_1346_box0.png  <->  Botus podas_image_450_box2.png
+    link 0.9110  Botus podas_image_448_box0.png  <->  Botus podas_image_486_box8.png
+    link 0.9108  Botus podas_image_1133_box14.png  <->  Botus podas_image_465_box6.png
+    link 0.9090  Botus podas_image_167_box0.png  <->  Botus podas_image_450_box2.png
+    link 0.9088  Botus podas_image_1381_box1.png  <->  Botus podas_image_1426_box0.png
+    link 0.9083  Botus podas_image_448_box0.png  <->  Botus podas_image_465_box6.png
+    link 0.9079  Botus podas_image_486_box8.png  <->  Botus podas_image_571_box11.png
+    link 0.9079  Botus podas_image_1346_box0.png  <->  Botus podas_image_463_box0.png
+    link 0.9070  Botus podas_image_1346_box0.png  <->  Botus podas_image_167_box0.png
+    link 0.9065  Botus podas_image_1324_box2.png  <->  Botus podas_image_571_box11.png
+    link 0.9043  Botus podas_image_1133_box14.png  <->  Botus podas_image_1324_box2.png
+    link 0.9043  Botus podas_image_1324_box2.png  <->  Botus podas_image_465_box6.png
+    link 0.9040  Botus podas_image_450_box2.png  <->  Botus podas_image_570_box3.png
+    link 0.9021  Botus podas_image_450_box2.png  <->  Botus podas_image_486_box8.png
+    link 0.9004  Botus podas_image_1346_box0.png  <->  Botus podas_image_1381_box1.png
+
+cluster 15: Sparus aurata, 6 images, strongest link 0.9294
+    Sparus aurata_image_1253_box0.png  (image_box, photo_key image_1253)
+    Sparus aurata_image_623_box0.png  (image_box, photo_key image_623)
+    originhzdtrhal_box0.png  (other_box, photo_key Sparus aurata|originhzdtrhal)
+    sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  (roboflow_like, photo_key Sparus aurata|sa2_jpeg)
+    sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  (roboflow_like, photo_key Sparus aurata|sa3_jpeg)
+    sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg  (roboflow_like, photo_key Sparus aurata|sa4_jpeg)
+    link 0.9294  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg
+    link 0.9158  sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9071  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9061  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg  <->  Sparus aurata_image_623_box0.png
+    link 0.9061  Sparus aurata_image_1253_box0.png  <->  Sparus aurata_image_623_box0.png
+    link 0.9048  originhzdtrhal_box0.png  <->  sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg
+    link 0.9030  sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg  <->  Sparus aurata_image_1253_box0.png
+
+cluster 16: Sparus aurata, 2 images, strongest link 0.9254
+    462525237_original_segmented.jpg  (original_segmented, photo_key Sparus aurata|462525237_original_segmented.jpg)
+    origsthainal_box0.png  (other_box, photo_key Sparus aurata|origsthainal)
+    link 0.9254  462525237_original_segmented.jpg  <->  origsthainal_box0.png
+
+cluster 17: Epinephelus marginatus, 2 images, strongest link 0.9251
+    468468404_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|468468404_original_segmented.jpg)
+    468813769_original_segmented.jpg  (original_segmented, photo_key Epinephelus marginatus|468813769_original_segmented.jpg)
+    link 0.9251  468468404_original_segmented.jpg  <->  468813769_original_segmented.jpg
+
+cluster 18: Pagellus erythrinus, 2 images, strongest link 0.9247
+    Pagellus erythrinus_image_715_box0.png  (image_box, photo_key image_715)
+    Pagellus erythrinus_image_823_box0.png  (image_box, photo_key image_823)
+    link 0.9247  Pagellus erythrinus_image_715_box0.png  <->  Pagellus erythrinus_image_823_box0.png
+
+cluster 19: Dentex dentex, 3 images, strongest link 0.9178
+    Dentex dentex_image_1017_box0.png  (image_box, photo_key image_1017)
+    Dentex dentex_image_1149_box0.png  (image_box, photo_key image_1149)
+    Dentex dentex_image_1221_box0.png  (image_box, photo_key image_1221)
+    link 0.9178  Dentex dentex_image_1149_box0.png  <->  Dentex dentex_image_1221_box0.png
+    link 0.9172  Dentex dentex_image_1017_box0.png  <->  Dentex dentex_image_1221_box0.png
+
+cluster 20: Sepia officinalis, 2 images, strongest link 0.9176
+    Sepia officinalis_image_653_box0.png  (image_box, photo_key image_653)
+    originaerthjethjl_box0.png  (other_box, photo_key Sepia officinalis|originaerthjethjl)
+    link 0.9176  originaerthjethjl_box0.png  <->  Sepia officinalis_image_653_box0.png
+
+cluster 21: Sarda sarda, 5 images, strongest link 0.9129
+    aFQWFRQ_box0.png  (other_box, photo_key Sarda sarda|aFQWFRQ)
+    origifawfnal_box4.png  (other_box, photo_key Sarda sarda|origifawfnal)
+    origifawfnal_box5.png  (other_box, photo_key Sarda sarda|origifawfnal)
+    origifawfnal_box6.png  (other_box, photo_key Sarda sarda|origifawfnal)
+    ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg  (roboflow_like, photo_key Sarda sarda|ss4_jpg)
+    link 0.9129  aFQWFRQ_box0.png  <->  origifawfnal_box6.png
+    link 0.9078  aFQWFRQ_box0.png  <->  ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg
+    link 0.9037  aFQWFRQ_box0.png  <->  origifawfnal_box4.png
+    link 0.9013  aFQWFRQ_box0.png  <->  origifawfnal_box5.png
+
+cluster 22: Octopus vulgaris, 5 images, strongest link 0.9125
+    475439298_original_segmented.jpg  (original_segmented, photo_key Octopus vulgaris|475439298_original_segmented.jpg)
+    lar3ge_box0.png  (other_box, photo_key Octopus vulgaris|lar3ge)
+    larhhge_box0.png  (other_box, photo_key Octopus vulgaris|larhhge)
+    oridwfdginal_box5.png  (other_box, photo_key Octopus vulgaris|oridwfdginal)
+    rhyer_box0.png  (other_box, photo_key Octopus vulgaris|rhyer)
+    link 0.9125  lar3ge_box0.png  <->  rhyer_box0.png
+    link 0.9027  475439298_original_segmented.jpg  <->  rhyer_box0.png
+    link 0.9019  lar3ge_box0.png  <->  oridwfdginal_box5.png
+    link 0.9012  larhhge_box0.png  <->  oridwfdginal_box5.png
+
+cluster 23: Pagrus pagrus, 5 images, strongest link 0.9119
+    Pagrus pagrus_image_1214_box0.png  (image_box, photo_key image_1214)
+    Pagrus pagrus_image_1220_box0.png  (image_box, photo_key image_1220)
+    Pagrus pagrus_image_202_box2.png  (image_box, photo_key image_202)
+    Pagrus pagrus_image_313_box2.png  (image_box, photo_key image_313)
+    Pagrus pagrus_image_384_box0.png  (image_box, photo_key image_384)
+    link 0.9119  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_202_box2.png
+    link 0.9095  Pagrus pagrus_image_313_box2.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9032  Pagrus pagrus_image_1220_box0.png  <->  Pagrus pagrus_image_313_box2.png
+    link 0.9021  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_384_box0.png
+    link 0.9001  Pagrus pagrus_image_1214_box0.png  <->  Pagrus pagrus_image_1220_box0.png
+
+cluster 24: Balistes capriscus, 2 images, strongest link 0.9119
+    Balistes capriscus_image_11_box0.png  (image_box, photo_key image_11)
+    Balistes capriscus_image_317_box1.png  (image_box, photo_key image_317)
+    link 0.9119  Balistes capriscus_image_11_box0.png  <->  Balistes capriscus_image_317_box1.png
+
+cluster 25: Euthynnus alletteratus, 5 images, strongest link 0.9115
+    Euthynnus alletteratus_image_1118_box0.png  (image_box, photo_key image_1118)
+    Euthynnus alletteratus_image_506_box1.png  (image_box, photo_key image_506)
+    Euthynnus alletteratus_image_873_box0.png  (image_box, photo_key image_873)
+    Euthynnus alletteratus_image_895_box2.png  (image_box, photo_key image_895)
+    Euthynnus alletteratus_image_907_box2.png  (image_box, photo_key image_907)
+    link 0.9115  Euthynnus alletteratus_image_895_box2.png  <->  Euthynnus alletteratus_image_907_box2.png
+    link 0.9099  Euthynnus alletteratus_image_506_box1.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9017  Euthynnus alletteratus_image_1118_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+    link 0.9001  Euthynnus alletteratus_image_873_box0.png  <->  Euthynnus alletteratus_image_895_box2.png
+
+cluster 26: Scorpaena scrofa, 5 images, strongest link 0.9109
+    Scorpaena scrofa_image_1176_box0.png  (image_box, photo_key image_1176)
+    Scorpaena scrofa_image_1181_box0.png  (image_box, photo_key image_1181)
+    Scorpaena scrofa_image_202_box0.png  (image_box, photo_key image_202)
+    Scorpaena scrofa_image_213_box2.png  (image_box, photo_key image_213)
+    Scorpaena scrofa_image_572_box1.png  (image_box, photo_key image_572)
+    link 0.9109  Scorpaena scrofa_image_213_box2.png  <->  Scorpaena scrofa_image_572_box1.png
+    link 0.9099  Scorpaena scrofa_image_1181_box0.png  <->  Scorpaena scrofa_image_202_box0.png
+    link 0.9090  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_202_box0.png
+    link 0.9060  Scorpaena scrofa_image_1176_box0.png  <->  Scorpaena scrofa_image_213_box2.png
+    link 0.9011  Scorpaena scrofa_image_202_box0.png  <->  Scorpaena scrofa_image_213_box2.png
+
+cluster 27: Diplodus annularis, 2 images, strongest link 0.9105
+    Diplodus annularis_image_1051_box6.png  (image_box, photo_key image_1051)
+    Diplodus annularis_image_1399_box28.png  (image_box, photo_key image_1399)
+    link 0.9105  Diplodus annularis_image_1051_box6.png  <->  Diplodus annularis_image_1399_box28.png
+
+cluster 28: Seriola dumerili, 2 images, strongest link 0.9099
+    Seriola dumerili_image_1120_box0.png  (image_box, photo_key image_1120)
+    Seriola dumerili_image_534_box0.png  (image_box, photo_key image_534)
+    link 0.9099  Seriola dumerili_image_1120_box0.png  <->  Seriola dumerili_image_534_box0.png
+
+cluster 29: Scomber scombrus, 2 images, strongest link 0.9092
+    468720385_original_segmented.jpg  (original_segmented, photo_key Scomber scombrus|468720385_original_segmented.jpg)
+    ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg  (roboflow_like, photo_key Scomber scombrus|ssc4_jpg)
+    link 0.9092  468720385_original_segmented.jpg  <->  ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg
+
+cluster 30: Diplodus vulgaris, 2 images, strongest link 0.9088
+    Diplodus vulgaris_image_1057_box0.png  (image_box, photo_key image_1057)
+    Diplodus vulgaris_image_1376_box2.png  (image_box, photo_key image_1376)
+    link 0.9088  Diplodus vulgaris_image_1057_box0.png  <->  Diplodus vulgaris_image_1376_box2.png
+
+cluster 31: Spondyliosoma cantharus, 2 images, strongest link 0.9085
+    Spondyliosoma cantharus_image_1203_box1.png  (image_box, photo_key image_1203)
+    Spondyliosoma cantharus_image_764_box0.png  (image_box, photo_key image_764)
+    link 0.9085  Spondyliosoma cantharus_image_1203_box1.png  <->  Spondyliosoma cantharus_image_764_box0.png
+
+cluster 32: Diplodus annularis, 3 images, strongest link 0.9057
+    Diplodus annularis_image_1027_box8.png  (image_box, photo_key image_1027)
+    Diplodus annularis_image_1044_box6.png  (image_box, photo_key image_1044)
+    Diplodus annularis_image_1276_box8.png  (image_box, photo_key image_1276)
+    link 0.9057  Diplodus annularis_image_1027_box8.png  <->  Diplodus annularis_image_1044_box6.png
+    link 0.9024  Diplodus annularis_image_1027_box8.png  <->  Diplodus annularis_image_1276_box8.png
+
+cluster 33: Octopus vulgaris, 2 images, strongest link 0.9056
+    474982234_original_segmented.jpg  (original_segmented, photo_key Octopus vulgaris|474982234_original_segmented.jpg)
+    large_box0.png  (other_box, photo_key Octopus vulgaris|large)
+    link 0.9056  474982234_original_segmented.jpg  <->  large_box0.png
+
+cluster 34: Sparus aurata, 2 images, strongest link 0.9051
+    Sparus aurata_image_1370_box0.png  (image_box, photo_key image_1370)
+    sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  (roboflow_like, photo_key Sparus aurata|sa1_jpeg)
+    link 0.9051  sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg  <->  Sparus aurata_image_1370_box0.png
+
+cluster 35: Pagrus pagrus, 2 images, strongest link 0.9039
+    Pagrus pagrus_image_190_box1.png  (image_box, photo_key image_190)
+    Pagrus pagrus_image_660_box4.png  (image_box, photo_key image_660)
+    link 0.9039  Pagrus pagrus_image_190_box1.png  <->  Pagrus pagrus_image_660_box4.png
+
+cluster 36: Diplodus sargus, 2 images, strongest link 0.9031
+    Diplodus sargus_image_1194_box3.png  (image_box, photo_key image_1194)
+    gjhsftjhsrt_box0.png  (other_box, photo_key Diplodus sargus|gjhsftjhsrt)
+    link 0.9031  Diplodus sargus_image_1194_box3.png  <->  gjhsftjhsrt_box0.png
+
+cluster 37: Diplodus sargus, 2 images, strongest link 0.9018
+    468513265_original_segmented.jpg  (original_segmented, photo_key Diplodus sargus|468513265_original_segmented.jpg)
+    hfff_box0.png  (other_box, photo_key Diplodus sargus|hfff)
+    link 0.9018  468513265_original_segmented.jpg  <->  hfff_box0.png
+
+cluster 38: Spondyliosoma cantharus, 2 images, strongest link 0.9016
+    Spondyliosoma cantharus_image_1214_box1.png  (image_box, photo_key image_1214)
+    Spondyliosoma cantharus_image_254_box1.png  (image_box, photo_key image_254)
+    link 0.9016  Spondyliosoma cantharus_image_1214_box1.png  <->  Spondyliosoma cantharus_image_254_box1.png
+
+cluster 39: Auxis rochei, 2 images, strongest link 0.9006
+    Auxis rochei_image_1065_box2.png  (image_box, photo_key image_1065)
+    Auxis rochei_image_435_box19.png  (image_box, photo_key image_435)
+    link 0.9006  Auxis rochei_image_1065_box2.png  <->  Auxis rochei_image_435_box19.png

@@ -1,0 +1,8 @@
+{
+  "method": "frozen BioCLIP 2 ViT-L/14, nearest prototype, train split only, no tuning",
+  "embeddings": "bioclip2_padsq",
+  "splits": "splits_T090.csv",
+  "embeddings_sha256": "646eec1a1a6750ef0442a56426e2d57aa2bcb9ce4655d477ffd0e0205e7501eb",
+  "git_commit": "",
+  "date": "2026-11-20T20:13:25.743541"
+}

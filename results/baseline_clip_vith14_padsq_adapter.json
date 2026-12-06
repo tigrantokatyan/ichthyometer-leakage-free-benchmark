@@ -1,0 +1,7 @@
+{
+  "method": "frozen CLIP ViT-H-14, nearest prototype, train split only, no tuning",
+  "embeddings": "clip_vith14_padsq_adapter",
+  "embeddings_sha256": "138746e0f283cf662b1932353aa15903bce5b300779213e1c53d9c2ef2aef267",
+  "git_commit": "",
+  "date": "2026-11-05T23:32:37.223943"
+}

@@ -1,0 +1,16 @@
+# images from the original repository (not redistributed)
+dataset/
+upstream/
+
+# embeddings are regenerated, only the expected hashes are tracked
+embeddings/*.npy
+embeddings/*.json
+embeddings_out.zip
+
+# pair images written by scripts/neardup.py (crops of the original images)
+results/neardup_pairs/*.png
+
+# Python
+.venv/
+__pycache__/
+*.pyc

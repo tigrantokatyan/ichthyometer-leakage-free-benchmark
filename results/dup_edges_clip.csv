@@ -1,0 +1,1412 @@
+cos,species,file_a,file_b,scheme_a,scheme_b,same_photo_key
+0.9969183,Sciaena umbra,442274863_original_segmented.jpg,lahhhrge_box0.png,original_segmented,other_box,False
+0.9968678,Scomber scombrus,438011688_original_segmented.jpg,originherhal_box0.png,original_segmented,other_box,False
+0.99192166,Sparus aurata,472035923_original_segmented.jpg,oriaerhginal_box0.png,original_segmented,other_box,False
+0.99057305,Scomber scombrus,445245180_original_segmented.jpg,larhywehge_box0.png,original_segmented,other_box,False
+0.9779469,Spicara maena,originhghal_box1.png,originhghal_box10.png,other_box,other_box,True
+0.9732453,Sciaena umbra,441724773_original_segmented.jpg,origingeal_box0.png,original_segmented,other_box,False
+0.96980524,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_437_box1.png,image_box,image_box,True
+0.9696541,Pagellus erythrinus,Pagellus erythrinus_image_802_box3.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9643421,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.96430993,Trachurus trachurus,Trachurus trachurus_image_729_box12.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,True
+0.9626043,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_435_box4.png,image_box,image_box,True
+0.95994073,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.9591052,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.95892036,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1149_box0.png,image_box,image_box,False
+0.9586339,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_437_box3.png,image_box,image_box,True
+0.95844305,Pagellus erythrinus,Pagellus erythrinus_image_715_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9581242,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_1220_box0.png,image_box,image_box,False
+0.9564404,Diplodus annularis,Diplodus annularis_image_1289_box0.png,Diplodus annularis_image_1289_box1.png,image_box,image_box,True
+0.95575804,Sarda sarda,origifawfnal_box2.png,origifawfnal_box6.png,other_box,other_box,True
+0.9557414,Auxis rochei,Auxis rochei_image_892_box1.png,Auxis rochei_image_892_box9.png,image_box,image_box,True
+0.9554621,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9552705,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.95488733,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,roboflow_like,roboflow_like,False
+0.9541693,Oblada melanura,Oblada melanura_image_437_box1.png,Oblada melanura_image_437_box3.png,image_box,image_box,True
+0.9541243,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.95399714,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.9538171,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1119_box1.png,image_box,image_box,False
+0.9537072,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_1100_box2.png,image_box,image_box,False
+0.95350873,Epinephelus marginatus,470782593_original_segmented.jpg,original_box0.png,original_segmented,other_box,False
+0.9531094,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_479_box0.png,image_box,image_box,False
+0.95246714,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1149_box0.png,image_box,image_box,False
+0.9523504,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_352_box4.png,image_box,image_box,True
+0.9518141,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.95151263,Auxis rochei,Auxis rochei_image_892_box1.png,Auxis rochei_image_892_box11.png,image_box,image_box,True
+0.95147306,Pagellus erythrinus,Pagellus erythrinus_image_715_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9511738,Boops boops,472528246_original_segmented.jpg,Boops boops_image_33_box0.png,original_segmented,image_box,False
+0.9511442,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.95109594,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.9510647,Balistes capriscus,Balistes capriscus_image_344_box3.png,Balistes capriscus_image_344_box8.png,image_box,image_box,True
+0.9508095,Auxis rochei,Auxis rochei_image_892_box11.png,Auxis rochei_image_892_box9.png,image_box,image_box,True
+0.95079446,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.9507878,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,roboflow_like,roboflow_like,False
+0.95068264,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,True
+0.95056736,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_437_box4.png,image_box,image_box,True
+0.95038056,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.94998926,Balistes capriscus,Balistes capriscus_image_411_box3.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.94985867,Sparus aurata,469722074_original_segmented.jpg,orirghaergginal_box0.png,original_segmented,other_box,False
+0.949491,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.9494738,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_1327_box1.png,image_box,image_box,False
+0.9493748,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.94937074,Euthynnus alletteratus,Euthynnus alletteratus_image_873_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9492967,Oblada melanura,Oblada melanura_image_437_box3.png,Oblada melanura_image_437_box4.png,image_box,image_box,True
+0.9481026,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.9480697,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_339_box2.png,image_box,image_box,False
+0.9479622,Seriola dumerili,Seriola dumerili_image_496_box2.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.94786096,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,True
+0.94775116,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.94773877,Sarda sarda,origifawfnal_box4.png,origifawfnal_box6.png,other_box,other_box,True
+0.94760275,Euthynnus alletteratus,Euthynnus alletteratus_image_895_box2.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9472629,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9472376,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.94712746,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.94676626,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_437_box0.png,image_box,image_box,False
+0.9467161,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.94661516,Oblada melanura,Oblada melanura_image_437_box1.png,Oblada melanura_image_437_box4.png,image_box,image_box,True
+0.946584,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.94657725,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.94634485,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.9459401,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.9459062,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.94583887,Coryphaena hippurus,Coryphaena hippurus_image_506_box0.png,Coryphaena hippurus_image_506_box4.png,image_box,image_box,True
+0.94582295,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9457127,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9453813,Euthynnus alletteratus,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.9453435,Balistes capriscus,Balistes capriscus_image_344_box0.png,Balistes capriscus_image_344_box3.png,image_box,image_box,True
+0.9453118,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,roboflow_like,roboflow_like,False
+0.9453025,Coris julis,Coris julis_image_1035_box5.png,Coris julis_image_1039_box3.png,image_box,image_box,False
+0.94529563,Auxis rochei,Auxis rochei_image_892_box8.png,Auxis rochei_image_892_box9.png,image_box,image_box,True
+0.9452081,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_1313_box2.png,image_box,image_box,False
+0.9449505,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_437_box4.png,image_box,image_box,False
+0.94477034,Sarda sarda,origifawfnal_box2.png,origifawfnal_box4.png,other_box,other_box,True
+0.9447049,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_1157_box2.png,image_box,image_box,False
+0.94442487,Balistes capriscus,Balistes capriscus_image_11_box0.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.9443443,Trachinus draco,Trachinus draco_image_142_box15.png,Trachinus draco_image_142_box2.png,image_box,image_box,True
+0.9442101,Pagellus erythrinus,Pagellus erythrinus_image_21_box0.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False
+0.9440483,Euthynnus alletteratus,Euthynnus alletteratus_image_872_box2.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.94394445,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.94387853,Sarda sarda,origifawfnal_box4.png,origifawfnal_box5.png,other_box,other_box,True
+0.9437485,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_239_box1.png,image_box,image_box,False
+0.9434122,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.943333,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.9432351,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.94318724,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1149_box0.png,image_box,image_box,False
+0.9431845,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.94313693,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.9429181,Boops boops,463360309_original_segmented.jpg,Boops boops_image_33_box0.png,original_segmented,image_box,False
+0.9428575,Boops boops,bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg,bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg,roboflow_like,roboflow_like,False
+0.942695,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.94249415,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.94225335,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9421382,Scomber scombrus,laerhehrge_box0.png,lagregrrge_box0.png,other_box,other_box,False
+0.9421271,Boops boops,466111711_original_segmented.jpg,bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg,original_segmented,roboflow_like,False
+0.9419054,Seriola dumerili,Seriola dumerili_image_1367_box2.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.9413443,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.94133687,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1054_box0.png,image_box,image_box,False
+0.94073176,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.94048965,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.94044626,Sparus aurata,462525237_original_segmented.jpg,origsthainal_box0.png,original_segmented,other_box,False
+0.9403672,Sparus aurata,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.9402424,Trachinus draco,Trachinus draco_image_142_box15.png,Trachinus draco_image_486_box6.png,image_box,image_box,False
+0.940116,Trachurus trachurus,Trachurus trachurus_image_342_box2.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.9401027,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_660_box2.png,image_box,image_box,False
+0.93997383,Diplodus annularis,Diplodus annularis_image_1300_box17.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.93996286,Mullus surmuletus,471765582_original_segmented.jpg,origaey5ayinal_box0.png,original_segmented,other_box,False
+0.93990135,Balistes capriscus,Balistes capriscus_image_344_box0.png,Balistes capriscus_image_344_box8.png,image_box,image_box,True
+0.93981445,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1119_box1.png,image_box,image_box,False
+0.9396491,Scomber scombrus,originherhal_box0.png,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,other_box,roboflow_like,False
+0.9394666,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.939348,Scorpaena scrofa,Scorpaena scrofa_image_577_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9393326,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.9392456,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_1345_box0.png,image_box,image_box,False
+0.9392316,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1119_box1.png,image_box,image_box,False
+0.93916976,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.93914163,Oblada melanura,Oblada melanura_image_1037_box2.png,Oblada melanura_image_379_box9.png,image_box,image_box,False
+0.939106,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_903_box2.png,image_box,image_box,False
+0.93909574,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1024_box0.png,image_box,image_box,False
+0.9390348,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_1324_box5.png,image_box,image_box,False
+0.93897355,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.93887806,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.93877834,Seriola dumerili,Seriola dumerili_image_496_box2.png,Seriola dumerili_image_510_box0.png,image_box,image_box,False
+0.93864155,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.93862474,Balistes capriscus,Balistes capriscus_image_1345_box0.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.9385953,Symphodus doderleini,Symphodus doderleini_image_199_box10.png,Symphodus doderleini_image_199_box3.png,image_box,image_box,True
+0.9384654,Diplodus vulgaris,Diplodus vulgaris_image_212_box1.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.9384211,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.93840396,Balistes capriscus,Balistes capriscus_image_1026_box0.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.9383656,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.93810415,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9380871,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9379993,Trachurus trachurus,Trachurus trachurus_image_352_box3.png,Trachurus trachurus_image_352_box4.png,image_box,image_box,True
+0.9378733,Dentex dentex,Dentex dentex_image_1159_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.937872,Sparus aurata,Sparus aurata_image_1253_box0.png,Sparus aurata_image_623_box0.png,image_box,image_box,False
+0.93785083,Sarda sarda,origifawfnal_box5.png,origifawfnal_box6.png,other_box,other_box,True
+0.9378109,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9377037,Pagrus pagrus,Pagrus pagrus_image_660_box4.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9376143,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9375855,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_459_box0.png,image_box,image_box,False
+0.9375208,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.93747693,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.9374156,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9373617,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_1253_box0.png,roboflow_like,image_box,False
+0.93726975,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.9371731,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.93698114,Coris julis,Coris julis_image_1043_box4.png,Coris julis_image_1044_box24.png,image_box,image_box,False
+0.9367986,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.93677866,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9366812,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.936586,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.9364767,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_660_box2.png,image_box,image_box,False
+0.9362612,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.9362024,Balistes capriscus,Balistes capriscus_image_1026_box0.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.93616796,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.93616545,Balistes capriscus,Balistes capriscus_image_794_box0.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9360997,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.93606216,Euthynnus alletteratus,Euthynnus alletteratus_image_530_box5.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.93603534,Boops boops,463360309_original_segmented.jpg,472528246_original_segmented.jpg,original_segmented,original_segmented,False
+0.93599886,Boops boops,462715807_original_segmented.jpg,Boops boops_image_33_box0.png,original_segmented,image_box,False
+0.9359306,Seriola dumerili,Seriola dumerili_image_496_box2.png,Seriola dumerili_image_507_box0.png,image_box,image_box,False
+0.9359304,Sphyraena sphyraena,Sphyraena sphyraena_image_159_box0.png,Sphyraena sphyraena_image_304_box3.png,image_box,image_box,False
+0.9357897,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.9356256,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.9355031,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_1265_box11.png,image_box,image_box,False
+0.93526304,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.9352533,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9352325,Sarda sarda,origiq3tq3rnal_box0.png,ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg,other_box,roboflow_like,False
+0.9351555,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.93482494,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.9347386,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.93469393,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9344605,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9343154,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9342495,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.93421453,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.9341764,Trachurus trachurus,Trachurus trachurus_image_352_box4.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,False
+0.9341166,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_1115_box6.png,image_box,image_box,True
+0.93406075,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.93393815,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.9339311,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.93392754,Scomber scombrus,468279605_original_segmented.jpg,originherhal_box0.png,original_segmented,other_box,False
+0.93384784,Diplodus sargus,Diplodus sargus_image_1116_box4.png,larhhhgeh_box0.png,image_box,other_box,False
+0.93376476,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.93360674,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.933596,Pagellus erythrinus,Pagellus erythrinus_image_21_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9335806,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.9335115,Scomber scombrus,438011688_original_segmented.jpg,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,original_segmented,roboflow_like,False
+0.9334769,Oblada melanura,Oblada melanura_image_22_box0.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.93345124,Sphyraena sphyraena,Sphyraena sphyraena_image_1025_box2.png,Sphyraena sphyraena_image_1144_box0.png,image_box,image_box,False
+0.93339276,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,Sparus aurata_image_454_box1.png,roboflow_like,image_box,False
+0.93337387,Auxis rochei,Auxis rochei_image_1403_box1.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.93331707,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_1313_box2.png,image_box,image_box,False
+0.9332812,Auxis rochei,Auxis rochei_image_506_box10.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.9332534,Diplodus sargus,469665809_original_segmented.jpg,469666008_original_segmented.jpg,original_segmented,original_segmented,False
+0.93324924,Boops boops,466111711_original_segmented.jpg,bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg,original_segmented,roboflow_like,False
+0.93321997,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_1313_box2.png,image_box,image_box,False
+0.93316716,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9331484,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_435_box19.png,image_box,image_box,False
+0.9330518,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_166_box1.png,image_box,image_box,False
+0.93303585,Balistes capriscus,Balistes capriscus_image_411_box3.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.93296486,Trachinus draco,Trachinus draco_image_1390_box8.png,Trachinus draco_image_486_box6.png,image_box,image_box,False
+0.93295443,Pagellus erythrinus,Pagellus erythrinus_image_571_box10.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9329346,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9329238,Diplodus sargus,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_1265_box11.png,image_box,image_box,False
+0.93288696,Diplodus vulgaris,Diplodus vulgaris_image_1059_box1.png,Diplodus vulgaris_image_1270_box5.png,image_box,image_box,False
+0.9327387,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_454_box1.png,roboflow_like,image_box,False
+0.93272984,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.93267286,Diplodus vulgaris,Diplodus vulgaris_image_203_box8.png,Diplodus vulgaris_image_203_box9.png,image_box,image_box,True
+0.93259,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_201_box5.png,image_box,image_box,True
+0.9325622,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.9325584,Sarda sarda,origifawfnal_box2.png,origifawfnal_box5.png,other_box,other_box,True
+0.93248653,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_1210_box1.png,image_box,image_box,False
+0.9324755,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.932323,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.93224657,Serranus scriba,Serranus scriba_image_1399_box12.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.932195,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9321573,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.93201596,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.9318977,Sphyraena sphyraena,Sphyraena sphyraena_image_1144_box0.png,Sphyraena sphyraena_image_993_box0.png,image_box,image_box,False
+0.9318577,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9318359,Pagellus erythrinus,Pagellus acarne_image_24_box0.png,Pagellus erythrinus_image_21_box0.png,image_box,image_box,False
+0.93158203,Euthynnus alletteratus,Euthynnus alletteratus_image_873_box0.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.93157744,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.93155146,Sparus aurata,472035923_original_segmented.jpg,Sparus aurata_image_1162_box1.png,original_segmented,image_box,False
+0.9313959,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.93133295,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.93132603,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.9312755,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1024_box0.png,image_box,image_box,False
+0.93126243,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_632_box0.png,image_box,image_box,False
+0.9312532,Auxis rochei,Auxis rochei_image_892_box11.png,Auxis rochei_image_892_box8.png,image_box,image_box,True
+0.93121,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.93119466,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_1376_box2.png,image_box,image_box,False
+0.9311477,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_166_box1.png,image_box,image_box,False
+0.9310971,Pagellus erythrinus,Pagellus erythrinus_image_420_box6.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.93107295,Trachurus trachurus,Trachurus trachurus_image_352_box4.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.9310049,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_344_box3.png,image_box,image_box,False
+0.93099123,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9309392,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9308928,Auxis rochei,Auxis rochei_image_867_box0.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.9307713,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.93072844,Diplodus annularis,Diplodus annularis_image_1067_box2.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.9306674,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_212_box1.png,image_box,image_box,False
+0.9306581,Scomber scombrus,468720385_original_segmented.jpg,ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg,original_segmented,roboflow_like,False
+0.93061143,Diplodus sargus,Diplodus sargus_image_1055_box11.png,larhhhgeh_box0.png,image_box,other_box,False
+0.9305923,Pagrus pagrus,Pagrus pagrus_image_604_box3.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9305708,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_190_box1.png,image_box,image_box,False
+0.93044937,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.9303817,Auxis rochei,Auxis rochei_image_892_box1.png,Auxis rochei_image_892_box8.png,image_box,image_box,True
+0.9303612,Trachinus draco,Trachinus draco_image_1390_box8.png,Trachinus draco_image_142_box15.png,image_box,image_box,False
+0.93029976,Trachurus trachurus,Trachurus trachurus_image_795_box5.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.93026024,Diplodus vulgaris,Diplodus vulgaris_image_206_box2.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.9302495,Sphyraena sphyraena,Sphyraena sphyraena_image_1144_box0.png,Sphyraena sphyraena_image_159_box0.png,image_box,image_box,False
+0.93023074,Sphyraena sphyraena,Sphyraena sphyraena_image_1144_box0.png,Sphyraena sphyraena_image_753_box2.png,image_box,image_box,False
+0.9302281,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9301994,Diplodus annularis,Diplodus annularis_image_1054_box0.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.9301925,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.93013513,Euthynnus alletteratus,Euthynnus alletteratus_image_530_box5.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9301234,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.9301148,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.930092,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.93004286,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_198_box0.png,image_box,image_box,False
+0.93000364,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.92999697,Pagrus pagrus,Pagrus pagrus_image_488_box3.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.9299381,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.92989206,Sarda sarda,origifawfnal_box0.png,origifawfnal_box6.png,other_box,other_box,True
+0.929777,Sparus aurata,originhzdtrhal_box0.png,Sparus aurata_image_623_box0.png,other_box,image_box,False
+0.9296831,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.92966557,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.9296581,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.9296425,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9296249,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_1227_box1.png,image_box,image_box,False
+0.9296208,Diplodus vulgaris,Diplodus vulgaris_image_314_box3.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.92956316,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.9295615,Synodus saurus,Synodus saurus_image_1287_box1.png,Synodus saurus_image_1287_box42.png,image_box,image_box,True
+0.92954534,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.92952496,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_344_box3.png,image_box,image_box,False
+0.9294644,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.92936033,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.92934084,Seriola dumerili,Seriola dumerili_image_510_box0.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.92927766,Scomber scombrus,438011688_original_segmented.jpg,468279605_original_segmented.jpg,original_segmented,original_segmented,False
+0.9292718,Diplodus vulgaris,Diplodus vulgaris_image_239_box1.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.9291127,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9290223,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.9290069,Diplodus annularis,Diplodus annularis_image_108_box36.png,Diplodus annularis_image_206_box6.png,image_box,image_box,False
+0.9289329,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_1381_box1.png,image_box,image_box,False
+0.9289217,Boops boops,Boops boops_image_860_box0.png,Boops boops_image_860_box3.png,image_box,image_box,True
+0.9288662,Spicara maena,larhhhge_box0.png,Spicara smaris_image_6_box0.png,other_box,image_box,False
+0.92885,Sarda sarda,origiq3tq3rnal_box0.png,ss2_jpg.rf.540a473b3f1946ee9e75f7b34179254a.jpg,other_box,roboflow_like,False
+0.92864156,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.92856586,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_197_box1.png,image_box,image_box,False
+0.9285623,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_1327_box1.png,image_box,image_box,False
+0.92856073,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_198_box0.png,image_box,image_box,False
+0.92848897,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.92848516,Euthynnus alletteratus,Euthynnus alletteratus_image_1367_box11.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.9284439,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.9283137,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1114_box0.png,image_box,image_box,False
+0.9282706,Scomber scombrus,472924112_original_segmented.jpg,Scomber scombrus_image_992_box0.png,original_segmented,image_box,False
+0.9281713,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1214_box1.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.9281186,Diplodus vulgaris,Diplodus vulgaris_image_1057_box0.png,Diplodus vulgaris_image_1376_box2.png,image_box,image_box,False
+0.9280338,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_506_box1.png,image_box,image_box,False
+0.92800653,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_1382_box0.png,image_box,image_box,False
+0.9279717,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.92792845,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_470_box1.png,image_box,image_box,False
+0.9278941,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_1376_box2.png,image_box,image_box,False
+0.9278821,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_344_box3.png,image_box,image_box,False
+0.9278298,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.9277762,Sphyraena sphyraena,Sphyraena sphyraena_image_1025_box2.png,Sphyraena sphyraena_image_753_box2.png,image_box,image_box,False
+0.92777234,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9277668,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1114_box0.png,image_box,image_box,False
+0.9277069,Sciaena umbra,laretfgewgge_box0.png,Scaena Umbra_image_627_box0.png,other_box,image_box,False
+0.9277034,Euthynnus alletteratus,Euthynnus alletteratus_image_872_box2.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9276719,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_198_box0.png,image_box,image_box,False
+0.9276675,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1017_box0.png,image_box,image_box,False
+0.92764497,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.92762923,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9275962,Pagrus pagrus,Pagrus pagrus_image_371_box1.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9275746,Trachinus radiatus,Trachinus radiatus_image_1020_box0.png,Trachinus radiatus_image_406_box1.png,image_box,image_box,False
+0.9275726,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_1306_box37.png,image_box,image_box,False
+0.92755795,Pagellus erythrinus,Pagellus erythrinus_image_21_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.92754906,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_976_box2.png,image_box,image_box,False
+0.92751884,Trachurus trachurus,Trachurus trachurus_image_352_box3.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.92747897,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_670_box0.png,image_box,image_box,False
+0.9274759,Euthynnus alletteratus,Euthynnus alletteratus_image_530_box5.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9274698,Seriola dumerili,Seriola dumerili_image_507_box0.png,Seriola dumerili_image_510_box0.png,image_box,image_box,False
+0.9274404,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.9272872,Oblada melanura,Oblada melanura_image_437_box1.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.9272121,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.92718047,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9271719,Sparus aurata,origrgrgrinal_box0.png,Sparus aurata_image_623_box0.png,other_box,image_box,False
+0.9271579,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.9270601,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.9270046,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_1119_box1.png,image_box,image_box,False
+0.9268867,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.92687577,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1252_box3.png,Spondyliosoma cantharus_image_177_box17.png,image_box,image_box,False
+0.9268359,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.9268312,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_1360_box1.png,image_box,image_box,False
+0.9268211,Sparus aurata,origrgrgrinal_box0.png,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,other_box,roboflow_like,False
+0.92680466,Trachinus radiatus,Trachinus radiatus_image_406_box1.png,Trachinus radiatus_image_748_box0.png,image_box,image_box,False
+0.9268007,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_774_box0.png,image_box,image_box,False
+0.92677355,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_507_box0.png,image_box,image_box,False
+0.92676175,Euthynnus alletteratus,Euthynnus alletteratus_image_628_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9267184,Scorpaena scrofa,Scorpaena scrofa_image_577_box0.png,Scorpaena scrofa_image_632_box0.png,image_box,image_box,False
+0.92664003,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9265586,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.926516,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.92651117,Pagrus pagrus,Pagrus pagrus_image_604_box3.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9264735,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_479_box0.png,image_box,image_box,False
+0.9264457,Auxis rochei,Auxis rochei_image_506_box10.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.92640185,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.9263271,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_892_box8.png,image_box,image_box,False
+0.92631155,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.9262955,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.9262923,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_1270_box5.png,image_box,image_box,True
+0.92625076,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9262306,Pagrus pagrus,Pagrus pagrus_image_660_box4.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9262022,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.9261197,Diplodus sargus,Diplodus sargus_image_1116_box4.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.9260837,Boops boops,Boops boops_image_465_box11.png,Boops boops_image_571_box12.png,image_box,image_box,False
+0.9259619,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.92595994,Dentex dentex,Dentex dentex_image_52_box0.png,Dentex dentex_image_980_box0.png,image_box,image_box,False
+0.92593014,Xyrichtys novacula,Xyrichtys novacula_image_1339_box8.png,Xyrichtys novacula_image_465_box3.png,image_box,image_box,False
+0.92592704,Scorpaena scrofa,Scorpaena scrofa_image_202_box0.png,Scorpaena scrofa_image_213_box2.png,image_box,image_box,False
+0.92592496,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.92591035,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9258764,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.92582387,Seriola dumerili,Seriola dumerili_image_534_box0.png,Seriola dumerili_image_556_box1.png,image_box,image_box,False
+0.92581606,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_1210_box1.png,image_box,image_box,False
+0.92578876,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.92564225,Diplodus sargus,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.9256097,Oblada melanura,Oblada melanura_image_463_box7.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.9255192,Spicara maena,lrdrarge_box0.png,orignfgginal_box0.png,other_box,other_box,False
+0.92550987,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_479_box0.png,image_box,image_box,False
+0.9254504,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_14_box0.png,image_box,image_box,False
+0.9254133,Scomber scombrus,laerhehrge_box0.png,originherhal_box0.png,other_box,other_box,False
+0.92534935,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_1229_box1.png,image_box,image_box,False
+0.9252919,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.92527837,Seriola dumerili,Seriola dumerili_image_502_box3.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.92526466,Boops boops,466991839_original_segmented.jpg,472528246_original_segmented.jpg,original_segmented,original_segmented,False
+0.9252518,Pagellus erythrinus,Pagellus erythrinus_image_1360_box1.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.92522043,Balistes capriscus,Balistes capriscus_image_406_box2.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.92521363,Balistes capriscus,Balistes capriscus_image_1026_box0.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9251995,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.92506826,Sparus aurata,origrgrgrinal_box0.png,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,other_box,roboflow_like,False
+0.9250578,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_496_box2.png,image_box,image_box,False
+0.9250483,Sphyraena sphyraena,Sphyraena sphyraena_image_788_box0.png,Sphyraena sphyraena_image_788_box1.png,image_box,image_box,True
+0.92492855,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.9248854,Boops boops,Boops boops_image_465_box11.png,Boops boops_image_465_box12.png,image_box,image_box,True
+0.9248221,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1152_box0.png,image_box,image_box,False
+0.92478746,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.92474544,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.92471933,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_1026_box0.png,image_box,image_box,False
+0.92468655,Euthynnus alletteratus,Euthynnus alletteratus_image_628_box0.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.9246644,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9246334,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9246118,Auxis rochei,Auxis rochei_image_867_box0.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.92456985,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1052_box14.png,image_box,image_box,False
+0.9245424,Sphyraena sphyraena,Sphyraena sphyraena_image_1144_box0.png,Sphyraena sphyraena_image_304_box3.png,image_box,image_box,False
+0.9245151,Serranus cabrilla,Serranus cabrilla_image_1021_box11.png,Serranus cabrilla_image_1021_box2.png,image_box,image_box,True
+0.9244876,Trachurus trachurus,Trachurus trachurus_image_352_box3.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,False
+0.9244453,Seriola dumerili,Seriola dumerili_image_534_box0.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.92440236,Sciaena umbra,Scaena Umbra_image_1364_box0.png,Scaena Umbra_image_1364_box1.png,image_box,image_box,True
+0.9244021,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.92433107,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_470_box1.png,image_box,image_box,False
+0.9243292,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_1253_box0.png,roboflow_like,image_box,False
+0.924329,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9242953,Trachurus trachurus,Trachurus trachurus_image_769_box0.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.92421854,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.92415,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_190_box1.png,image_box,image_box,False
+0.9241359,Symphodus doderleini,larggfege_box0.png,origewginal_box0.png,other_box,other_box,False
+0.9241036,Trachinus radiatus,Trachinus radiatus_image_1019_box4.png,Trachinus radiatus_image_571_box6.png,image_box,image_box,False
+0.92404234,Sciaena umbra,Scaena Umbra_image_1134_box0.png,Scaena Umbra_image_627_box0.png,image_box,image_box,False
+0.9239743,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,Sparus aurata_image_1370_box0.png,roboflow_like,image_box,False
+0.923922,Mullus surmuletus,Mullus surmuletus_image_26_box0.png,origya34YAinal_box2.png,image_box,other_box,False
+0.92390895,Sparus aurata,oriaerhginal_box0.png,Sparus aurata_image_1162_box1.png,other_box,image_box,False
+0.92385316,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.92382395,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1314_box0.png,image_box,image_box,False
+0.92376125,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9237591,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_506_box1.png,image_box,image_box,False
+0.9237541,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.92374176,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_1367_box2.png,image_box,image_box,False
+0.9237397,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.92373013,Diplodus sargus,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.92371804,Dentex dentex,Dentex dentex_image_1200_box0.png,Dentex dentex_image_1250_box0.png,image_box,image_box,False
+0.92368346,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_190_box1.png,image_box,image_box,False
+0.9236436,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_1210_box1.png,image_box,image_box,False
+0.9236317,Sciaena umbra,Scaena Umbra_image_1364_box1.png,Scaena Umbra_image_627_box0.png,image_box,image_box,False
+0.9235779,Pagrus pagrus,Pagrus pagrus_image_703_box4.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.92356914,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.9235687,Spondyliosoma cantharus,Spondyliosoma cantharus_image_660_box2.png,Spondyliosoma cantharus_image_976_box2.png,image_box,image_box,False
+0.9235437,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_1324_box5.png,image_box,image_box,False
+0.92352813,Auxis rochei,Auxis rochei_image_1104_box6.png,Auxis rochei_image_1104_box9.png,image_box,image_box,True
+0.9235072,Diplodus vulgaris,Diplodus vulgaris_image_314_box3.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.9234295,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box5.png,Spondyliosoma cantharus_image_660_box2.png,image_box,image_box,False
+0.9233236,Pagrus pagrus,Pagrus pagrus_image_488_box3.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.92331195,Seriola dumerili,Seriola dumerili_image_510_box0.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9231495,Sparus aurata,origihaerhanal_box3.png,origsthainal_box0.png,other_box,other_box,False
+0.923137,Dentex dentex,Dentex dentex_image_961_box0.png,Dentex dentex_image_980_box0.png,image_box,image_box,False
+0.9231266,Euthynnus alletteratus,Euthynnus alletteratus_image_628_box0.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.9230515,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,Sparus aurata_image_1253_box0.png,roboflow_like,image_box,False
+0.9229722,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.9229554,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.9229461,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.92292213,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.92291033,Coryphaena hippurus,Coryphaena hippurus_image_506_box5.png,Coryphaena hippurus_image_506_box8.png,image_box,image_box,True
+0.92288,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.92286325,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box5.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.9228382,Mullus surmuletus,origya34YAinal_box0.png,origya34YAinal_box3.png,other_box,other_box,True
+0.9228156,Pagrus pagrus,Pagrus pagrus_image_660_box4.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9227636,Oblada melanura,Oblada melanura_image_437_box4.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.922727,Seriola dumerili,Seriola dumerili_image_503_box20.png,Seriola dumerili_image_880_box1.png,image_box,image_box,False
+0.92272186,Trachurus trachurus,Trachurus trachurus_image_1306_box37.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.9227189,Pagellus erythrinus,Pagellus erythrinus_image_657_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9227116,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_198_box0.png,image_box,image_box,False
+0.9226708,Diplodus vulgaris,Diplodus vulgaris_image_1035_box0.png,Diplodus vulgaris_image_1059_box1.png,image_box,image_box,False
+0.92265606,Sparus aurata,462525237_original_segmented.jpg,475812212_original_segmented.jpg,original_segmented,original_segmented,False
+0.92265594,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.922612,Serranus scriba,Serranus scriba_image_115_box1.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.9226035,Spicara maena,originsegwsal_box0.png,Spicara smaris_image_6_box0.png,other_box,image_box,False
+0.92259955,Diplodus annularis,Diplodus annularis_image_1289_box0.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.9225732,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.9225521,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_892_box11.png,image_box,image_box,False
+0.9225459,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.92247105,Sparus aurata,Sparus aurata_image_1370_box0.png,Sparus aurata_image_623_box0.png,image_box,image_box,False
+0.9223875,Oblada melanura,Oblada melanura_image_379_box9.png,Oblada melanura_image_437_box0.png,image_box,image_box,False
+0.9223871,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9223857,Sarda sarda,origifawfnal_box0.png,origifawfnal_box2.png,other_box,other_box,True
+0.9223433,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_1157_box2.png,image_box,image_box,False
+0.9223203,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_1367_box11.png,image_box,image_box,False
+0.9223111,Balistes capriscus,Balistes capriscus_image_317_box1.png,Balistes capriscus_image_406_box2.png,image_box,image_box,False
+0.92229307,Diplodus sargus,Diplodus sargus_image_454_box0.png,Diplodus sargus_image_670_box0.png,image_box,image_box,False
+0.9222121,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.92220414,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.92218965,Coryphaena hippurus,Coryphaena hippurus_image_506_box7.png,Coryphaena hippurus_image_506_box8.png,image_box,image_box,True
+0.9220145,Boops boops,463360309_original_segmented.jpg,466991839_original_segmented.jpg,original_segmented,original_segmented,False
+0.92200756,Diplodus vulgaris,Diplodus vulgaris_image_314_box3.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.9219581,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.92195094,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.9219433,Euthynnus alletteratus,Euthynnus alletteratus_image_872_box2.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.92182076,Scomber scombrus,468720385_original_segmented.jpg,ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg,original_segmented,roboflow_like,False
+0.92180574,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9217526,Diplodus vulgaris,Diplodus vulgaris_image_239_box1.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.9217403,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_462_box6.png,image_box,image_box,False
+0.9217067,Coryphaena hippurus,Coryphaena hippurus_image_506_box0.png,Coryphaena hippurus_image_506_box5.png,image_box,image_box,True
+0.92169976,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_1345_box0.png,image_box,image_box,False
+0.9216967,Diplodus sargus,Diplodus sargus_image_14_box0.png,larhhhgeh_box0.png,image_box,other_box,False
+0.92164373,Scomber scombrus,lagregrrge_box0.png,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,other_box,roboflow_like,False
+0.92161465,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_506_box1.png,image_box,image_box,False
+0.92150944,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.9213934,Mullus surmuletus,Mullus surmuletus_image_26_box0.png,origya34YAinal_box0.png,image_box,other_box,False
+0.9213809,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.92137647,Euthynnus alletteratus,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.92136115,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_632_box0.png,image_box,image_box,False
+0.92129123,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.92126775,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_510_box0.png,image_box,image_box,False
+0.92125237,Oblada melanura,Oblada melanura_image_22_box0.png,Oblada melanura_image_472_box0.png,image_box,image_box,False
+0.92123806,Spondyliosoma cantharus,Spondyliosoma cantharus_image_202_box1.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.92114395,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.9210625,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.92101145,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.92093134,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.9209193,Euthynnus alletteratus,Euthynnus alletteratus_image_1150_box2.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.92091346,Pagellus erythrinus,Pagellus erythrinus_image_657_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.92089456,Dentex dentex,Dentex dentex_image_1159_box0.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.92089367,Synodus saurus,Synodus saurus_image_1276_box6.png,Synodus saurus_image_327_box1.png,image_box,image_box,False
+0.9208927,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1152_box0.png,image_box,image_box,False
+0.9207902,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9207884,Diplodus vulgaris,Diplodus vulgaris_image_544_box0.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.92069256,Balistes capriscus,Balistes capriscus_image_344_box8.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.9206358,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,False
+0.9206297,Scorpaena scrofa,Scorpaena scrofa_image_213_box2.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.92059076,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_202_box2.png,image_box,image_box,False
+0.92056394,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9205086,Seriola dumerili,Seriola dumerili_image_1367_box2.png,Seriola dumerili_image_497_box1.png,image_box,image_box,False
+0.92049897,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_1327_box1.png,image_box,image_box,False
+0.9204853,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.92037404,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_344_box0.png,image_box,image_box,False
+0.9203501,Sparus aurata,origihaerhanal_box3.png,orirghaergginal_box0.png,other_box,other_box,False
+0.9203476,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.92030096,Scorpaena scrofa,Scorpaena scrofa_image_213_box2.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.92026913,Boops boops,472528246_original_segmented.jpg,bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg,original_segmented,roboflow_like,False
+0.92018735,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_197_box1.png,image_box,image_box,False
+0.9201825,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.92013085,Coryphaena hippurus,Coryphaena hippurus_image_1065_box5.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,False
+0.92008674,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_203_box1.png,image_box,image_box,False
+0.9199913,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.9198784,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.9198712,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1289_box1.png,image_box,image_box,False
+0.9197475,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9196405,Auxis rochei,Auxis rochei_image_435_box19.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.9196074,Xyrichtys novacula,Xyrichtys novacula_image_465_box3.png,Xyrichtys novacula_image_570_box11.png,image_box,image_box,False
+0.9195697,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,False
+0.91949326,Dentex dentex,Dentex dentex_image_1250_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.91939855,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.9193702,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_470_box1.png,image_box,image_box,False
+0.9193667,Balistes capriscus,Balistes capriscus_image_774_box0.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.91934395,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_289_box2.png,image_box,image_box,False
+0.9193015,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_1116_box4.png,image_box,image_box,False
+0.9192835,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.9192017,Sparus aurata,originhzdtrhal_box0.png,origrgrgrinal_box0.png,other_box,other_box,False
+0.91916347,Sarda sarda,origwfaawfinal_box0.png,ss3_jpg.rf.7da4cf63c3fa8d118549ebfc658e906e.jpg,other_box,roboflow_like,False
+0.91913664,Scorpaena scrofa,Scorpaena scrofa_image_1181_box0.png,Scorpaena scrofa_image_1229_box1.png,image_box,image_box,False
+0.91908944,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_202_box1.png,image_box,image_box,False
+0.91904086,Sphyraena sphyraena,Sphyraena sphyraena_image_159_box0.png,Sphyraena sphyraena_image_993_box0.png,image_box,image_box,False
+0.9189248,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_1261_box0.png,image_box,image_box,False
+0.91889745,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus acarne_image_832_box3.png,image_box,image_box,False
+0.91884685,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.9188204,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_465_box3.png,image_box,image_box,False
+0.9188032,Euthynnus alletteratus,Euthynnus alletteratus_image_873_box0.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.9187484,Diplodus annularis,Diplodus annularis_image_1057_box1.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.91873884,Balistes capriscus,Balistes capriscus_image_11_box0.png,Balistes capriscus_image_1345_box0.png,image_box,image_box,False
+0.9186555,Scomber scombrus,459082273_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,False
+0.9186158,Boops boops,463360309_original_segmented.jpg,Boops boops_image_680_box0.png,original_segmented,image_box,False
+0.91860884,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_892_box11.png,image_box,image_box,False
+0.9186063,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.91859543,Diplodus vulgaris,Diplodus vulgaris_image_1376_box2.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.91856253,Oblada melanura,Oblada melanura_image_437_box3.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.918549,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.9185138,Dentex dentex,Dentex dentex_image_52_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9184747,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.9184473,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.9184115,Trachinus radiatus,Trachinus radiatus_image_571_box6.png,Trachinus radiatus_image_642_box0.png,image_box,image_box,False
+0.918403,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_352_box4.png,image_box,image_box,False
+0.91837925,Seriola dumerili,Seriola dumerili_image_503_box20.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.9183605,Coryphaena hippurus,Coryphaena hippurus_image_864_box0.png,Coryphaena hippurus_image_864_box8.png,image_box,image_box,True
+0.9183265,Balistes capriscus,Balistes capriscus_image_1345_box0.png,Balistes capriscus_image_406_box2.png,image_box,image_box,False
+0.91831267,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.9182948,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_1324_box5.png,image_box,image_box,False
+0.9182604,Diplodus annularis,Diplodus annularis_image_1054_box0.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.9182519,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,roboflow_like,roboflow_like,False
+0.9181888,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.91818875,Scomber scombrus,438011688_original_segmented.jpg,laerhehrge_box0.png,original_segmented,other_box,False
+0.91816264,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.9181579,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_534_box0.png,image_box,image_box,False
+0.9181539,Pagrus pagrus,Pagrus pagrus_image_604_box3.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9180276,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.91800475,Sarda sarda,428326719_original_segmented.jpg,ss1_jpeg.rf.d2e9b9e89387b7e113f5f049b6a6a75f.jpg,original_segmented,roboflow_like,False
+0.91799784,Trachurus trachurus,Trachurus trachurus_image_1038_box0.png,Trachurus trachurus_image_342_box2.png,image_box,image_box,False
+0.9179808,Scorpaena scrofa,Scorpaena scrofa_image_202_box0.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.91797835,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_1327_box1.png,image_box,image_box,False
+0.91792864,Seriola dumerili,Seriola dumerili_image_507_box0.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.9179262,Diplodus sargus,Diplodus sargus_image_1265_box11.png,larhhhgeh_box0.png,image_box,other_box,False
+0.9179194,Scomber scombrus,472924112_original_segmented.jpg,Scomber scombrus_image_731_box2.png,original_segmented,image_box,False
+0.91784143,Diplodus vulgaris,Diplodus vulgaris_image_669_box3.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.9177865,Sparus aurata,Sparus aurata_image_1162_box1.png,Sparus aurata_image_454_box1.png,image_box,image_box,False
+0.91778326,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_344_box3.png,image_box,image_box,False
+0.9177702,Sciaena umbra,laretfgewgge_box0.png,su2_jpg.rf.674997b093530975c68ae5791d8e445f.jpg,other_box,roboflow_like,False
+0.91775084,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.91773677,Oblada melanura,Oblada melanura_image_108_box0.png,Oblada melanura_image_108_box6.png,image_box,image_box,True
+0.91773236,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9177215,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.91765225,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_342_box2.png,image_box,image_box,False
+0.91764045,Pagellus erythrinus,Pagellus erythrinus_image_571_box10.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.91762775,Spondyliosoma cantharus,Spondyliosoma cantharus_image_660_box2.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.9176209,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9176122,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.91760266,Diplodus sargus,Diplodus sargus_image_1265_box11.png,Diplodus sargus_image_670_box0.png,image_box,image_box,False
+0.9175875,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.91757625,Botus podas,Botus podas_image_448_box0.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.91755843,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_506_box4.png,image_box,image_box,False
+0.91752183,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.9174915,Serranus scriba,Serranus scriba_image_125_box13.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.91741705,Oblada melanura,Oblada melanura_image_22_box0.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.9173743,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9173738,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_352_box4.png,image_box,image_box,False
+0.91730094,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.91722786,Pagrus pagrus,Pagrus pagrus_image_371_box1.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9172193,Trachinus draco,Trachinus draco_image_570_box9.png,Trachinus draco_image_676_box0.png,image_box,image_box,False
+0.91720855,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.91715425,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9170899,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.9170754,Pagrus pagrus,Pagrus pagrus_image_488_box3.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.917061,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_487_box8.png,image_box,image_box,False
+0.9170606,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.91702795,Sparus aurata,origsthainal_box0.png,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,other_box,roboflow_like,False
+0.9170202,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.9170178,Oblada melanura,Oblada melanura_image_1332_box0.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.91701293,Dentex dentex,Dentex dentex_image_52_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.91700566,Coryphaena hippurus,Coryphaena hippurus_image_487_box8.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,False
+0.9169846,Scomber scombrus,468279605_original_segmented.jpg,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,original_segmented,roboflow_like,False
+0.916978,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_1149_box0.png,image_box,image_box,False
+0.9169524,Spondyliosoma cantharus,Spondyliosoma cantharus_image_203_box1.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.9169465,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_289_box2.png,image_box,image_box,False
+0.91685796,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1149_box0.png,image_box,image_box,False
+0.91685414,Sarda sarda,origifawfnal_box0.png,origifawfnal_box4.png,other_box,other_box,True
+0.9168272,Auxis rochei,Auxis rochei_image_1104_box9.png,Auxis rochei_image_435_box4.png,image_box,image_box,False
+0.9167962,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.9167646,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_435_box4.png,image_box,image_box,False
+0.9167402,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1200_box0.png,image_box,image_box,False
+0.9167274,Trachurus trachurus,Trachurus trachurus_image_1306_box37.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.91662866,Scorpaena scrofa,Scorpaena scrofa_image_1229_box1.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.9166112,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_507_box0.png,image_box,image_box,False
+0.9165848,Trachurus trachurus,Trachurus trachurus_image_1067_box1.png,Trachurus trachurus_image_342_box2.png,image_box,image_box,False
+0.91658103,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1067_box2.png,image_box,image_box,False
+0.9165596,Scomber scombrus,468279605_original_segmented.jpg,Scomber scombrus_image_992_box0.png,original_segmented,image_box,False
+0.91655314,Diplodus annularis,Diplodus annularis_image_1044_box31.png,Diplodus annularis_image_1053_box9.png,image_box,image_box,False
+0.9165381,Seriola dumerili,Seriola dumerili_image_514_box6.png,Seriola dumerili_image_556_box1.png,image_box,image_box,False
+0.91651666,Coryphaena hippurus,Coryphaena hippurus_image_506_box4.png,Coryphaena hippurus_image_864_box8.png,image_box,image_box,False
+0.91649735,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_206_box2.png,image_box,image_box,False
+0.91647065,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.91646814,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.91642344,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9164072,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_510_box0.png,image_box,image_box,False
+0.91639966,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box5.png,Spondyliosoma cantharus_image_203_box1.png,image_box,image_box,False
+0.9163885,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.91637695,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_501_box1.png,image_box,image_box,False
+0.91637516,Trachurus trachurus,Trachurus trachurus_image_342_box2.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.916311,Diplodus sargus,Diplodus sargus_image_1261_box0.png,Diplodus sargus_image_651_box1.png,image_box,image_box,False
+0.9163091,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_344_box3.png,image_box,image_box,False
+0.91628766,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.91628444,Scomber scombrus,Scomber scombrus_image_731_box2.png,Scomber scombrus_image_992_box0.png,image_box,image_box,False
+0.916269,Coryphaena hippurus,Coryphaena hippurus_image_506_box5.png,Coryphaena hippurus_image_506_box7.png,image_box,image_box,True
+0.91624236,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_1093_box8.png,image_box,image_box,False
+0.91622865,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_344_box8.png,image_box,image_box,False
+0.9162246,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_212_box1.png,image_box,image_box,False
+0.9162214,Trachinus draco,Trachinus draco_image_142_box2.png,Trachinus draco_image_486_box6.png,image_box,image_box,False
+0.9162104,Trachinus radiatus,Trachinus radiatus_image_406_box1.png,Trachinus radiatus_image_571_box6.png,image_box,image_box,False
+0.9161819,Sciaena umbra,laretfgewgge_box0.png,origingeal_box0.png,other_box,other_box,False
+0.9161813,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.9161736,Sphyraena sphyraena,Sphyraena sphyraena_image_1138_box0.png,Sphyraena sphyraena_image_893_box0.png,image_box,image_box,False
+0.9161656,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9161316,Botus podas,Botus podas_image_465_box6.png,Botus podas_image_501_box1.png,image_box,image_box,False
+0.91610205,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.9160931,Balistes capriscus,Balistes capriscus_image_1259_box1.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.91608083,Symphodus doderleini,lagegerge_box0.png,larggfege_box0.png,other_box,other_box,False
+0.9160724,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9159851,Balistes capriscus,Balistes capriscus_image_11_box0.png,Balistes capriscus_image_1313_box2.png,image_box,image_box,False
+0.9159772,Diplodus annularis,Diplodus annularis_image_1067_box2.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.91591454,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_1367_box11.png,image_box,image_box,False
+0.91590345,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.91589594,Auxis rochei,Auxis rochei_image_1104_box9.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.9158761,Spicara maena,orignfgginal_box0.png,sm3_jpg.rf.05b8150b123295af18a76d27499b97d3.jpg,other_box,roboflow_like,False
+0.91586566,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1289_box1.png,image_box,image_box,False
+0.9158468,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_1152_box0.png,image_box,image_box,False
+0.9158468,Serranus scriba,Serranus scriba_image_125_box13.png,Serranus scriba_image_1264_box12.png,image_box,image_box,False
+0.91581416,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_352_box3.png,image_box,image_box,True
+0.9157653,Pagellus erythrinus,Pagellus erythrinus_image_459_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9156909,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9156678,Sarda sarda,aFQWFRQ_box0.png,origifawfnal_box6.png,other_box,other_box,False
+0.91566706,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9156444,Botus podas,Botus podas_image_448_box0.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9156364,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_454_box1.png,roboflow_like,image_box,False
+0.9155718,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9155623,Coryphaena hippurus,Coryphaena hippurus_image_487_box8.png,Coryphaena hippurus_image_506_box0.png,image_box,image_box,False
+0.91553986,Pagrus pagrus,Pagrus pagrus_image_665_box2.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.91550595,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.91548485,Balistes capriscus,Balistes capriscus_image_344_box3.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.91545516,Diplodus vulgaris,Diplodus vulgaris_image_206_box2.png,Diplodus vulgaris_image_212_box1.png,image_box,image_box,False
+0.9153734,Diplodus vulgaris,Diplodus vulgaris_image_1035_box0.png,Diplodus vulgaris_image_1270_box5.png,image_box,image_box,False
+0.91534936,Sparus aurata,origrgrgrinal_box0.png,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,other_box,roboflow_like,False
+0.9153484,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9152969,Boops boops,Boops boops_image_102_box2.png,Boops boops_image_465_box12.png,image_box,image_box,False
+0.91528666,Pagrus pagrus,Pagrus pagrus_image_1285_box2.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9152578,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_1227_box1.png,image_box,image_box,False
+0.91519296,Sparus aurata,largthsrthe_box0.png,Sparus aurata_image_1162_box1.png,other_box,image_box,False
+0.91516256,Spondyliosoma cantharus,Spondyliosoma cantharus_image_202_box1.png,Spondyliosoma cantharus_image_495_box0.png,image_box,image_box,False
+0.9151457,Scomber scombrus,Scomber scombrus_image_1296_box1.png,Scomber scombrus_image_1296_box2.png,image_box,image_box,True
+0.9151164,Pagrus pagrus,Pagrus pagrus_image_1285_box2.png,Pagrus pagrus_image_1295_box0.png,image_box,image_box,False
+0.91505146,Trachurus trachurus,Trachurus trachurus_image_769_box0.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.9150467,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_1345_box0.png,image_box,image_box,False
+0.91502,Scorpaena scrofa,Scorpaena scrofa_image_632_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.91499937,Dentex dentex,Dentex dentex_image_710_box0.png,Dentex dentex_image_980_box0.png,image_box,image_box,False
+0.914993,Sparus aurata,472035923_original_segmented.jpg,origsthainal_box0.png,original_segmented,other_box,False
+0.91497827,Auxis rochei,Auxis rochei_image_867_box0.png,Auxis rochei_image_903_box2.png,image_box,image_box,False
+0.9149729,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.914968,Diplodus annularis,Diplodus annularis_image_1289_box0.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.91494644,Balistes capriscus,Balistes capriscus_image_344_box0.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.914946,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.9149033,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.91490066,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.91489947,Coryphaena hippurus,Coryphaena hippurus_image_487_box8.png,Coryphaena hippurus_image_506_box5.png,image_box,image_box,False
+0.9148617,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_437_box0.png,image_box,image_box,False
+0.9148613,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_202_box0.png,image_box,image_box,False
+0.91482407,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_1295_box0.png,image_box,image_box,False
+0.91479564,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.9147848,Diplodus vulgaris,Diplodus vulgaris_image_1376_box2.png,Diplodus vulgaris_image_239_box1.png,image_box,image_box,False
+0.914781,Coryphaena hippurus,Coryphaena hippurus_image_487_box8.png,Coryphaena hippurus_image_506_box4.png,image_box,image_box,False
+0.9147379,Coryphaena hippurus,Coryphaena hippurus_image_506_box4.png,Coryphaena hippurus_image_506_box5.png,image_box,image_box,True
+0.9147272,Sarda sarda,aFQWFRQ_box0.png,Sarda sarda_image_1010_box0.png,other_box,image_box,False
+0.91467863,Sparus aurata,475812212_original_segmented.jpg,origsthainal_box0.png,original_segmented,other_box,False
+0.9146557,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_1324_box5.png,image_box,image_box,False
+0.9145912,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.9145825,Diplodus vulgaris,Diplodus vulgaris_image_206_box2.png,Diplodus vulgaris_image_314_box3.png,image_box,image_box,False
+0.9145661,Balistes capriscus,Balistes capriscus_image_411_box3.png,Balistes capriscus_image_774_box0.png,image_box,image_box,False
+0.91454077,Oblada melanura,Oblada melanura_image_437_box3.png,Oblada melanura_image_472_box0.png,image_box,image_box,False
+0.9145099,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_496_box2.png,image_box,image_box,False
+0.91445893,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.91443586,Spondyliosoma cantharus,Spondyliosoma cantharus_image_197_box0.png,Spondyliosoma cantharus_image_976_box2.png,image_box,image_box,False
+0.914418,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_200_box1.png,image_box,image_box,False
+0.9143965,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1114_box0.png,image_box,image_box,False
+0.9143814,Diplodus sargus,Diplodus sargus_image_14_box0.png,gjhsftjhsrt_box0.png,image_box,other_box,False
+0.9143113,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.91425014,Pagellus erythrinus,Pagellus erythrinus_image_571_box1.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.91420877,Spondyliosoma cantharus,Spondyliosoma cantharus_image_197_box0.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.9142017,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.9142015,Euthynnus alletteratus,Euthynnus alletteratus_image_512_box1.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.91411245,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box5.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.9140985,Botus podas,Botus podas_image_1420_box0.png,Botus podas_image_570_box3.png,image_box,image_box,False
+0.9140782,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_292_box0.png,image_box,image_box,False
+0.91406524,Euthynnus alletteratus,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9139887,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_1118_box0.png,image_box,image_box,False
+0.91395926,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.91393805,Pagrus pagrus,Pagrus pagrus_image_1285_box2.png,Pagrus pagrus_image_190_box1.png,image_box,image_box,False
+0.91388726,Serranus scriba,Serranus scriba_image_1302_box3.png,Serranus scriba_image_1302_box4.png,image_box,image_box,True
+0.9138863,Balistes capriscus,Balistes capriscus_image_774_box0.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9138806,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_177_box17.png,image_box,image_box,False
+0.91384363,Sarda sarda,428326719_original_segmented.jpg,Sarda sarda_image_1010_box0.png,original_segmented,image_box,False
+0.9138314,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.9138278,Seriola dumerili,Seriola dumerili_image_514_box6.png,Seriola dumerili_image_880_box1.png,image_box,image_box,False
+0.9138113,Scorpaena scrofa,Scorpaena scrofa_image_202_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9138048,Boops boops,462715807_original_segmented.jpg,Boops boops_image_571_box12.png,original_segmented,image_box,False
+0.91379017,Auxis rochei,Auxis rochei_image_1104_box8.png,Auxis rochei_image_1104_box9.png,image_box,image_box,True
+0.91377795,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_166_box1.png,image_box,image_box,False
+0.913756,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.9137457,Pagrus pagrus,Pagrus pagrus_image_371_box1.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9137256,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.91371095,Coryphaena hippurus,Coryphaena hippurus_image_506_box0.png,Coryphaena hippurus_image_864_box8.png,image_box,image_box,False
+0.9136968,Euthynnus alletteratus,Euthynnus alletteratus_image_512_box1.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.91367567,Sarda sarda,428326719_original_segmented.jpg,fwafapg_box0.png,original_segmented,other_box,False
+0.9136617,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9136579,Scomber scombrus,468720385_original_segmented.jpg,472807107_original_segmented.jpg,original_segmented,original_segmented,False
+0.91362035,Oblada melanura,Oblada melanura_image_22_box0.png,Oblada melanura_image_437_box0.png,image_box,image_box,False
+0.91359806,Pagellus erythrinus,Pagellus erythrinus_image_571_box10.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.9135928,Seriola dumerili,Seriola dumerili_image_532_box2.png,Seriola dumerili_image_873_box1.png,image_box,image_box,False
+0.91356844,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9135432,Trachurus trachurus,Trachurus trachurus_image_1306_box37.png,Trachurus trachurus_image_352_box2.png,image_box,image_box,False
+0.9135148,Seriola dumerili,Seriola dumerili_image_503_box20.png,Seriola dumerili_image_514_box6.png,image_box,image_box,False
+0.91350615,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9134834,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.9134764,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_1175_box7.png,image_box,image_box,False
+0.91345036,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9134035,Sparus aurata,Sparus aurata_image_1162_box1.png,Sparus aurata_image_1253_box0.png,image_box,image_box,False
+0.91338086,Sparus aurata,originhzdtrhal_box0.png,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,other_box,roboflow_like,False
+0.9133755,Seriola dumerili,Seriola dumerili_image_507_box0.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9133751,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_239_box1.png,image_box,image_box,False
+0.9133731,Trachinus radiatus,Trachinus radiatus_image_1018_box0.png,Trachinus radiatus_image_1020_box0.png,image_box,image_box,False
+0.91333365,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.91332746,Coryphaena hippurus,Coryphaena hippurus_image_506_box4.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,True
+0.91331935,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_1295_box0.png,image_box,image_box,False
+0.91331494,Coryphaena hippurus,Coryphaena hippurus_image_506_box0.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,True
+0.91330624,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.91323936,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_1150_box2.png,image_box,image_box,False
+0.91318595,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.91316044,Seriola dumerili,Seriola dumerili_image_556_box1.png,Seriola dumerili_image_894_box5.png,image_box,image_box,False
+0.9131314,Pagrus pagrus,Pagrus pagrus_image_488_box3.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.913118,Auxis rochei,Auxis rochei_image_1109_box8.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.91309595,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9130892,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.9129952,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.91297376,Oblada melanura,Oblada melanura_image_1332_box0.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.9129705,Dentex dentex,Dentex dentex_image_1221_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.9129591,Dentex dentex,Dentex dentex_image_1152_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9128822,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_506_box5.png,image_box,image_box,False
+0.91286933,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9127883,Spicara maena,originhghal_box10.png,originhghal_box2.png,other_box,other_box,True
+0.9127844,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.91277516,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_495_box0.png,image_box,image_box,False
+0.91274863,Euthynnus alletteratus,Euthynnus alletteratus_image_887_box13.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9127295,Synodus saurus,Synodus saurus_image_1252_box1.png,Synodus saurus_image_1252_box13.png,image_box,image_box,True
+0.9127077,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9126849,Auxis rochei,Auxis rochei_image_1104_box7.png,Auxis rochei_image_1104_box8.png,image_box,image_box,True
+0.912657,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_213_box2.png,image_box,image_box,False
+0.9126447,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.91263807,Scomber scombrus,lagregrrge_box0.png,originherhal_box0.png,other_box,other_box,False
+0.91262734,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_202_box1.png,image_box,image_box,False
+0.9126122,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1152_box0.png,image_box,image_box,False
+0.91260964,Euthynnus alletteratus,Euthynnus alletteratus_image_435_box3.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.91249055,Euthynnus alletteratus,Euthynnus alletteratus_image_1367_box11.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.9124882,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.91248786,Auxis rochei,Auxis rochei_image_506_box10.png,Auxis rochei_image_867_box0.png,image_box,image_box,False
+0.912486,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.9124436,Auxis rochei,Auxis rochei_image_506_box10.png,Auxis rochei_image_892_box11.png,image_box,image_box,False
+0.91240597,Sphyraena sphyraena,Sphyraena sphyraena_image_1025_box1.png,Sphyraena sphyraena_image_753_box2.png,image_box,image_box,False
+0.91236186,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9123187,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_1023_box2.png,image_box,image_box,True
+0.9122837,Diplodus vulgaris,Diplodus vulgaris_image_212_box1.png,Diplodus vulgaris_image_239_box1.png,image_box,image_box,False
+0.9122793,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.91224235,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_536_box0.png,image_box,image_box,False
+0.9121734,Sparus aurata,origsthainal_box0.png,Sparus aurata_image_1162_box1.png,other_box,image_box,False
+0.9121543,Pagellus erythrinus,Pagellus acarne_image_24_box0.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False
+0.9120775,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_570_box11.png,image_box,image_box,False
+0.91203177,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.91201955,Auxis rochei,Auxis rochei_image_1104_box6.png,Auxis rochei_image_1104_box8.png,image_box,image_box,True
+0.9120089,Diplodus annularis,Diplodus annularis_image_1054_box0.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.91199267,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.91196716,Serranus scriba,Serranus scriba_image_1043_box27.png,Serranus scriba_image_448_box4.png,image_box,image_box,False
+0.91195285,Sparus aurata,origrgrgrinal_box0.png,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,other_box,roboflow_like,False
+0.91194665,Scorpaena scrofa,Scorpaena scrofa_image_572_box1.png,Scorpaena scrofa_image_632_box0.png,image_box,image_box,False
+0.91191936,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1252_box3.png,Spondyliosoma cantharus_image_201_box5.png,image_box,image_box,False
+0.9119142,Scomber scombrus,435573213_original_segmented.jpg,larhywehge_box0.png,original_segmented,other_box,False
+0.9119098,Sparus aurata,472035923_original_segmented.jpg,Sparus aurata_image_1253_box0.png,original_segmented,image_box,False
+0.9118931,Euthynnus alletteratus,Euthynnus alletteratus_image_512_box1.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.91188383,Seriola dumerili,Seriola dumerili_image_1113_box2.png,Seriola dumerili_image_1147_box1.png,image_box,image_box,False
+0.91186917,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,roboflow_like,roboflow_like,False
+0.9118433,Oblada melanura,Oblada melanura_image_22_box0.png,Oblada melanura_image_437_box4.png,image_box,image_box,False
+0.91183853,Pagrus pagrus,Pagrus pagrus_image_239_box2.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9117942,Diplodus vulgaris,Diplodus vulgaris_image_1057_box0.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.91177547,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.91176,Auxis rochei,Auxis rochei_image_1418_box0.png,Auxis rochei_image_470_box1.png,image_box,image_box,False
+0.9116998,Scorpaena scrofa,Scorpaena scrofa_image_572_box1.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.91169226,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9116874,Oblada melanura,Oblada melanura_image_1037_box6.png,Oblada melanura_image_1037_box7.png,image_box,image_box,True
+0.91166854,Trachurus trachurus,Trachurus trachurus_image_1038_box0.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.91163594,Epinephelus marginatus,468468404_original_segmented.jpg,468813769_original_segmented.jpg,original_segmented,original_segmented,False
+0.9116013,Trachinus draco,Trachinus draco_image_486_box6.png,Trachinus draco_image_570_box9.png,image_box,image_box,False
+0.9116008,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.9115421,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_774_box0.png,image_box,image_box,False
+0.911535,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1228_box3.png,image_box,image_box,False
+0.9115313,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_11_box0.png,image_box,image_box,False
+0.9115133,Serranus scriba,Serranus scriba_image_125_box13.png,Serranus scriba_image_138_box5.png,image_box,image_box,False
+0.91149473,Oblada melanura,Oblada melanura_image_1037_box7.png,Oblada melanura_image_745_box10.png,image_box,image_box,False
+0.9114827,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_201_box1.png,image_box,image_box,False
+0.911463,Euthynnus alletteratus,Euthynnus alletteratus_image_530_box5.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.9114592,Serranus scriba,Serranus scriba_image_1043_box27.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.91144663,Coris julis,Coris julis_image_1127_box6.png,Coris julis_image_387_box8.png,image_box,image_box,False
+0.9114432,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.91140664,Oblada melanura,Oblada melanura_image_437_box4.png,Oblada melanura_image_472_box0.png,image_box,image_box,False
+0.9113562,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9113232,Pagellus erythrinus,Pagellus erythrinus_image_668_box5.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9113226,Oblada melanura,Oblada melanura_image_379_box9.png,Oblada melanura_image_437_box1.png,image_box,image_box,False
+0.9112945,Scorpaena scrofa,Scorpaena scrofa_image_572_box1.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.9112923,Serranus scriba,Serranus scriba_image_1051_box16.png,Serranus scriba_image_448_box4.png,image_box,image_box,False
+0.9112903,Trachurus trachurus,Trachurus trachurus_image_342_box2.png,Trachurus trachurus_image_769_box0.png,image_box,image_box,False
+0.9112658,Spondyliosoma cantharus,Spondyliosoma cantharus_image_197_box0.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.91124535,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.91124284,Sciaena umbra,Scaena Umbra_image_1256_box1.png,Scaena Umbra_image_1269_box0.png,image_box,image_box,False
+0.91124064,Diplodus sargus,Diplodus sargus_image_1055_box11.png,gjhsftjhsrt_box0.png,image_box,other_box,False
+0.91123813,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.9112345,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_406_box2.png,image_box,image_box,False
+0.9111633,Boops boops,463360309_original_segmented.jpg,bb2_jpg.rf.895b943078243cc81285cae8380bf6f7.jpg,original_segmented,roboflow_like,False
+0.91116285,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.91116,Trachurus trachurus,Trachurus trachurus_image_731_box13.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.9111552,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9111326,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_339_box2.png,image_box,image_box,False
+0.9110975,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.9110521,Euthynnus alletteratus,Euthynnus alletteratus_image_1150_box2.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.910987,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_892_box11.png,image_box,image_box,False
+0.9109826,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.9109766,Sarda sarda,362648217_original_segmented.jpg,428326719_original_segmented.jpg,original_segmented,original_segmented,False
+0.91091204,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_479_box0.png,image_box,image_box,False
+0.9108604,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_660_box2.png,image_box,image_box,False
+0.91083,Trachinus radiatus,Trachinus radiatus_image_1203_box2.png,Trachinus radiatus_image_963_box3.png,image_box,image_box,False
+0.91082054,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1276_box8.png,image_box,image_box,False
+0.9108104,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_1324_box5.png,image_box,image_box,False
+0.91079533,Seriola dumerili,Seriola dumerili_image_1088_box0.png,Seriola dumerili_image_1367_box2.png,image_box,image_box,False
+0.9107787,Epinephelus marginatus,em1_jpg.rf.d986cd5320d5aaed1a176e407e7c37b2.jpg,em3_jpg.rf.45dacffc432297b079b52542077da018.jpg,roboflow_like,roboflow_like,False
+0.9107759,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.9107586,Sparus aurata,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,Sparus aurata_image_1253_box0.png,roboflow_like,image_box,False
+0.91070396,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9106767,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.9106557,Seriola dumerili,Seriola dumerili_image_1088_box0.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.9106482,Boops boops,Boops boops_image_102_box2.png,Boops boops_image_465_box11.png,image_box,image_box,False
+0.91062176,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.91061854,Seriola dumerili,Seriola dumerili_image_1367_box2.png,Seriola dumerili_image_1368_box1.png,image_box,image_box,False
+0.9106066,Sphyraena sphyraena,Sphyraena sphyraena_image_1061_box0.png,Sphyraena sphyraena_image_993_box0.png,image_box,image_box,False
+0.9106038,Sparus aurata,sa1_jpeg.rf.96d2b55ec73f5ff681f0233d09b0ee9a.jpg,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,roboflow_like,roboflow_like,False
+0.9106029,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9106021,Diplodus annularis,Diplodus annularis_image_1276_box8.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.91058445,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_1380_box5.png,image_box,image_box,False
+0.91043603,Synodus saurus,Synodus saurus_image_327_box1.png,Synodus saurus_image_839_box1.png,image_box,image_box,False
+0.91032654,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_317_box1.png,image_box,image_box,False
+0.91031337,Spicara maena,Spicara smaris_image_1043_box18.png,Spicara smaris_image_571_box9.png,image_box,image_box,False
+0.91028297,Pagellus erythrinus,Pagellus erythrinus_image_571_box10.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9102749,Trachinus radiatus,Trachinus radiatus_image_1019_box4.png,Trachinus radiatus_image_1257_box1.png,image_box,image_box,False
+0.9102394,Balistes capriscus,Balistes capriscus_image_411_box3.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.91021264,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_502_box3.png,image_box,image_box,False
+0.9101906,Sparus aurata,oriaerhginal_box0.png,originajtyjhtrl_box0.png,other_box,other_box,False
+0.9101788,Diplodus annularis,Diplodus annularis_image_103_box5.png,Diplodus annularis_image_108_box36.png,image_box,image_box,False
+0.91015166,Boops boops,Boops boops_image_33_box0.png,Boops boops_image_571_box12.png,image_box,image_box,False
+0.91008604,Trachinus draco,Trachinus draco_image_1390_box8.png,Trachinus draco_image_142_box2.png,image_box,image_box,False
+0.9100789,Scorpaena scrofa,Scorpaena scrofa_image_1221_box1.png,Scorpaena scrofa_image_213_box2.png,image_box,image_box,False
+0.91006875,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.91003776,Pagellus erythrinus,Pagellus erythrinus_image_789_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9100198,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_463_box7.png,image_box,image_box,False
+0.9099964,Sparus aurata,largthsrthe_box0.png,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,other_box,roboflow_like,False
+0.90998733,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.90998447,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.90994453,Boops boops,Boops boops_image_465_box11.png,Boops boops_image_465_box27.png,image_box,image_box,True
+0.9099047,Scorpaena scrofa,Scorpaena scrofa_image_1181_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.90987885,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_1370_box0.png,roboflow_like,image_box,False
+0.9098395,Diplodus vulgaris,Diplodus vulgaris_image_203_box9.png,Diplodus vulgaris_image_206_box2.png,image_box,image_box,False
+0.90975213,Serranus scriba,Serranus scriba_image_448_box4.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.9097265,Sparus aurata,originhzdtrhal_box0.png,Sparus aurata_image_1253_box0.png,other_box,image_box,False
+0.90970796,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.90964735,Euthynnus alletteratus,Euthynnus alletteratus_image_872_box2.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9096,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.90959305,Sparus aurata,origihaerhanal_box3.png,Sparus aurata_image_1162_box1.png,other_box,image_box,False
+0.9095911,Trachurus trachurus,Trachurus trachurus_image_731_box13.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.9095889,Botus podas,Botus podas_image_1381_box1.png,Botus podas_image_1426_box0.png,image_box,image_box,False
+0.90956146,Pagrus pagrus,Pagrus pagrus_image_665_box2.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9095259,Sparus aurata,Sparus aurata_image_1370_box0.png,Sparus aurata_image_454_box1.png,image_box,image_box,False
+0.9094863,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1250_box0.png,image_box,image_box,False
+0.90947413,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1314_box0.png,image_box,image_box,False
+0.90947187,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.909437,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_239_box2.png,image_box,image_box,False
+0.90943193,Balistes capriscus,Balistes capriscus_image_1345_box0.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.9093604,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_651_box11.png,image_box,image_box,False
+0.90933365,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_764_box0.png,image_box,image_box,False
+0.90931207,Epinephelus marginatus,em2_jpg.rf.d9270c1b775cd9a4183602e710164b1a.jpg,origit2nal_box3.png,roboflow_like,other_box,False
+0.90928555,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9092691,Pagrus pagrus,Pagrus pagrus_image_669_box2.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9092678,Oblada melanura,Oblada melanura_image_379_box9.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.9092246,Diplodus vulgaris,Diplodus vulgaris_image_239_box1.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.909217,Auxis rochei,Auxis rochei_image_1114_box1.png,Auxis rochei_image_1418_box0.png,image_box,image_box,False
+0.90915585,Serranus cabrilla,Serranus cabrilla_image_1021_box11.png,Serranus cabrilla_image_1021_box7.png,image_box,image_box,True
+0.90913695,Boops boops,Boops boops_image_571_box12.png,Boops boops_image_680_box0.png,image_box,image_box,False
+0.9090203,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_501_box1.png,image_box,image_box,False
+0.9090128,Diplodus annularis,Diplodus annularis_image_1067_box2.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.90892255,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1227_box0.png,image_box,image_box,False
+0.9089211,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_344_box8.png,image_box,image_box,False
+0.90891933,Euthynnus alletteratus,Euthynnus alletteratus_image_510_box1.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.90889645,Seriola dumerili,Seriola dumerili_image_1385_box2.png,Seriola dumerili_image_496_box2.png,image_box,image_box,False
+0.90887624,Labrus merula,Labrus merula_image_176_box0.png,Labrus merula_image_192_box0.png,image_box,image_box,False
+0.90885615,Seriola dumerili,Seriola dumerili_image_880_box1.png,Seriola dumerili_image_887_box5.png,image_box,image_box,False
+0.9088374,Auxis rochei,Auxis rochei_image_1109_box8.png,Auxis rochei_image_892_box11.png,image_box,image_box,False
+0.90879977,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_206_box2.png,image_box,image_box,False
+0.9087912,Coryphaena hippurus,Coryphaena hippurus_image_506_box5.png,Coryphaena hippurus_image_506_box6.png,image_box,image_box,True
+0.90877646,Dentex dentex,Dentex dentex_image_710_box0.png,Dentex dentex_image_961_box0.png,image_box,image_box,False
+0.9087707,Boops boops,bb4_jpg.rf.fd37f9b31f5f85e8cf3e835e4959a560.jpg,Boops boops_image_33_box0.png,roboflow_like,image_box,False
+0.9087689,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.9087641,Pagrus pagrus,Pagrus pagrus_image_1285_box2.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.9087616,Balistes capriscus,Balistes capriscus_image_344_box8.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.90873444,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9087309,Coris julis,Coris julis_image_148_box1.png,Coris julis_image_409_box19.png,image_box,image_box,False
+0.9087227,Pagellus erythrinus,Pagellus erythrinus_image_657_box0.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9086884,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.90865004,Scomber scombrus,459082273_original_segmented.jpg,472807107_original_segmented.jpg,original_segmented,original_segmented,False
+0.9086163,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.9085828,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.90858173,Diplodus sargus,Diplodus sargus_image_1116_box4.png,lajsfrsrge_box0.png,image_box,other_box,False
+0.90855825,Scomber scombrus,435573213_original_segmented.jpg,445245180_original_segmented.jpg,original_segmented,original_segmented,False
+0.9084871,Coryphaena hippurus,Coryphaena hippurus_image_506_box4.png,Coryphaena hippurus_image_506_box8.png,image_box,image_box,True
+0.9084774,Diplodus vulgaris,Diplodus vulgaris_image_203_box9.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.90847504,Sparus aurata,oriaerhginal_box0.png,origsthainal_box0.png,other_box,other_box,False
+0.9084488,Sphyraena sphyraena,Sphyraena sphyraena_image_1245_box1.png,Sphyraena sphyraena_image_893_box0.png,image_box,image_box,False
+0.9084072,Oblada melanura,Oblada melanura_image_1037_box7.png,Oblada melanura_image_463_box7.png,image_box,image_box,False
+0.9083816,Seriola dumerili,Seriola dumerili_image_496_box2.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9083724,Spondyliosoma cantharus,o_dfenwick20060906_2_box0.png,Spondyliosoma cantharus_image_1214_box1.png,other_box,image_box,False
+0.90836495,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_1115_box6.png,image_box,image_box,False
+0.90834665,Scomber scombrus,459082273_original_segmented.jpg,466088162_original_segmented.jpg,original_segmented,original_segmented,False
+0.9083426,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_342_box2.png,image_box,image_box,False
+0.90832174,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.90832037,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.90820956,Xyrichtys novacula,Xyrichtys novacula_image_1339_box8.png,Xyrichtys novacula_image_570_box11.png,image_box,image_box,False
+0.90820074,Auxis rochei,Auxis rochei_image_1104_box9.png,Auxis rochei_image_435_box19.png,image_box,image_box,False
+0.9081921,Spondyliosoma cantharus,o_dfenwick20060906_2_box0.png,Spondyliosoma cantharus_image_1203_box1.png,other_box,image_box,False
+0.9081665,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_1175_box7.png,image_box,image_box,False
+0.9081527,Euthynnus alletteratus,Euthynnus alletteratus_image_1367_box11.png,Euthynnus alletteratus_image_435_box3.png,image_box,image_box,False
+0.908092,Scomber scombrus,468279605_original_segmented.jpg,laerhehrge_box0.png,original_segmented,other_box,False
+0.90808797,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.90804344,Trachinus radiatus,Trachinus radiatus_image_1019_box4.png,Trachinus radiatus_image_713_box1.png,image_box,image_box,False
+0.90803134,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_1360_box1.png,image_box,image_box,False
+0.9080295,Balistes capriscus,Balistes capriscus_image_344_box3.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.90800536,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9079986,Spicara maena,larhhhge_box0.png,originsegwsal_box0.png,other_box,other_box,False
+0.90797085,Scorpaena scrofa,Scorpaena scrofa_image_711_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.90796083,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9078982,Euthynnus alletteratus,Euthynnus alletteratus_image_628_box0.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.90788376,Seriola dumerili,Seriola dumerili_image_503_box20.png,Seriola dumerili_image_894_box5.png,image_box,image_box,False
+0.90787786,Sparus aurata,originhzdtrhal_box0.png,sa4_jpeg.rf.75e9b23059e74bd64080921ed32c1b05.jpg,other_box,roboflow_like,False
+0.9078707,Diplodus sargus,Diplodus sargus_image_14_box0.png,Diplodus sargus_image_670_box0.png,image_box,image_box,False
+0.90786874,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_1221_box1.png,image_box,image_box,False
+0.90784925,Sarda sarda,aFQWFRQ_box0.png,origifawfnal_box5.png,other_box,other_box,False
+0.9078164,Diplodus sargus,Diplodus sargus_image_1265_box11.png,gjhsftjhsrt_box0.png,image_box,other_box,False
+0.90780437,Mullus surmuletus,origfghasztehinal_box0.png,origya34YAinal_box2.png,other_box,other_box,False
+0.90777445,Trachinus radiatus,Trachinus radiatus_image_669_box0.png,Trachinus radiatus_image_748_box0.png,image_box,image_box,False
+0.90776885,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_461_box4.png,image_box,image_box,False
+0.90776205,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_52_box0.png,image_box,image_box,False
+0.9077551,Pagrus pagrus,Pagrus pagrus_image_660_box4.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9077521,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False
+0.90774167,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.90771216,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_352_box2.png,image_box,image_box,False
+0.90770817,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1252_box3.png,Spondyliosoma cantharus_image_660_box2.png,image_box,image_box,False
+0.90769446,Dentex dentex,Dentex dentex_image_1159_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.90763026,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.90762985,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_632_box0.png,image_box,image_box,False
+0.90759206,Oblada melanura,Oblada melanura_image_437_box3.png,Oblada melanura_image_463_box7.png,image_box,image_box,False
+0.907583,Serranus cabrilla,Serranus cabrilla_image_381_box2.png,Serranus scriba_image_103_box4.png,image_box,image_box,False
+0.9075731,Diplodus sargus,gjhsftjhsrt_box0.png,larhhhgeh_box0.png,other_box,other_box,False
+0.9075408,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_1210_box1.png,image_box,image_box,False
+0.90753603,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.9075269,Scomber scombrus,laerhehrge_box0.png,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,other_box,roboflow_like,False
+0.9075149,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.90749764,Trachinus draco,Trachinus draco_image_486_box6.png,Trachinus draco_image_726_box1.png,image_box,image_box,False
+0.9074956,Trachinus radiatus,Trachinus radiatus_image_1397_box3.png,Trachinus radiatus_image_550_box1.png,image_box,image_box,False
+0.907486,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_623_box0.png,roboflow_like,image_box,False
+0.9074631,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9074617,Xyrichtys novacula,Xyrichtys novacula_image_570_box0.png,Xyrichtys novacula_image_570_box11.png,image_box,image_box,True
+0.9074584,Sphyraena sphyraena,Sphyraena sphyraena_image_304_box3.png,Sphyraena sphyraena_image_753_box2.png,image_box,image_box,False
+0.9074133,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9073985,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_980_box0.png,image_box,image_box,False
+0.9073938,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.9073906,Trachinus radiatus,Trachinus radiatus_image_1019_box2.png,Trachinus radiatus_image_1019_box3.png,image_box,image_box,True
+0.9073812,Serranus scriba,Serranus scriba_image_1264_box12.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.9073461,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_1270_box2.png,image_box,image_box,False
+0.9073325,Trachinus radiatus,Trachinus radiatus_image_406_box1.png,Trachinus radiatus_image_642_box0.png,image_box,image_box,False
+0.9073291,Boops boops,Boops boops_image_465_box11.png,Boops boops_image_680_box0.png,image_box,image_box,False
+0.907328,Boops boops,466991839_original_segmented.jpg,Boops boops_image_33_box0.png,original_segmented,image_box,False
+0.90732527,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_11_box0.png,image_box,image_box,False
+0.90731096,Trachinus draco,Trachinus draco_image_445_box4.png,Trachinus draco_image_963_box1.png,image_box,image_box,False
+0.9073105,Pagrus pagrus,Pagrus pagrus_image_488_box3.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9072923,Trachurus trachurus,Trachurus trachurus_image_729_box12.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.90723526,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_167_box0.png,image_box,image_box,False
+0.90717584,Seriola dumerili,Seriola dumerili_image_1367_box2.png,Seriola dumerili_image_502_box3.png,image_box,image_box,False
+0.90717113,Balistes capriscus,Balistes capriscus_image_824_box0.png,Balistes capriscus_image_824_box3.png,image_box,image_box,True
+0.90716124,Scomber scombrus,459082273_original_segmented.jpg,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,original_segmented,roboflow_like,False
+0.9071095,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_1426_box0.png,image_box,image_box,False
+0.90710866,Scorpaena scrofa,Scorpaena scrofa_image_663_box1.png,Scorpaena scrofa_image_674_box2.png,image_box,image_box,False
+0.9070513,Scomber scombrus,472807107_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,False
+0.90703344,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_1229_box1.png,image_box,image_box,False
+0.90703,Auxis rochei,Auxis rochei_image_1109_box8.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.90702385,Dentex dentex,Dentex dentex_image_1159_box0.png,Dentex dentex_image_980_box0.png,image_box,image_box,False
+0.9069927,Boops boops,Boops boops_image_420_box11.png,Boops boops_image_465_box12.png,image_box,image_box,False
+0.906983,Pagrus pagrus,Pagrus pagrus_image_545_box0.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.906971,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1276_box8.png,image_box,image_box,False
+0.9069691,Sphyraena sphyraena,Sphyraena sphyraena_image_1025_box1.png,Sphyraena sphyraena_image_1025_box2.png,image_box,image_box,True
+0.90693855,Coryphaena hippurus,Coryphaena hippurus_image_506_box0.png,Coryphaena hippurus_image_506_box8.png,image_box,image_box,True
+0.9069334,Pagrus pagrus,Pagrus pagrus_image_1285_box2.png,Pagrus pagrus_image_384_box0.png,image_box,image_box,False
+0.9069323,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_201_box5.png,image_box,image_box,False
+0.90691185,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_506_box0.png,image_box,image_box,False
+0.9068923,Boops boops,Boops boops_image_102_box2.png,Boops boops_image_420_box11.png,image_box,image_box,False
+0.9068494,Pagrus pagrus,Pagrus pagrus_image_202_box2.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.90684843,Pagrus pagrus,Pagrus pagrus_image_203_box5.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9068395,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.90681267,Botus podas,Botus podas_image_1125_box0.png,Botus podas_image_1125_box3.png,image_box,image_box,True
+0.9067972,Diplodus vulgaris,Diplodus vulgaris_image_206_box2.png,Diplodus vulgaris_image_239_box1.png,image_box,image_box,False
+0.90678394,Scorpaena scrofa,Scorpaena scrofa_image_1227_box1.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.90677583,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_497_box1.png,image_box,image_box,False
+0.9067701,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.90676457,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_1384_box6.png,image_box,image_box,False
+0.9067087,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.9066798,Epinephelus marginatus,468813769_original_segmented.jpg,473368154_original_segmented.jpg,original_segmented,original_segmented,False
+0.90665966,Scomber scombrus,ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg,ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg,roboflow_like,roboflow_like,False
+0.9066129,Pagrus pagrus,Pagrus pagrus_image_711_box0.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9066094,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.90657675,Labrus merula,Labrus viridis_image_1261_box1.png,Labrus viridis_image_213_box0.png,image_box,image_box,False
+0.9065509,Trachinus radiatus,Trachinus radiatus_image_1020_box0.png,Trachinus radiatus_image_748_box0.png,image_box,image_box,False
+0.90653944,Botus podas,Botus podas_image_1324_box2.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9065198,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_530_box5.png,image_box,image_box,False
+0.90651333,Auxis rochei,Auxis rochei_image_1065_box2.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.90650535,Mullus surmuletus,ms2_jpeg.rf.aaf490f14d64e4da7b1a5e2bb73164d7.jpg,or34TY34Yiginal_box0.png,roboflow_like,other_box,False
+0.90649396,Oblada melanura,Oblada melanura_image_424_box19.png,Oblada melanura_image_745_box10.png,image_box,image_box,False
+0.90647095,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_379_box9.png,image_box,image_box,False
+0.906466,Sparus aurata,462525237_original_segmented.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,original_segmented,roboflow_like,False
+0.9064647,Scomber scombrus,459082273_original_segmented.jpg,468720385_original_segmented.jpg,original_segmented,original_segmented,False
+0.9064549,Spicara maena,originhghal_box1.png,originhghal_box2.png,other_box,other_box,True
+0.9064238,Auxis rochei,Auxis rochei_image_1104_box9.png,Auxis rochei_image_892_box1.png,image_box,image_box,False
+0.9063916,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.90636015,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_506_box8.png,image_box,image_box,False
+0.90635735,Spicara maena,larhhhge_box0.png,sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg,other_box,roboflow_like,False
+0.9063125,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_873_box0.png,image_box,image_box,False
+0.9062679,Seriola dumerili,Seriola dumerili_image_1385_box2.png,Seriola dumerili_image_510_box0.png,image_box,image_box,False
+0.9062246,Sparus aurata,oriaerhginal_box0.png,Sparus aurata_image_1253_box0.png,other_box,image_box,False
+0.9062205,Sarda sarda,orifq3rfq3rginal_box0.png,ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg,other_box,roboflow_like,False
+0.90621,Scorpaena scrofa,Scorpaena scrofa_image_213_box2.png,Scorpaena scrofa_image_577_box0.png,image_box,image_box,False
+0.9061944,Auxis rochei,Auxis rochei_image_1104_box8.png,Auxis rochei_image_159_box4.png,image_box,image_box,False
+0.9061858,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_503_box20.png,image_box,image_box,False
+0.9061856,Trachinus draco,Trachinus draco_image_1390_box5.png,Trachinus draco_image_445_box4.png,image_box,image_box,False
+0.9061804,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9061525,Diplodus vulgaris,Diplodus vulgaris_image_212_box1.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.90614843,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_721_box5.png,image_box,image_box,False
+0.9061411,Oblada melanura,Oblada melanura_image_1037_box6.png,Oblada melanura_image_108_box6.png,image_box,image_box,False
+0.90612876,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9061253,Pagellus erythrinus,Pagellus erythrinus_image_459_box0.png,Pagellus erythrinus_image_571_box1.png,image_box,image_box,False
+0.90612507,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_339_box2.png,image_box,image_box,False
+0.9061232,Dentex dentex,Dentex dentex_image_1314_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.90610087,Pagellus erythrinus,Pagellus erythrinus_image_1205_box1.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.90608376,Balistes capriscus,Balistes capriscus_image_344_box3.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.90607095,Seriola dumerili,Seriola dumerili_image_1113_box2.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9060577,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9060325,Scorpaena scrofa,Scorpaena scrofa_image_572_box1.png,Scorpaena scrofa_image_837_box0.png,image_box,image_box,False
+0.9060118,Oblada melanura,Oblada melanura_image_1037_box2.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.9060044,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_352_box3.png,image_box,image_box,False
+0.90598977,Pagellus erythrinus,Pagellus erythrinus_image_459_box0.png,Pagellus erythrinus_image_802_box3.png,image_box,image_box,False
+0.9059882,Pagrus pagrus,Pagrus pagrus_image_384_box0.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9059576,Diplodus annularis,Diplodus annularis_image_1057_box1.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.90594256,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_789_box3.png,image_box,image_box,False
+0.9059391,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_352_box2.png,image_box,image_box,False
+0.9059378,Pagellus erythrinus,Pagellus erythrinus_image_1327_box1.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9059072,Pagellus erythrinus,Pagellus erythrinus_image_420_box6.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.9058962,Spondyliosoma cantharus,Spondyliosoma cantharus_image_177_box17.png,Spondyliosoma cantharus_image_252_box0.png,image_box,image_box,False
+0.90587246,Balistes capriscus,Balistes capriscus_image_317_box1.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.90586674,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.905842,Sparus aurata,475812212_original_segmented.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,original_segmented,roboflow_like,False
+0.90582323,Scorpaena scrofa,Scorpaena scrofa_image_577_box0.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.9058189,Auxis rochei,Auxis rochei_image_1403_box1.png,Auxis rochei_image_892_box9.png,image_box,image_box,False
+0.9058045,Diplodus sargus,Diplodus sargus_image_670_box0.png,larhhhgeh_box0.png,image_box,other_box,False
+0.905781,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_510_box1.png,image_box,image_box,False
+0.90577435,Trachinus radiatus,Trachinus radiatus_image_1019_box2.png,Trachinus radiatus_image_1019_box4.png,image_box,image_box,True
+0.9057218,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.9057148,Sparus aurata,472035923_original_segmented.jpg,origihaerhanal_box3.png,original_segmented,other_box,False
+0.9057131,Scomber scombrus,472807107_original_segmented.jpg,ssc4_jpg.rf.e7ce6b16401d16fb9b91babedddf14d4.jpg,original_segmented,roboflow_like,False
+0.9057087,Trachurus trachurus,Trachurus trachurus_image_342_box2.png,Trachurus trachurus_image_352_box4.png,image_box,image_box,False
+0.90565145,Spicara maena,larghhhe_box2.png,larhhhge_box0.png,other_box,other_box,False
+0.905638,Sparus aurata,475812212_original_segmented.jpg,orighhhinal_box0.png,original_segmented,other_box,False
+0.9056159,Balistes capriscus,Balistes capriscus_image_1259_box1.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.90559185,Seriola dumerili,Seriola dumerili_image_502_box3.png,Seriola dumerili_image_503_box20.png,image_box,image_box,False
+0.9055587,Balistes capriscus,Balistes capriscus_image_11_box0.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.90554917,Diplodus vulgaris,Diplodus vulgaris_image_1270_box2.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.905548,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.90547836,Pagrus pagrus,Pagrus pagrus_image_198_box0.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.90546477,Dentex dentex,Dentex dentex_image_1114_box0.png,Dentex dentex_image_710_box0.png,image_box,image_box,False
+0.9054588,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_976_box2.png,image_box,image_box,False
+0.9054276,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_448_box0.png,image_box,image_box,False
+0.9054137,Diplodus sargus,468513265_original_segmented.jpg,hfff_box0.png,original_segmented,other_box,False
+0.90541244,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_1367_box11.png,image_box,image_box,False
+0.905408,Symphodus doderleini,lagegerge_box0.png,origewginal_box0.png,other_box,other_box,False
+0.90539247,Scomber scombrus,Scomber scombrus_image_731_box2.png,Scomber scombrus_image_731_box3.png,image_box,image_box,True
+0.9053845,Coris julis,Coris julis_image_148_box1.png,Coris julis_image_387_box8.png,image_box,image_box,False
+0.9053098,Dentex dentex,Dentex dentex_image_1008_box2.png,Dentex dentex_image_1227_box0.png,image_box,image_box,False
+0.9053054,Mullus surmuletus,Mullus surmuletus_image_26_box0.png,origya34YAinal_box3.png,image_box,other_box,False
+0.9053022,Serranus scriba,Serranus scriba_image_1043_box27.png,Serranus scriba_image_1302_box4.png,image_box,image_box,False
+0.9053018,Dentex dentex,Dentex dentex_image_1017_box0.png,Dentex dentex_image_1221_box0.png,image_box,image_box,False
+0.90528023,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_22_box0.png,image_box,image_box,False
+0.9052712,Trachinus draco,Trachinus draco_image_142_box2.png,Trachinus draco_image_521_box1.png,image_box,image_box,False
+0.9052662,Diplodus sargus,Diplodus sargus_image_1055_box11.png,Diplodus sargus_image_454_box0.png,image_box,image_box,False
+0.9052502,Trachurus trachurus,Trachurus trachurus_image_352_box4.png,Trachurus trachurus_image_96_box2.png,image_box,image_box,False
+0.9052432,Trachinus draco,Trachinus draco_image_142_box2.png,Trachinus draco_image_570_box9.png,image_box,image_box,False
+0.9052359,Auxis rochei,Auxis rochei_image_1403_box1.png,Auxis rochei_image_470_box1.png,image_box,image_box,False
+0.9051789,Pagellus erythrinus,Pagellus erythrinus_image_1115_box6.png,Pagellus erythrinus_image_657_box0.png,image_box,image_box,False
+0.90517616,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1250_box0.png,image_box,image_box,False
+0.9051758,Scomber scombrus,Scomber scombrus_image_731_box3.png,Scomber scombrus_image_731_box7.png,image_box,image_box,True
+0.9051713,Botus podas,Botus podas_image_465_box6.png,Botus podas_image_486_box8.png,image_box,image_box,False
+0.9051632,Spondyliosoma cantharus,Spondyliosoma cantharus_image_207_box1.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.90509915,Trachinus radiatus,Trachinus radiatus_image_395_box4.png,Trachinus radiatus_image_713_box1.png,image_box,image_box,False
+0.9050085,Euthynnus alletteratus,Euthynnus alletteratus_image_873_box0.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.9049736,Diplodus annularis,Diplodus annularis_image_1228_box3.png,Diplodus annularis_image_1289_box0.png,image_box,image_box,False
+0.90495825,Serranus cabrilla,Serranus cabrilla_image_1260_box3.png,Serranus cabrilla_image_381_box2.png,image_box,image_box,False
+0.9049464,Trachurus trachurus,Trachurus trachurus_image_729_box12.png,Trachurus trachurus_image_769_box0.png,image_box,image_box,False
+0.9049405,Boops boops,472528246_original_segmented.jpg,bb1_jpg.rf.b7abd6ebb09f595a7450230fc63c68f9.jpg,original_segmented,roboflow_like,False
+0.90491974,Pagrus pagrus,Pagrus pagrus_image_604_box3.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9049195,Sarda sarda,origwfaawfinal_box0.png,Sarda sarda_image_1010_box0.png,other_box,image_box,False
+0.9048918,Trachurus trachurus,Trachurus trachurus_image_1325_box1.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,False
+0.90489084,Pagrus pagrus,Pagrus pagrus_image_371_box1.png,Pagrus pagrus_image_545_box0.png,image_box,image_box,False
+0.9048902,Xyrichtys novacula,Xyrichtys novacula_image_1329_box5.png,Xyrichtys novacula_image_1339_box8.png,image_box,image_box,False
+0.90487254,Diplodus vulgaris,Diplodus vulgaris_image_1059_box1.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.90487,Seriola dumerili,Seriola dumerili_image_1113_box2.png,Seriola dumerili_image_1385_box2.png,image_box,image_box,False
+0.9047977,Coryphaena hippurus,Coryphaena hippurus_image_1384_box6.png,Coryphaena hippurus_image_509_box3.png,image_box,image_box,False
+0.90473306,Dentex dentex,Dentex dentex_image_1149_box0.png,Dentex dentex_image_1152_box0.png,image_box,image_box,False
+0.9047233,Trachurus trachurus,Trachurus trachurus_image_1306_box37.png,Trachurus trachurus_image_795_box5.png,image_box,image_box,False
+0.90470123,Sphyraena sphyraena,Sphyraena sphyraena_image_1061_box0.png,Sphyraena sphyraena_image_1144_box0.png,image_box,image_box,False
+0.9046473,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1399_box28.png,image_box,image_box,False
+0.904631,Euthynnus alletteratus,Euthynnus alletteratus_image_887_box13.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.9046141,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.9046136,Diplodus vulgaris,Diplodus vulgaris_image_203_box8.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.90459645,Scomber scombrus,445245180_original_segmented.jpg,459082273_original_segmented.jpg,original_segmented,original_segmented,False
+0.90456736,Trachinus radiatus,Trachinus radiatus_image_1397_box3.png,Trachinus radiatus_image_406_box1.png,image_box,image_box,False
+0.904479,Diplodus annularis,Diplodus annularis_image_1054_box0.png,Diplodus annularis_image_1067_box2.png,image_box,image_box,False
+0.90444565,Botus podas,Botus podas_image_162_box7.png,Botus podas_image_570_box4.png,image_box,image_box,False
+0.90439475,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_1325_box1.png,image_box,image_box,False
+0.90437543,Diplodus annularis,Diplodus annularis_image_108_box36.png,Diplodus annularis_image_1289_box1.png,image_box,image_box,False
+0.9043703,Epinephelus marginatus,468813769_original_segmented.jpg,em3_jpg.rf.45dacffc432297b079b52542077da018.jpg,original_segmented,roboflow_like,False
+0.9043398,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1314_box0.png,image_box,image_box,False
+0.9043169,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_479_box0.png,image_box,image_box,False
+0.9043119,Spondyliosoma cantharus,Spondyliosoma cantharus_image_252_box0.png,Spondyliosoma cantharus_image_254_box1.png,image_box,image_box,False
+0.90423286,Auxis rochei,Auxis rochei_image_435_box4.png,Auxis rochei_image_892_box8.png,image_box,image_box,False
+0.9041869,Diplodus vulgaris,Diplodus vulgaris_image_1270_box5.png,Diplodus vulgaris_image_212_box1.png,image_box,image_box,False
+0.9041829,Spondyliosoma cantharus,Spondyliosoma cantharus_image_721_box5.png,Spondyliosoma cantharus_image_976_box2.png,image_box,image_box,False
+0.90418273,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_1163_box6.png,image_box,image_box,False
+0.9041827,Seriola dumerili,Seriola dumerili_image_514_box6.png,Seriola dumerili_image_534_box0.png,image_box,image_box,False
+0.9041742,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_544_box0.png,image_box,image_box,False
+0.9041533,Balistes capriscus,Balistes capriscus_image_756_box0.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.90414906,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.90414596,Sparus aurata,472035923_original_segmented.jpg,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,original_segmented,roboflow_like,False
+0.9041449,Trachurus trachurus,Trachurus trachurus_image_352_box3.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.9041251,Trachinus draco,Trachinus draco_image_142_box15.png,Trachinus draco_image_445_box4.png,image_box,image_box,False
+0.90411943,Pagellus erythrinus,Pagellus erythrinus_image_571_box10.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.90408623,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9040829,Sparus aurata,sa2_jpeg.rf.8c451cb24c2c3a3a0a3eccc7eab16541.jpg,Sparus aurata_image_1162_box1.png,roboflow_like,image_box,False
+0.904052,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9040439,Scomber scombrus,472807107_original_segmented.jpg,ssc1_jpg.rf.58119241d49a85829d9d7100275bc7a1.jpg,original_segmented,roboflow_like,False
+0.9039816,Coryphaena hippurus,Coryphaena hippurus_image_1065_box6.png,Coryphaena hippurus_image_1143_box2.png,image_box,image_box,False
+0.9039618,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1053_box9.png,image_box,image_box,False
+0.90396047,Auxis rochei,Auxis rochei_image_1104_box9.png,Auxis rochei_image_506_box10.png,image_box,image_box,False
+0.9039577,Euthynnus alletteratus,Euthynnus alletteratus_image_1352_box0.png,Euthynnus alletteratus_image_628_box0.png,image_box,image_box,False
+0.90393955,Spicara maena,lrdrarge_box0.png,origcnbzinal_box0.png,other_box,other_box,False
+0.9039278,Botus podas,Botus podas_image_1346_box0.png,Botus podas_image_1420_box0.png,image_box,image_box,False
+0.9039215,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_1229_box1.png,image_box,image_box,False
+0.903898,Dentex dentex,Dentex dentex_image_1152_box0.png,Dentex dentex_image_1159_box0.png,image_box,image_box,False
+0.9038979,Scomber scombrus,438011688_original_segmented.jpg,lagregrrge_box0.png,original_segmented,other_box,False
+0.90384835,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_313_box2.png,image_box,image_box,False
+0.90383786,Trachurus trachurus,Trachurus trachurus_image_1067_box1.png,Trachurus trachurus_image_342_box6.png,image_box,image_box,False
+0.90378106,Sparus aurata,oriaerhginal_box0.png,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,other_box,roboflow_like,False
+0.9037584,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.90375435,Auxis rochei,Auxis rochei_image_1109_box8.png,Auxis rochei_image_435_box4.png,image_box,image_box,False
+0.9037459,Trachurus trachurus,Trachurus trachurus_image_342_box6.png,Trachurus trachurus_image_352_box2.png,image_box,image_box,False
+0.90374076,Seriola dumerili,Seriola dumerili_image_1109_box5.png,Seriola dumerili_image_1368_box1.png,image_box,image_box,False
+0.9037349,Pagrus pagrus,Pagrus pagrus_image_289_box2.png,Pagrus pagrus_image_604_box3.png,image_box,image_box,False
+0.903706,Diplodus sargus,Diplodus sargus_image_1261_box0.png,Diplodus sargus_image_670_box0.png,image_box,image_box,False
+0.9037014,Spondyliosoma cantharus,Spondyliosoma cantharus_image_202_box1.png,Spondyliosoma cantharus_image_252_box0.png,image_box,image_box,False
+0.903651,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_769_box0.png,image_box,image_box,False
+0.9036346,Labrus merula,Labrus merula_image_1082_box2.png,Labrus viridis_image_1261_box1.png,image_box,image_box,False
+0.90358394,Euthynnus alletteratus,Euthynnus alletteratus_image_1093_box8.png,Euthynnus alletteratus_image_907_box2.png,image_box,image_box,False
+0.90354663,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.9035266,Pagellus erythrinus,Pagellus acarne_image_832_box3.png,Pagellus erythrinus_image_1327_box1.png,image_box,image_box,False
+0.903507,Diplodus annularis,Diplodus annularis_image_1289_box0.png,Diplodus annularis_image_206_box6.png,image_box,image_box,False
+0.90346175,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_379_box9.png,image_box,image_box,False
+0.9034498,Serranus scriba,Serranus scriba_image_103_box6.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.9034405,Trachinus radiatus,Trachinus radiatus_image_1397_box3.png,Trachinus radiatus_image_571_box6.png,image_box,image_box,False
+0.9034227,Sarda sarda,ss2_jpg.rf.540a473b3f1946ee9e75f7b34179254a.jpg,ss4_jpg.rf.527e96d64f32276507a4685910d18447.jpg,roboflow_like,roboflow_like,False
+0.9033914,Seriola dumerili,Seriola dumerili_image_1382_box0.png,Seriola dumerili_image_534_box0.png,image_box,image_box,False
+0.9033811,Trachurus trachurus,Trachurus trachurus_image_352_box2.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.90336883,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_1300_box10.png,image_box,image_box,False
+0.90335625,Diplodus sargus,gjhsftjhsrt_box0.png,IMG_9193_box0.png,other_box,other_box,False
+0.90333223,Scomber scombrus,459082273_original_segmented.jpg,originherhal_box0.png,original_segmented,other_box,False
+0.9033032,Sparus aurata,462525237_original_segmented.jpg,orighhhinal_box0.png,original_segmented,other_box,False
+0.90329754,Serranus cabrilla,Serranus cabrilla_image_1397_box1.png,Serranus cabrilla_image_404_box5.png,image_box,image_box,False
+0.9032662,Diplodus vulgaris,Diplodus vulgaris_image_1057_box0.png,Diplodus vulgaris_image_1270_box2.png,image_box,image_box,False
+0.9031955,Diplodus annularis,Diplodus annularis_image_1289_box1.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.90313417,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False
+0.9031086,Dentex dentex,Dentex dentex_image_1119_box1.png,Dentex dentex_image_1200_box0.png,image_box,image_box,False
+0.90309453,Scorpaena scrofa,Scorpaena scrofa_image_1176_box0.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.90307593,Auxis rochei,Auxis rochei_image_1150_box1.png,Auxis rochei_image_1418_box0.png,image_box,image_box,False
+0.9030558,Sphyraena sphyraena,Sphyraena sphyraena_image_1025_box1.png,Sphyraena sphyraena_image_159_box0.png,image_box,image_box,False
+0.9030502,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_774_box0.png,image_box,image_box,False
+0.9030216,Trachurus trachurus,Trachurus trachurus_image_1306_box37.png,Trachurus trachurus_image_729_box12.png,image_box,image_box,False
+0.90301716,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.9029796,Seriola dumerili,Seriola dumerili_image_1385_box2.png,Seriola dumerili_image_532_box2.png,image_box,image_box,False
+0.9029766,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_711_box0.png,image_box,image_box,False
+0.9029733,Sphyraena sphyraena,Sphyraena sphyraena_image_159_box0.png,Sphyraena sphyraena_image_753_box2.png,image_box,image_box,False
+0.902941,Scorpaena scrofa,Scorpaena scrofa_image_536_box0.png,Scorpaena scrofa_image_572_box1.png,image_box,image_box,False
+0.90293837,Diplodus vulgaris,Diplodus vulgaris_image_212_box1.png,Diplodus vulgaris_image_669_box3.png,image_box,image_box,False
+0.9029362,Euthynnus alletteratus,Euthynnus alletteratus_image_506_box1.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.9029126,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.90289927,Botus podas,Botus podas_image_450_box2.png,Botus podas_image_465_box6.png,image_box,image_box,False
+0.9028938,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_459_box0.png,image_box,image_box,False
+0.90286434,Oblada melanura,Oblada melanura_image_197_box1.png,Oblada melanura_image_379_box9.png,image_box,image_box,False
+0.9028584,Pagrus pagrus,Pagrus pagrus_image_1214_box0.png,Pagrus pagrus_image_239_box0.png,image_box,image_box,False
+0.90285444,Trachurus trachurus,Trachurus trachurus_image_1157_box3.png,Trachurus trachurus_image_729_box8.png,image_box,image_box,False
+0.902831,Dentex dentex,Dentex dentex_image_1024_box0.png,Dentex dentex_image_1200_box0.png,image_box,image_box,False
+0.90281034,Trachinus draco,Trachinus draco_image_521_box1.png,Trachinus draco_image_570_box9.png,image_box,image_box,False
+0.9027847,Balistes capriscus,Balistes capriscus_image_1313_box2.png,Balistes capriscus_image_406_box2.png,image_box,image_box,False
+0.90277314,Balistes capriscus,Balistes capriscus_image_1345_box0.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.9027719,Diplodus annularis,Diplodus annularis_image_1051_box6.png,Diplodus annularis_image_1289_box1.png,image_box,image_box,False
+0.9027612,Scomber scombrus,445247910_original_segmented.jpg,ssc2_jpg.rf.4db826da7c44fbe060dbca4177815ba6.jpg,original_segmented,roboflow_like,False
+0.9027532,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_342_box0.png,image_box,image_box,False
+0.90274364,Balistes capriscus,Balistes capriscus_image_410_box2.png,Balistes capriscus_image_411_box3.png,image_box,image_box,False
+0.90265656,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.90265524,Boops boops,Boops boops_image_465_box12.png,Boops boops_image_571_box12.png,image_box,image_box,False
+0.90265155,Seriola dumerili,Seriola dumerili_image_1088_box0.png,Seriola dumerili_image_496_box2.png,image_box,image_box,False
+0.9026365,Pagrus pagrus,Pagrus pagrus_image_1220_box0.png,Pagrus pagrus_image_660_box4.png,image_box,image_box,False
+0.90261257,Boops boops,Boops boops_image_420_box11.png,Boops boops_image_465_box11.png,image_box,image_box,False
+0.90259206,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.9025842,Symphodus doderleini,Symphodus doderleini_image_199_box10.png,Symphodus doderleini_image_199_box2.png,image_box,image_box,True
+0.9025319,Spicara maena,originhghal_box1.png,orignfgginal_box0.png,other_box,other_box,False
+0.9024811,Trachinus draco,Trachinus draco_image_1390_box8.png,Trachinus draco_image_521_box1.png,image_box,image_box,False
+0.90247923,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_546_box2.png,image_box,image_box,False
+0.90247357,Balistes capriscus,Balistes capriscus_image_1345_box0.png,Balistes capriscus_image_756_box0.png,image_box,image_box,False
+0.9024582,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_1252_box3.png,image_box,image_box,False
+0.9024351,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_1376_box2.png,image_box,image_box,False
+0.9024145,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_203_box5.png,image_box,image_box,False
+0.9024085,Diplodus vulgaris,Diplodus vulgaris_image_1376_box2.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.9023729,Balistes capriscus,Balistes capriscus_image_410_box2.png,Balistes capriscus_image_794_box0.png,image_box,image_box,False
+0.90230083,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.9022807,Loligo vulgaris,Loligo vulgaris_image_492_box2.png,Loligo vulgaris_image_577_box2.png,image_box,image_box,False
+0.90226436,Balistes capriscus,Balistes capriscus_image_1157_box2.png,Balistes capriscus_image_344_box0.png,image_box,image_box,False
+0.90222174,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_344_box0.png,image_box,image_box,False
+0.90219223,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1252_box3.png,Spondyliosoma cantharus_image_207_box1.png,image_box,image_box,False
+0.9021728,Spicara maena,larghhhe_box2.png,orignfgginal_box0.png,other_box,other_box,False
+0.90210927,Trachinus radiatus,Trachinus radiatus_image_414_box0.png,Trachinus radiatus_image_726_box3.png,image_box,image_box,False
+0.9021051,Euthynnus alletteratus,Euthynnus alletteratus_image_1071_box2.png,Euthynnus alletteratus_image_1118_box0.png,image_box,image_box,False
+0.902098,Euthynnus alletteratus,Euthynnus alletteratus_image_1367_box11.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.90209115,Diplodus annularis,Diplodus annularis_image_1053_box9.png,Diplodus annularis_image_1057_box1.png,image_box,image_box,False
+0.90206826,Spicara maena,originsegwsal_box0.png,sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg,other_box,roboflow_like,False
+0.9020564,Sparus aurata,sa3_jpeg.rf.da1101354924685a09492306e510e246.jpg,Sparus aurata_image_1162_box1.png,roboflow_like,image_box,False
+0.90205604,Spondyliosoma cantharus,Spondyliosoma cantharus_image_201_box1.png,Spondyliosoma cantharus_image_495_box0.png,image_box,image_box,False
+0.90204495,Trachinus draco,Trachinus draco_image_1306_box32.png,Trachinus draco_image_1390_box8.png,image_box,image_box,False
+0.90203476,Auxis rochei,Auxis rochei_image_1403_box1.png,Auxis rochei_image_435_box19.png,image_box,image_box,False
+0.902018,Trachinus draco,Trachinus draco_image_142_box15.png,Trachinus draco_image_521_box1.png,image_box,image_box,False
+0.90201163,Sparus aurata,472035923_original_segmented.jpg,largthsrthe_box0.png,original_segmented,other_box,False
+0.90200573,Scomber scombrus,468279605_original_segmented.jpg,472924112_original_segmented.jpg,original_segmented,original_segmented,False
+0.90199304,Symphodus doderleini,larggfege_box0.png,sd2_jpg.rf.1c4abcedf9f49457e0aea31f78d0646d.jpg,other_box,roboflow_like,False
+0.9019698,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_488_box3.png,image_box,image_box,False
+0.9019592,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_950_box3.png,image_box,image_box,False
+0.90195394,Balistes capriscus,Balistes capriscus_image_1023_box2.png,Balistes capriscus_image_344_box0.png,image_box,image_box,False
+0.9019002,Diplodus annularis,Diplodus annularis_image_1052_box14.png,Diplodus annularis_image_1067_box2.png,image_box,image_box,False
+0.9018931,Euthynnus alletteratus,Euthynnus alletteratus_image_1118_box0.png,Euthynnus alletteratus_image_512_box1.png,image_box,image_box,False
+0.9018634,Coryphaena hippurus,Coryphaena hippurus_image_1143_box2.png,Coryphaena hippurus_image_517_box0.png,image_box,image_box,False
+0.90183926,Pagellus erythrinus,Pagellus erythrinus_image_1324_box5.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False
+0.9018296,Balistes capriscus,Balistes capriscus_image_339_box2.png,Balistes capriscus_image_406_box2.png,image_box,image_box,False
+0.90177125,Spondyliosoma cantharus,Spondyliosoma cantharus_image_1203_box1.png,Spondyliosoma cantharus_image_1214_box1.png,image_box,image_box,False
+0.90176564,Diplodus annularis,Diplodus annularis_image_1044_box31.png,Diplodus annularis_image_1052_box14.png,image_box,image_box,False
+0.90176034,Sciaena umbra,Scaena Umbra_image_1364_box1.png,Scaena Umbra_image_1370_box3.png,image_box,image_box,False
+0.90174365,Sparus aurata,origrgrgrinal_box0.png,Sparus aurata_image_1253_box0.png,other_box,image_box,False
+0.9017203,Pagellus erythrinus,Pagellus erythrinus_image_1163_box6.png,Pagellus erythrinus_image_1360_box1.png,image_box,image_box,False
+0.9016894,Balistes capriscus,Balistes capriscus_image_411_box3.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.9016858,Oblada melanura,Oblada melanura_image_1332_box0.png,Oblada melanura_image_437_box3.png,image_box,image_box,False
+0.90167475,Sparus aurata,472035923_original_segmented.jpg,originajtyjhtrl_box0.png,original_segmented,other_box,False
+0.90167165,Euthynnus alletteratus,Euthynnus alletteratus_image_166_box1.png,Euthynnus alletteratus_image_903_box1.png,image_box,image_box,False
+0.9016206,Oblada melanura,Oblada melanura_image_437_box4.png,Oblada melanura_image_463_box7.png,image_box,image_box,False
+0.90159285,Pagrus pagrus,Pagrus pagrus_image_342_box0.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.90158284,Trachurus trachurus,Trachurus trachurus_image_12_box0.png,Trachurus trachurus_image_352_box3.png,image_box,image_box,False
+0.90157837,Diplodus annularis,Diplodus annularis_image_1276_box8.png,Diplodus annularis_image_1300_box17.png,image_box,image_box,False
+0.9015264,Pagrus pagrus,Pagrus pagrus_image_313_box2.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.9015142,Scomber scombrus,459082273_original_segmented.jpg,468279605_original_segmented.jpg,original_segmented,original_segmented,False
+0.90150964,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_703_box4.png,image_box,image_box,False
+0.90148723,Oblada melanura,Oblada melanura_image_1037_box7.png,Oblada melanura_image_424_box19.png,image_box,image_box,False
+0.9014714,Trachurus trachurus,Trachurus trachurus_image_352_box4.png,Trachurus trachurus_image_731_box13.png,image_box,image_box,False
+0.9014619,Sparus aurata,462525237_original_segmented.jpg,origrgrgrinal_box0.png,original_segmented,other_box,False
+0.90146065,Serranus scriba,Serranus scriba_image_342_box14.png,Serranus scriba_image_505_box1.png,image_box,image_box,False
+0.9014278,Diplodus annularis,Diplodus annularis_image_103_box5.png,Diplodus annularis_image_1053_box9.png,image_box,image_box,False
+0.9014277,Spicara maena,originsegwsal_box0.png,sm4_jpg.rf.4f56bf24648a05ceaaf3851de47c6212.jpg,other_box,roboflow_like,False
+0.9014162,Sciaena umbra,428692706_original_segmented.jpg,su4_jpg.rf.9e50499a42cf1ef4e43393be4ee677b7.jpg,original_segmented,roboflow_like,False
+0.9013915,Sparus aurata,oriaerhginal_box0.png,orighhhinal_box0.png,other_box,other_box,False
+0.90137917,Trachinus draco,Trachinus draco_image_1115_box1.png,Trachinus draco_image_1390_box8.png,image_box,image_box,False
+0.90134937,Xyrichtys novacula,Xyrichtys novacula_image_462_box6.png,Xyrichtys novacula_image_570_box11.png,image_box,image_box,False
+0.9013326,Pagellus erythrinus,Pagellus erythrinus_image_1360_box1.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.901319,Symphodus doderleini,lagegerge_box0.png,sd2_jpg.rf.1c4abcedf9f49457e0aea31f78d0646d.jpg,other_box,roboflow_like,False
+0.9013045,Euthynnus alletteratus,Euthynnus alletteratus_image_479_box0.png,Euthynnus alletteratus_image_895_box2.png,image_box,image_box,False
+0.9012182,Diplodus vulgaris,Diplodus vulgaris_image_203_box8.png,Diplodus vulgaris_image_206_box2.png,image_box,image_box,False
+0.90119445,Auxis rochei,Auxis rochei_image_1403_box1.png,Auxis rochei_image_903_box2.png,image_box,image_box,False
+0.90119386,Diplodus vulgaris,Diplodus vulgaris_image_206_box2.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.9011447,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_742_box2.png,image_box,image_box,False
+0.90114295,Balistes capriscus,Balistes capriscus_image_344_box3.png,Balistes capriscus_image_824_box0.png,image_box,image_box,False
+0.90112996,Pagrus pagrus,Pagrus pagrus_image_1295_box0.png,Pagrus pagrus_image_669_box2.png,image_box,image_box,False
+0.9011223,Pagellus erythrinus,Pagellus erythrinus_image_1210_box1.png,Pagellus erythrinus_image_950_box5.png,image_box,image_box,False
+0.90112156,Dentex dentex,dd2_jpg.rf.22224d0bcbdd3d85ca2a0c464586b72f.jpg,Dentex dentex_image_1200_box0.png,roboflow_like,image_box,False
+0.9010935,Sparus aurata,Sparus aurata_image_1253_box0.png,Sparus aurata_image_454_box1.png,image_box,image_box,False
+0.9010507,Sarda sarda,origifawfnal_box0.png,origifawfnal_box5.png,other_box,other_box,True
+0.90099883,Diplodus vulgaris,Diplodus vulgaris_image_1121_box3.png,Diplodus vulgaris_image_1270_box5.png,image_box,image_box,False
+0.90087354,Sarda sarda,329694912_original_segmented.jpg,428326719_original_segmented.jpg,original_segmented,original_segmented,False
+0.9007985,Pagrus pagrus,Pagrus pagrus_image_604_box3.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.9007515,Pagrus pagrus,Pagrus pagrus_image_190_box1.png,Pagrus pagrus_image_371_box1.png,image_box,image_box,False
+0.9007508,Balistes capriscus,Balistes capriscus_image_1026_box0.png,Balistes capriscus_image_1157_box2.png,image_box,image_box,False
+0.9006958,Seriola dumerili,Seriola dumerili_image_1120_box0.png,Seriola dumerili_image_514_box6.png,image_box,image_box,False
+0.9006946,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1228_box3.png,image_box,image_box,False
+0.9006625,Diplodus sargus,Diplodus sargus_image_1265_box11.png,lajsfrsrge_box0.png,image_box,other_box,False
+0.9006223,Pagellus erythrinus,Pagellus erythrinus_image_420_box6.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9006083,Pagellus erythrinus,Pagellus acarne_image_24_box0.png,Pagellus erythrinus_image_823_box0.png,image_box,image_box,False
+0.9005984,Serranus scriba,Serranus scriba_image_115_box1.png,Serranus scriba_image_1399_box12.png,image_box,image_box,False
+0.9005775,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_420_box6.png,image_box,image_box,False
+0.90053165,Scorpaena scrofa,Scorpaena scrofa_image_1257_box2.png,Scorpaena scrofa_image_711_box1.png,image_box,image_box,False
+0.90053046,Boops boops,466111711_original_segmented.jpg,472528246_original_segmented.jpg,original_segmented,original_segmented,False
+0.9005243,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_289_box2.png,image_box,image_box,False
+0.9005166,Spicara maena,orifgetgginal_box1.png,sm2_jpg.rf.355e4fa86eb9236c0e2004a83a275406.jpg,other_box,roboflow_like,False
+0.900512,Euthynnus alletteratus,Euthynnus alletteratus_image_1100_box2.png,Euthynnus alletteratus_image_1118_box0.png,image_box,image_box,False
+0.90048885,Synodus saurus,Synodus saurus_image_1252_box1.png,Synodus saurus_image_1287_box1.png,image_box,image_box,False
+0.9004676,Diplodus annularis,Diplodus annularis_image_1057_box1.png,Diplodus annularis_image_1228_box3.png,image_box,image_box,False
+0.9004451,Euthynnus alletteratus,Euthynnus alletteratus_image_1150_box2.png,Euthynnus alletteratus_image_872_box2.png,image_box,image_box,False
+0.9004265,Pagrus pagrus,Pagrus pagrus_image_239_box0.png,Pagrus pagrus_image_665_box2.png,image_box,image_box,False
+0.9004203,Sarda sarda,428326719_original_segmented.jpg,origwfaawfinal_box0.png,original_segmented,other_box,False
+0.90040356,Oblada melanura,Oblada melanura_image_437_box0.png,Oblada melanura_image_472_box0.png,image_box,image_box,False
+0.9003681,Oblada melanura,Oblada melanura_image_1300_box10.png,Oblada melanura_image_437_box4.png,image_box,image_box,False
+0.90034604,Boops boops,472528246_original_segmented.jpg,bb4_jpg.rf.fd37f9b31f5f85e8cf3e835e4959a560.jpg,original_segmented,roboflow_like,False
+0.9003436,Auxis rochei,Auxis rochei_image_470_box1.png,Auxis rochei_image_903_box2.png,image_box,image_box,False
+0.9003179,Diplodus annularis,Diplodus annularis_image_1039_box0.png,Diplodus annularis_image_1054_box0.png,image_box,image_box,False
+0.90030444,Auxis rochei,Auxis rochei_image_1352_box2.png,Auxis rochei_image_1418_box0.png,image_box,image_box,False
+0.9002829,Diplodus vulgaris,Diplodus vulgaris_image_1059_box1.png,Diplodus vulgaris_image_821_box0.png,image_box,image_box,False
+0.9002471,Pagellus erythrinus,Pagellus erythrinus_image_459_box0.png,Pagellus erythrinus_image_571_box10.png,image_box,image_box,False
+0.90024245,Balistes capriscus,Balistes capriscus_image_1259_box1.png,Balistes capriscus_image_344_box8.png,image_box,image_box,False
+0.9002421,Auxis rochei,Auxis rochei_image_1150_box1.png,Auxis rochei_image_435_box19.png,image_box,image_box,False
+0.9002315,Scomber scombrus,445247910_original_segmented.jpg,Scomber scombrus_image_992_box0.png,original_segmented,image_box,False
+0.9002085,Dentex dentex,Dentex dentex_image_1159_box0.png,Dentex dentex_image_1250_box0.png,image_box,image_box,False
+0.9001736,Balistes capriscus,Balistes capriscus_image_1023_box0.png,Balistes capriscus_image_824_box3.png,image_box,image_box,False
+0.90016246,Boops boops,Boops boops_image_33_box0.png,Boops boops_image_680_box0.png,image_box,image_box,False
+0.90011895,Diplodus annularis,Diplodus annularis_image_1289_box1.png,Diplodus annularis_image_206_box6.png,image_box,image_box,False
+0.90009695,Pagellus erythrinus,Pagellus acarne_image_1115_box0.png,Pagellus erythrinus_image_668_box5.png,image_box,image_box,False
+0.9000736,Pagellus erythrinus,Pagellus erythrinus_image_1175_box7.png,Pagellus erythrinus_image_789_box0.png,image_box,image_box,False
+0.9000734,Oblada melanura,Oblada melanura_image_108_box6.png,Oblada melanura_image_437_box4.png,image_box,image_box,False
+0.9000671,Diplodus sargus,Diplodus sargus_image_1261_box0.png,Diplodus sargus_image_1268_box0.png,image_box,image_box,False
+0.9000657,Euthynnus alletteratus,Euthynnus alletteratus_image_1097_box0.png,Euthynnus alletteratus_image_1352_box0.png,image_box,image_box,False
+0.9000556,Euthynnus alletteratus,Euthynnus alletteratus_image_530_box5.png,Euthynnus alletteratus_image_887_box13.png,image_box,image_box,False
+0.9000439,Serranus scriba,Serranus scriba_image_1302_box4.png,Serranus scriba_image_1399_box12.png,image_box,image_box,False
+0.9000031,Pagellus erythrinus,Pagellus erythrinus_image_459_box0.png,Pagellus erythrinus_image_715_box0.png,image_box,image_box,False

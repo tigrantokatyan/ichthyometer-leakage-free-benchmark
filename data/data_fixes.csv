@@ -1,0 +1,4 @@
+filename,folder,action,reason
+Coris julis_image_1044_box25.png,Diplodus annularis,exclude,byte-identical to Coris julis/..._1043_box25 under a conflicting label (provisional: filename assumed correct)
+Pagellus erythrinus_image_1327_box1.png,Seriola dumerili,exclude,byte-identical to the Pagellus erythrinus copy under a conflicting label (provisional: filename assumed correct)
+Trachinus radiatus_image_1217_box2.png,Trachinus radiatus,exclude,byte-identical duplicate of _image_1203_box2
