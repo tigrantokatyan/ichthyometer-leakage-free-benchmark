@@ -150,14 +150,13 @@ The scripts overwrite the files in `results/`. With matching embeddings, `git di
 
 ## Citation
 
-If you use the split files or results, please cite the original work (above) and this repository (see [`CITATION.cff`](CITATION.cff)):
+If you use the split files or results, please cite the original work (above) and our paper:
 
 > T. Tokatyan, S. Sardaryan, and S. Kumar, "Few-Shot Species Classification from Angler Photographs: A Reproducibility Audit and Leakage-Free Benchmark," manuscript, American University of Armenia, 2026.
 
 ## Licence
 
-- Code (`scripts/`): [MIT](LICENSE).
-- Data and result files (`data/`, `results/`, `embeddings/expected_hashes.csv`): [CC BY 4.0](LICENSE-DATA).
+- Everything in this repository: [MIT](LICENSE).
 - The images belong to the original authors and are subject to the licence of the [original repository](https://github.com/AtalaIA-DT/Ichthyometer).
 
 ## Acknowledgements
