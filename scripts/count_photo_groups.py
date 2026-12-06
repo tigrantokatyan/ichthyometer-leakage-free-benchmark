@@ -2,7 +2,7 @@ r"""Photo-group counts on the 909 crops used (data_fixes.csv applied), before an
 
 Usage: python scripts/count_photo_groups.py
 
-"before" = photo_key from dataset_manifest.csv (image number for angler crops; a file-name heuristic
+"before" = photo_key from dataset_manifest.csv (image number for angler crops, a file-name heuristic
 for the other files). "v3" = group_T097 from dup_groups.csv (photo_key groups plus the 8 same-picture pairs).
 Also re-checks SSIM / dHash for the 8 same-picture pairs with the functions of imgsim.py.
 """

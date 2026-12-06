@@ -4,7 +4,7 @@ Usage: python scripts/dup_groups.py
 
 Rule: for each threshold T, every same-species pair of images (data_fixes.csv exclusions removed)
 whose DINOv2 ViT-L/14 padsq cosine is >= T is put in one photo group, together with the existing
-photo_key groups; groups are merged transitively (A~B and B~C -> one group of A, B, C).
+photo_key groups. Groups are merged transitively (A~B and B~C -> one group of A, B, C).
 Outputs:
   dup_groups.csv              species, filename, photo_key, group_T097 ... group_T090
   results/dup_edges.csv       every same-species pair with cosine >= the loosest threshold
@@ -83,7 +83,7 @@ for t in THRESHOLDS:
         g = {out[f"group_{tag(t)}"][row[f]] for f in files}
         seen.append(f"{name}: {'one group' if len(g) == 1 else f'{len(g)} groups'}")
     lines.append(f"T={t}: {len(e)} pairs >= T ({len(new)} not already sharing a photo_key), "
-                 f"{len(imgs)} images linked | " + "; ".join(seen))
+                 f"{len(imgs)} images linked | " + ", ".join(seen))
 
 out.to_csv(f"data/dup_groups{SUFFIX}.csv", index=False)
 edges.drop(columns=["i", "j"]).to_csv(f"results/dup_edges{SUFFIX}.csv", index=False)
@@ -107,7 +107,7 @@ for n, (r, es) in enumerate(sorted(clusters.items(), key=lambda kv: -max(e.cos f
 open(f"results/dup_clusters{SUFFIX}.txt", "w", encoding="utf-8").write("\n".join(report))
 
 print("\n".join(lines))
-print(f"\n{len(clusters)} clusters at T={min(THRESHOLDS)}; sizes: "
+print(f"\n{len(clusters)} clusters at T={min(THRESHOLDS)}, sizes: "
       f"{dict(sorted(collections.Counter(len({e.file_a for e in es} | {e.file_b for e in es}) for es in clusters.values()).items()))}")
 pd.DataFrame(summary).to_csv(f"results/dup_groups_summary{SUFFIX}.csv", index=False)
 print(f"wrote data/dup_groups{SUFFIX}.csv, results/dup_edges{SUFFIX}.csv, results/dup_clusters{SUFFIX}.txt")

@@ -3,11 +3,11 @@
 Usage: python scripts/imgsim.py
 
 For each pair in results/neardup_pairs/index.csv: both crops are padded to square (same pad_to_square as
-the embeddings), converted to greyscale and resized to 128x128; then
+the embeddings), converted to greyscale and resized to 128x128, then
   ssim      : structural similarity (Gaussian window, sigma 1.5), best of original / horizontally flipped B
   dhash_bits: Hamming distance of 64-bit difference hashes (0 = identical), best of the two orientations
 plus file sizes, pixel sizes and photo ids from the file names. The pairs the researchers grouped by eye
-(cluster A: pairs 01, 23, 24, 30; cluster B: 09, 10, 15) are marked.
+(cluster A: pairs 01, 23, 24, 30, cluster B: 09, 10, 15) are marked.
 """
 import re, pathlib
 import numpy as np, pandas as pd

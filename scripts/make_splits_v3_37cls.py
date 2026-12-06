@@ -2,8 +2,8 @@ r"""splits v3 without Trachinus araneus (37 classes), for comparison with the ba
 
 Usage: python scripts/make_splits_v3_37cls.py
 
-The base paper's reported confusion matrix (Fig. 3, p. 634) contains 37 classes; T. araneus, present in
-the release, does not appear. This file is splits_v3.csv with every T. araneus row removed; all other
+The base paper's reported confusion matrix (Fig. 3, p. 634) contains 37 classes. T. araneus, present in
+the release, does not appear. This file is splits_v3.csv with every T. araneus row removed. All other
 assignments are unchanged (8 test images per class, 296 per seed).
 """
 import pandas as pd

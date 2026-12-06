@@ -2,8 +2,8 @@
 
 Usage: python scripts/by_source.py [embedding names...] [splits file]  (defaults: the 4 padded backbones, splits_v3.csv)
 
-Same classifier as baseline.py (grouped split, prototypes from train, 38-way nearest prototype on test);
-the test predictions are then split by image source (`scheme` in dataset_manifest.csv):
+Same classifier as baseline.py (grouped split, prototypes from train, 38-way nearest prototype on test).
+The test predictions are then split by image source (`scheme` in dataset_manifest.csv):
   image_box : authors' angler photos (`<species>_image_<n>_box<k>`)
   web_like  : original_segmented, roboflow_like, other_box, other
   image_box_mixed : image_box test images of species that also have web-like images

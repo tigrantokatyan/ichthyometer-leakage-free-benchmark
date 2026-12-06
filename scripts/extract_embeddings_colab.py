@@ -9,7 +9,7 @@ Runs, in order:
 All 912 crops in data/dataset_manifest.csv order, float32, not normalised.
 _raw   = the model's standard preprocessing.
 _padsq = pad_to_square (median border colour) first. For the CLIP-family models the
-         standard preprocessing then follows; for DINOv2 the padded square is resized
+         standard preprocessing then follows. For DINOv2 the padded square is resized
          straight to 224x224 (no 256->224 centre-crop) so the whole fish stays visible.
 
 Writes embeddings/<name>.npy and .json, and embeddings_out.zip with the same files for download.

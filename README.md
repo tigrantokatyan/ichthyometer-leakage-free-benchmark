@@ -12,7 +12,7 @@ The original code and data are at [AtalaIA-DT/Ichthyometer](https://github.com/A
 - **Reference results** for four frozen image encoders (OpenCLIP ViT-H/14, BioCLIP, BioCLIP 2, DINOv2 ViT-L/14) with a nearest-prototype cosine classifier, including the effect of padding the crops to a square, the effect of a naive per-image split, few-shot addition of 10 held-out species, and unknown-species detection.
 - **All scripts** that produced the splits, the dataset audit and the results.
 
-Main results (splits v3, 38 categories, mean ± std over 5 split seeds; 5-shot and AUROC: mean ± std over 50 runs):
+Main results (splits v3, 38 categories, mean ± std over 5 split seeds, 5-shot and AUROC: mean ± std over 50 runs):
 
 | Backbone | Accuracy, padded (%) | Accuracy, centre-crop (%) | 5-shot new species (%) | Unknown-species AUROC |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ All tables are in [`results/main_results_v3.md`](results/main_results_v3.md).
 ```
 data/        dataset manifest, excluded files, split files and photo groups
 scripts/     all code (run from the repository root)
-results/     result files; results/v3 = final results, results/dupsens = duplicate-grouping sensitivity,
+results/     result files: results/v3 = final results, results/dupsens = duplicate-grouping sensitivity,
              files directly in results/ = splits v2 ("before" reference) and the dataset audit
 embeddings/  expected hashes of the 8 embedding files (the embeddings themselves are not included)
 ```
@@ -39,7 +39,7 @@ embeddings/  expected hashes of the 8 embedding files (the embeddings themselves
 |---|---|
 | `data/dataset_manifest.csv` | the 912 crops: category (folder), file name, file-name scheme, photo key (crops of the same photograph share a key) |
 | `data/data_fixes.csv` | 3 byte-identical duplicate files that are excluded (2 of them sit in a different category than their copy) |
-| `data/splits_v3.csv` | **canonical splits**: 5 seeds; column `grouped` = photo-grouped split (train/val/test), column `naive` = per-image split (only for the leakage comparison) |
+| `data/splits_v3.csv` | **canonical splits**: 5 seeds, column `grouped` = photo-grouped split (train/val/test), column `naive` = per-image split (only for the leakage comparison) |
 | `data/splits_v3_37cls.csv` | splits v3 without *Trachinus araneus* (the 37 classes of the base paper's confusion matrix) |
 | `data/splits.csv` | splits v2: photo groups only, before the 8 same-picture pairs were merged ("before" reference) |
 | `data/dup_groups.csv`, `data/splits_T0*.csv` | photo groups and splits after merging same-category pairs with DINOv2 cosine ≥ T (T = 0.97 gives splits v3) |
@@ -73,7 +73,7 @@ pip install -r requirements.txt
 
 ### 3. Extract the embeddings (GPU, e.g. Google Colab T4)
 
-The embeddings are not included; regenerate them with a GPU. On Google Colab (Runtime → Change runtime type → T4 GPU):
+The embeddings are not included. Regenerate them with a GPU. On Google Colab (Runtime → Change runtime type → T4 GPU):
 
 ```python
 # Cell 1, then restart the session (Runtime → Restart session)
@@ -118,19 +118,29 @@ From the repository root:
 
 ```bash
 # baselines: 4 backbones x 2 preprocessings (raw = centre-crop, padsq = padded to square)
-for e in clip_vith14 bioclip bioclip2 dinov2_vitl14; do
-  for v in raw padsq; do python scripts/baseline.py ${e}_${v}; done
+for e in clip_vith14 bioclip bioclip2 dinov2_vitl14
+do
+  for v in raw padsq
+  do
+    python scripts/baseline.py ${e}_${v}
+  done
 done
 # 37-class comparison
-for e in clip_vith14 bioclip bioclip2 dinov2_vitl14; do python scripts/baseline.py ${e}_padsq splits_v3_37cls.csv; done
+for e in clip_vith14 bioclip bioclip2 dinov2_vitl14
+do
+  python scripts/baseline.py ${e}_padsq splits_v3_37cls.csv
+done
 # few-shot and unknown-species detection
-for e in clip_vith14 bioclip bioclip2 dinov2_vitl14; do python scripts/fewshot.py ${e}_padsq; done
+for e in clip_vith14 bioclip bioclip2 dinov2_vitl14
+do
+  python scripts/fewshot.py ${e}_padsq
+done
 # accuracy by image source, then all tables
 python scripts/by_source.py
 python scripts/summarize_v3.py
 ```
 
-The scripts overwrite the files in `results/`. With matching embeddings, `git diff results/` shows no change in the CSV files; the JSON files change only in their date and commit fields. Example: `scripts/baseline.py clip_vith14_padsq` gives 71.6 ± 1.7% over the 5 seeds.
+The scripts overwrite the files in `results/`. With matching embeddings, `git diff results/` shows no change in the CSV files, and the JSON files change only in their date and commit fields. Example: `scripts/baseline.py clip_vith14_padsq` gives 71.6 ± 1.7% over the 5 seeds.
 
 **Splits.** The split files are provided, so regenerating them is optional. To rebuild them: `scripts/make_splits.py` (v2), `scripts/dup_groups.py` (needs the DINOv2 embeddings), `scripts/make_splits_dup.py` (v3 and the sensitivity splits), `scripts/make_splits_v3_37cls.py`. The CLIP-defined control groups come from `python scripts/dup_groups.py clip_vith14_padsq 0.90 0.935` followed by `python scripts/make_splits_dup.py dup_groups_clip.csv`. Splits from other thresholds are evaluated with e.g. `python scripts/baseline.py dinov2_vitl14_padsq splits_T090.csv` (results go to `results/dupsens/`), and summarised with `scripts/dup_sensitivity.py`.
 

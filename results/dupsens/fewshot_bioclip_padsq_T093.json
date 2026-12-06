@@ -1,5 +1,5 @@
 {
-  "method": "frozen embeddings, nearest prototype; 10 held-out species, 28 known; AUROC of max cosine to known prototypes; held-out added as prototypes from k grouped-train images",
+  "method": "frozen embeddings, nearest prototype, 10 held-out species, 28 known. AUROC of max cosine to known prototypes. Held-out added as prototypes from k grouped-train images",
   "embeddings": "bioclip_padsq",
   "splits": "splits_T093.csv",
   "embeddings_sha256": "344a3e1e809f288ecee87a59c1fd51e7cecfbc8b69776571ceefc7c3a5b82194",
@@ -21,7 +21,7 @@
     "Octopus vulgaris",
     "Sepia officinalis"
   ],
-  "partition_design": "balanced: each of 35 eligible species held out 2 or 3 times, never twice in one partition; same partitions for every split seed and backbone",
+  "partition_design": "balanced: each of 35 eligible species held out 2 or 3 times, never twice in one partition. Same partitions for every split seed and backbone",
   "partition_seed": 0,
   "partitions": [
     [

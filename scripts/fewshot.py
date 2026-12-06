@@ -3,15 +3,15 @@
 Usage: python scripts/fewshot.py <embedding name> [splits file, default splits_v3.csv]
 
 For each split seed (5) x hold-out partition (10):
-  - hold out 10 species (never the mixed-name classes); the other 28 are "known"
+  - hold out 10 species (never the mixed-name classes), the other 28 are "known"
   - known prototypes = mean of each known class's grouped TRAIN images
-  - AUROC: score = max cosine to known prototypes; positives = known-class grouped
+  - AUROC: score = max cosine to known prototypes, positives = known-class grouped
     TEST images, negatives = held-out-class grouped TEST images. Reported with all
     held-out negatives and with held-out cephalopod test images removed.
   - few-shot: add each held-out species as a prototype from k images of its grouped
-    TRAIN split (k = 1, 5: several random draws; k = "all": every train image, one run),
+    TRAIN split (k = 1, 5: several random draws, k = "all": every train image, one run),
     then 38-way nearest-prototype classification of the whole grouped TEST split.
-Nothing is tuned; val is not used.
+Nothing is tuned and val is not used.
 """
 import sys, json, hashlib, subprocess, datetime, pathlib
 import numpy as np, pandas as pd
@@ -31,7 +31,7 @@ Xn = X / np.linalg.norm(X, axis=1, keepdims=True)
 row = {(s, f): i for i, (s, f) in enumerate(zip(man.species, man.filename))}
 classes = sorted(man.species.unique())
 cidx = {c: k for k, c in enumerate(classes)}
-SPLITS = sys.argv[2] if len(sys.argv) > 2 else "splits_v3.csv"  # canonical splits; splits.csv = v2 reference
+SPLITS = sys.argv[2] if len(sys.argv) > 2 else "splits_v3.csv"  # canonical splits (splits.csv = v2 reference)
 OUT, TAG = {"splits_v3.csv": ("results/v3", ""), "splits.csv": ("results", "")}.get(
     SPLITS, ("results/dupsens", "_" + pathlib.Path(SPLITS).stem.removeprefix("splits_")))
 splits = pd.read_csv(f"data/{SPLITS}")
@@ -43,7 +43,7 @@ PARTITION_SEED = 0
 
 def balanced_partitions(species, n_parts, size, seed):
     """Random partitions where every species is held out equally often (100 slots / 35 species:
-    30 species 3 times, 5 species 2 times; which ones is random) and never twice in one partition.
+    30 species 3 times, 5 species 2 times, which ones is random) and never twice in one partition.
     Rejection sampling: shuffle the 100 slots, cut into 10 blocks, retry until no block repeats a species."""
     rng = np.random.default_rng(seed)
     slots = n_parts * size
@@ -116,7 +116,7 @@ for seed, df in splits.groupby("seed"):
 
 res = pd.DataFrame(runs)
 metrics = ["auroc_all", "auroc_noceph", "acc_new", "acc_old", "acc_overall"]
-# one unit = (seed, partition); shot draws are averaged inside a unit first
+# one unit = (seed, partition). Shot draws are averaged inside a unit first
 units = res.groupby(["k", "seed", "partition"])[metrics].mean().reset_index()
 summary = units.groupby("k")[metrics].agg(["mean", "std"])
 summary = summary.reindex(["1", "5", "all"])
@@ -137,13 +137,13 @@ pathlib.Path(OUT).mkdir(parents=True, exist_ok=True)
 res.to_csv(f"{OUT}/fewshot_{NAME}{TAG}_runs.csv", index=False)
 summary.to_csv(f"{OUT}/fewshot_{NAME}{TAG}_summary.csv")
 commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
-json.dump(dict(method="frozen embeddings, nearest prototype; 10 held-out species, 28 known; "
-                      "AUROC of max cosine to known prototypes; held-out added as prototypes from k grouped-train images",
+json.dump(dict(method="frozen embeddings, nearest prototype, 10 held-out species, 28 known. "
+                      "AUROC of max cosine to known prototypes. Held-out added as prototypes from k grouped-train images",
                embeddings=NAME, splits=SPLITS, embeddings_sha256=meta["embeddings_sha256"],
                n_heldout=N_HELDOUT, n_partitions=N_PARTITIONS, n_draws=N_DRAWS, shots=list(SHOTS) + ["all"],
                excluded_from_holdout=sorted(MIXED_NAME), cephalopods=sorted(CEPHALOPODS),
                partition_design="balanced: each of 35 eligible species held out 2 or 3 times, never twice in "
-                                "one partition; same partitions for every split seed and backbone",
+                                "one partition. Same partitions for every split seed and backbone",
                partition_seed=PARTITION_SEED, partitions=partitions, times_held_out=times_held,
                std_over="50 units = 5 split seeds x 10 partitions (draws averaged within a unit)",
                git_commit=commit, date=datetime.datetime.now().isoformat()),

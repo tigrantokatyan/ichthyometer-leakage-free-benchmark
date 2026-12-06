@@ -1,7 +1,7 @@
 """Compare the 8 embedding files with the published hashes in embeddings/expected_hashes.csv.
 
 The hash is the SHA-256 of the raw float32 array bytes (hashlib.sha256(X.tobytes())), not of the .npy file.
-An exact match is expected only in the extraction environment described in the README; elsewhere the
+An exact match is expected only in the extraction environment described in the README. Elsewhere the
 last bits of the floats may differ, and the tolerant check in the README applies.
 
 Usage: python scripts/verify_embeddings.py

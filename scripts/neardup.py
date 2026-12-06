@@ -8,7 +8,7 @@ Outputs:
   results/neardup_counts.csv      pairs above each threshold, per backbone, seed and pair type
   results/neardup_candidates.csv  every distinct cross-split pair (any seed) with both cosines
   results/neardup_pairs/pair_XX.png  top candidates side by side, for checking by eye
-A high score is only a candidate; nothing here decides that two images are duplicates.
+A high score is only a candidate. Nothing here decides that two images are duplicates.
 """
 import json, hashlib, pathlib, shutil
 import numpy as np, pandas as pd

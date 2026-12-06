@@ -1,7 +1,7 @@
 r"""Recompute every number used in paper/main.tex and its tables from the results files.
 
 Usage: python scripts/check_claims.py
-Prints one line per quantity; paper/claims_check.md refers to these lines. Nothing is written.
+Prints one line per quantity. Nothing is written.
 """
 import json
 import numpy as np, pandas as pd
@@ -30,7 +30,7 @@ print("folders", man.species.nunique(), "| crops per folder", sorted(man.groupby
       "| total", len(man), "| retained", len(kept))
 print("schemes (retained)", kept.scheme.value_counts().to_dict())
 web = kept[kept.scheme != "image_box"]
-print("web-like crops", len(web), "in", web.species.nunique(), "categories; other_box+other =",
+print("web-like crops", len(web), "in", web.species.nunique(), "categories, other_box+other =",
       int((web.scheme == "other_box").sum() + (web.scheme == "other").sum()))
 print("photo groups", json.load(open("results/photo_group_counts.json")))
 asp = [max(Image.open(f"dataset/{s}/{f}").size) / min(Image.open(f"dataset/{s}/{f}").size) for s, f in zip(man.species, man.filename)]
@@ -53,11 +53,14 @@ print("v3 per class: train", c.train.min(), "-", c.train.max(), "| val", c.val.m
 print("\n== baseline (std over 5 seeds) ==")
 gain = {}
 for n in BB:
-    r, _ = acc(f"{n}_raw"); p, pb = acc(f"{n}_padsq")
-    nv, _ = acc(f"{n}_padsq", "naive"); rn, _ = acc(f"{n}_raw", "naive")
+    r, _ = acc(f"{n}_raw")
+    p, pb = acc(f"{n}_padsq")
+    nv, _ = acc(f"{n}_padsq", "naive")
+    rn, _ = acc(f"{n}_raw", "naive")
     f1p = 100 * pb.macro_f1
     gain[n] = (p - r).mean()
-    d = nv - p; dr = rn - r
+    d = nv - p
+    dr = rn - r
     print(f"{n:14s} padsq {ms(p)} | raw {ms(r)} | gain {gain[n]:+.1f} | macroF1 padsq {f1p.mean():.1f} | "
           f"naive padsq {ms(nv)} gap {d.mean():+.1f} ({d.min():+.1f}..{d.max():+.1f}) | raw gap {dr.mean():+.1f} | n_test {sorted(pb.n_test.unique())}")
     a37, b37 = acc(f"{n}_padsq_37cls")
@@ -65,11 +68,13 @@ for n in BB:
 for v in ("raw", "padsq"):
     a, _ = acc(f"clip_vith14_{v}_adapter")
     print(f"adapter {v}: {ms(a)}")
-a37, _ = acc("clip_vith14_padsq_adapter_37cls"); print(f"adapter padsq 37 classes: {ms(a37)}")
+a37, _ = acc("clip_vith14_padsq_adapter_37cls")
+print(f"adapter padsq 37 classes: {ms(a37)}")
 
 print("\n== few-shot / AUROC (std over 50 runs) ==")
 for n in BB:
-    f = pd.read_csv(f"{V3}/fewshot_{n}_padsq_runs.csv"); f["k"] = f.k.astype(str)
+    f = pd.read_csv(f"{V3}/fewshot_{n}_padsq_runs.csv")
+    f["k"] = f.k.astype(str)
     u = f.groupby(["k", "seed", "partition"])[["acc_new", "acc_old", "auroc_all", "auroc_noceph"]].mean() * 1
     g = lambda k, col, sc=100, nd=1: ms(sc * u.loc[k][col], nd)
     k1, k5, ka = (100 * u.loc[k].acc_new.mean() for k in ("1", "5", "all"))
@@ -77,7 +82,7 @@ for n in BB:
           f"old k1 {100*u.loc['1'].acc_old.mean():.1f} k5 {100*u.loc['5'].acc_old.mean():.1f} all {100*u.loc['all'].acc_old.mean():.1f} | "
           f"AUROC {g('all','auroc_all',1,3)} noceph {g('all','auroc_noceph',1,3)} | runs {len(u.loc['all'])}")
 
-print("\n== by source (5 seeds; BioCLIP 2 - CLIP paired) ==")
+print("\n== by source (5 seeds, BioCLIP 2 - CLIP paired) ==")
 r = pd.read_csv(f"{V3}/by_source_runs.csv")
 w = r.pivot_table(index=["embeddings", "seed"], columns="group", values="acc")
 for n in BB:

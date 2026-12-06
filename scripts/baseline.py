@@ -12,7 +12,7 @@ assert len(man) == X.shape[0] == 912
 
 Xn = X / np.linalg.norm(X, axis=1, keepdims=True)
 row = {(s, f): i for i, (s, f) in enumerate(zip(man.species, man.filename))}
-SPLITS = sys.argv[2] if len(sys.argv) > 2 else "splits_v3.csv"  # canonical splits; splits.csv = v2 reference
+SPLITS = sys.argv[2] if len(sys.argv) > 2 else "splits_v3.csv"  # canonical splits (splits.csv = v2 reference)
 OUT, TAG = {"splits_v3.csv": ("results/v3", ""), "splits.csv": ("results", ""),
             "splits_v3_37cls.csv": ("results/v3", "_37cls")}.get(
     SPLITS, ("results/dupsens", "_" + pathlib.Path(SPLITS).stem.removeprefix("splits_")))

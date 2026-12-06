@@ -6,7 +6,7 @@ Same procedure as make_splits.py (5 seeds, 12/4/8 per class, data_fixes.csv appl
 stream), except that the grouping key is a group_T* column of dup_groups.csv instead of photo_key.
 Writes splits_T097.csv ... splits_T090.csv, and splits_v3.csv (= splits_T097.csv, the canonical splits
 since 20 Nov 2026: photo groups plus the 8 same-picture pairs). splits.csv (T = none, splits v2) is left
-unchanged as the "before" reference; this script checks that plain photo_key reproduces it exactly.
+unchanged as the "before" reference. This script checks that plain photo_key reproduces it exactly.
 Another groups file (e.g. dup_groups_clip.csv) writes splits_T090clip.csv etc. and no splits_v3.csv.
 """
 import sys, csv, random, collections
