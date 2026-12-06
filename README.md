@@ -152,7 +152,7 @@ The scripts overwrite the files in `results/`. With matching embeddings, `git di
 
 If you use the split files or results, please cite the original work (above) and our paper:
 
-> T. Tokatyan, S. Sardaryan, and S. Kumar, "Few-Shot Species Classification from Angler Photographs: A Reproducibility Audit and Leakage-Free Benchmark," manuscript, American University of Armenia, 2026.
+> T. Tokatyan, S. Sardaryan, and S. Kumar, "Species Classification for Angler Catch Reporting: A Reproducibility Audit and Leakage-Free Benchmark," manuscript, American University of Armenia, 2026.
 
 ## Licence
 

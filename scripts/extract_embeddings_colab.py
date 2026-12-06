@@ -11,11 +11,14 @@ _raw   = the model's standard preprocessing.
 _padsq = pad_to_square (median border colour) first. For the CLIP-family models the
          standard preprocessing then follows. For DINOv2 the padded square is resized
          straight to 224x224 (no 256->224 centre-crop) so the whole fish stays visible.
+_padwhite = the same as _padsq, but padded with white (255, 255, 255). Only extracted
+         when asked for with --variants (padding-colour ablation).
 
 Writes embeddings/<name>.npy and .json, and embeddings_out.zip with the same files for download.
 Check the result with: python scripts/verify_embeddings.py
 
-Usage (Colab, from the repository root): python scripts/extract_embeddings_colab.py [--data dataset] [--only clip ...]
+Usage (Colab, from the repository root):
+  python scripts/extract_embeddings_colab.py [--data dataset] [--only clip ...] [--variants raw padsq padwhite]
 """
 import argparse, datetime, hashlib, json, pathlib, platform, zipfile
 import numpy as np, pandas as pd, torch
@@ -31,10 +34,16 @@ MANIFEST = "data/dataset_manifest.csv"
 IMAGENET_MEAN, IMAGENET_STD = (0.485, 0.456, 0.406), (0.229, 0.224, 0.225)
 
 
-def pad_to_square(img):
-    a = np.asarray(img)
-    border = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
-    fill = tuple(int(v) for v in np.median(border, axis=0))
+WHITE = (255, 255, 255)
+PAD_TEXT = dict(padsq="pad to square with median border colour", padwhite="pad to square with white (255, 255, 255)")
+
+
+def pad_to_square(img, fill=None):
+    """fill=None: median colour of the crop's border pixels (padsq). Otherwise the given RGB colour."""
+    if fill is None:
+        a = np.asarray(img)
+        border = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
+        fill = tuple(int(v) for v in np.median(border, axis=0))
     w, h = img.size
     s = max(w, h)
     canvas = Image.new("RGB", (s, s), fill)
@@ -64,10 +73,12 @@ def load_images(data_dir):
 
 
 @torch.no_grad()
-def embed(forward, tf, imgs, pad):
+def embed(forward, tf, imgs, variant):
+    fill = WHITE if variant == "padwhite" else None
     out = []
     for i in range(0, len(imgs), BATCH):
-        batch = torch.stack([tf(pad_to_square(im) if pad else im) for im in imgs[i:i + BATCH]]).to("cuda")
+        batch = torch.stack([tf(im if variant == "raw" else pad_to_square(im, fill))
+                             for im in imgs[i:i + BATCH]]).to("cuda")
         out.append(forward(batch).float().cpu().numpy())
     X = np.concatenate(out).astype(np.float32)
     assert X.shape[0] == 912 and np.isfinite(X).all()
@@ -92,36 +103,36 @@ def save(name, X, meta):
     print(f"saved {name} {X.shape}")
 
 
-def clip(imgs):
+def clip(imgs, variants):
     model, _, preprocess = open_clip.create_model_and_transforms("ViT-H-14", pretrained="laion2b_s32b_b79k")
     model = model.to("cuda").eval()
-    for variant, pad in (("raw", False), ("padsq", True)):
-        X = embed(model.encode_image, preprocess, imgs, pad)
+    for variant in variants:
+        X = embed(model.encode_image, preprocess, imgs, variant)
         save(f"clip_vith14_{variant}", X, dict(
             model="ViT-H-14", pretrained="laion2b_s32b_b79k",
             loader="open_clip.create_model_and_transforms('ViT-H-14', pretrained='laion2b_s32b_b79k'), preprocess",
             embedding_output="model.encode_image(batch).float()",
-            preprocessing=("pad to square with median border colour, then open_clip preprocess" if pad
+            preprocessing=(f"{PAD_TEXT[variant]}, then open_clip preprocess" if variant != "raw"
                            else "open_clip preprocess"),
             transform=repr(preprocess)))
 
 
-def bioclip(imgs, repo, prefix, arch):
+def bioclip(imgs, repo, prefix, arch, variants):
     model, _, preprocess_val = open_clip.create_model_and_transforms(f"hf-hub:{repo}")
     model = model.to("cuda").eval()
     rev = huggingface_hub.HfApi().model_info(repo).sha
-    for variant, pad in (("raw", False), ("padsq", True)):
-        X = embed(model.encode_image, preprocess_val, imgs, pad)
+    for variant in variants:
+        X = embed(model.encode_image, preprocess_val, imgs, variant)
         save(f"{prefix}_{variant}", X, dict(
             model=arch, weights=f"hf-hub:{repo}", hf_revision=rev,
             loader=f"open_clip.create_model_and_transforms('hf-hub:{repo}'), preprocess_val",
             embedding_output="model.encode_image(batch).float()",
-            preprocessing=("pad to square with median border colour, then open_clip preprocess_val" if pad
+            preprocessing=(f"{PAD_TEXT[variant]}, then open_clip preprocess_val" if variant != "raw"
                            else "open_clip preprocess_val"),
             transform=repr(preprocess_val)))
 
 
-def dinov2(imgs):
+def dinov2(imgs, variants):
     repo = "facebook/dinov2-large"
     rev = huggingface_hub.HfApi().model_info(repo).sha  # pin the exact weights revision we load
     model = transformers.AutoModel.from_pretrained(repo, revision=rev).to("cuda").eval()
@@ -147,10 +158,12 @@ def dinov2(imgs):
                  pooler_output_equals_cls=bool(torch.allclose(out.pooler_output, out.last_hidden_state[:, 0])))
     print("DINOv2 checks:", check)
 
-    for variant, pad, tf, text in (
-            ("raw", False, tf_raw, "official DINOv2 eval transform: Resize(256, bicubic) shorter side, CenterCrop(224), ImageNet mean/std"),
-            ("padsq", True, tf_pad, "pad to square with median border colour, then Resize((224, 224), bicubic), ImageNet mean/std (no centre-crop)")):
-        X = embed(cls, tf, imgs, pad)
+    pad_text = "then Resize((224, 224), bicubic), ImageNet mean/std (no centre-crop)"
+    texts = dict(raw="official DINOv2 eval transform: Resize(256, bicubic) shorter side, CenterCrop(224), ImageNet mean/std",
+                 padsq=f"{PAD_TEXT['padsq']}, {pad_text}", padwhite=f"{PAD_TEXT['padwhite']}, {pad_text}")
+    for variant in variants:
+        tf, text = (tf_raw if variant == "raw" else tf_pad), texts[variant]
+        X = embed(cls, tf, imgs, variant)
         save(f"dinov2_vitl14_{variant}", X, dict(
             model="DINOv2 ViT-L/14 (no registers)", weights=f"hf:{repo}", hf_revision=rev,
             loader=f"transformers.AutoModel.from_pretrained('{repo}')",
@@ -162,14 +175,16 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="dataset")
     ap.add_argument("--only", nargs="*", choices=["clip", "bioclip", "bioclip2", "dinov2"])
+    ap.add_argument("--variants", nargs="*", choices=["raw", "padsq", "padwhite"], default=["raw", "padsq"])
     args = ap.parse_args()
+    v = args.variants
     assert torch.cuda.is_available(), "no GPU: Runtime > Change runtime type > T4 GPU"
     steps = args.only or ["clip", "bioclip", "bioclip2", "dinov2"]
     imgs = load_images(args.data)
-    runners = dict(clip=lambda: clip(imgs),
-                   bioclip=lambda: bioclip(imgs, "imageomics/bioclip", "bioclip", "BioCLIP ViT-B/16"),
-                   bioclip2=lambda: bioclip(imgs, "imageomics/bioclip-2", "bioclip2", "BioCLIP 2 ViT-L/14"),
-                   dinov2=lambda: dinov2(imgs))
+    runners = dict(clip=lambda: clip(imgs, v),
+                   bioclip=lambda: bioclip(imgs, "imageomics/bioclip", "bioclip", "BioCLIP ViT-B/16", v),
+                   bioclip2=lambda: bioclip(imgs, "imageomics/bioclip-2", "bioclip2", "BioCLIP 2 ViT-L/14", v),
+                   dinov2=lambda: dinov2(imgs, v))
     for step in steps:
         runners[step]()
         torch.cuda.empty_cache()  # the model was local to its function, so its memory is released here
