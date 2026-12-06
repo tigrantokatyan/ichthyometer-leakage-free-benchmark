@@ -12,7 +12,8 @@ _padsq = pad_to_square (median border colour) first. For the CLIP-family models 
          standard preprocessing then follows. For DINOv2 the padded square is resized
          straight to 224x224 (no 256->224 centre-crop) so the whole fish stays visible.
 _padwhite = the same as _padsq, but padded with white (255, 255, 255). Only extracted
-         when asked for with --variants (padding-colour ablation).
+         when asked for with --variants. Bit-identical to _padsq on this dataset,
+         because the median border colour of every crop is white.
 
 Writes embeddings/<name>.npy and .json, and embeddings_out.zip with the same files for download.
 Check the result with: python scripts/verify_embeddings.py

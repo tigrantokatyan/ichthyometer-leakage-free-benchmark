@@ -112,6 +112,8 @@ python scripts/verify_embeddings.py
 
 Environment of the published hashes: Google Colab, Tesla T4, Python 3.13.16, torch 2.14.1+cu130, torchvision 0.29.1, open_clip 3.3.0, transformers 5.22.1, huggingface_hub 1.33.0, Pillow 11.3.0, numpy 2.4.6, batch size 32, float32. The Hugging Face revisions of BioCLIP, BioCLIP 2 and DINOv2 are recorded in each `embeddings/*.json`.
 
+**Padding colour.** `padsq` pads each crop with the median colour of its border pixels, which is white (255, 255, 255) for all 912 crops. `python scripts/extract_embeddings_colab.py --variants padwhite` pads with white explicitly and gives the same hashes as `padsq`.
+
 ### 5. Rerun the experiments
 
 From the repository root:
